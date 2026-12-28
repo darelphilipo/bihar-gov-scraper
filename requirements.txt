@@ -1,0 +1,8 @@
+# Core adaptive scraping framework (from awesome-web-scraping-skills: scrapling-official)
+scrapling[fetchers]>=0.5.4
+
+# Configuration, RSS/Atom feeds, HTTP streaming downloads, PDF text extraction
+PyYAML>=6.0.2
+feedparser>=6.0.11
+pypdf>=5.0.0
+requests>=2.32.0

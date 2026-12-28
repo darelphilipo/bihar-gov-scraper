@@ -1,0 +1,238 @@
+# Strict Bihar-only geographic & topical taxonomy (English + Hindi/Devanagari)
+# Used by scraper/bihar_filter.py to ensure central-government and multi-state
+# feeds only keep documents genuinely related to Bihar.
+
+state_terms_en:
+  - bihar
+  - bihari
+  - govt of bihar
+  - government of bihar
+  - bihar government
+  - bihar sarkar
+  - bihar cabinet
+  - bihar assembly
+  - bihar vidhan sabha
+  - bihar vidhan parishad
+  - patna high court
+  - patna airport
+  - bpsc
+  - bssc
+  - csbc
+  - bseb
+  - bihar police
+  - jeevika
+  - saat nishchay
+  - mukhyamantri kanya utthan
+  - mukhyamantri udyami yojana
+  - bihar startup
+  - bihardivas
+  - bihar diwas
+  - bihar cadre
+
+state_terms_hi:
+  - बिहार
+  - बिहार सरकार
+  - बिहारी
+  - पटना उच्च न्यायालय
+  - बिहार विधानसभा
+  - बिहार विधान परिषद
+  - बिहार मंत्रिमंडल
+  - सात निश्चय
+  - जीविका
+  - मुख्यमंत्री उद्यमी योजना
+  - मुख्यमंत्री कन्या उत्थान
+
+# All 38 official districts of Bihar (from bihar.s3waas.gov.in)
+# Note: "aurangabad" is ambiguous (also exists in Maharashtra), so it is flagged
+# in ambiguous_terms below and only counts when paired with another Bihar cue.
+districts:
+  - en: Araria
+    hi: अररिया
+    slug: araria
+    aliases: []
+  - en: Arwal
+    hi: अरवल
+    slug: arwal
+    aliases: []
+  - en: Aurangabad
+    hi: औरंगाबाद
+    slug: aurangabad
+    aliases: []
+    ambiguous: true
+  - en: Banka
+    hi: बांका
+    slug: banka
+    aliases: []
+  - en: Begusarai
+    hi: बेगूसराय
+    slug: begusarai
+    aliases: []
+  - en: Bhagalpur
+    hi: भागलपुर
+    slug: bhagalpur
+    aliases: []
+  - en: Bhojpur
+    hi: भोजपुर
+    slug: bhojpur
+    aliases: [ara, arrah]
+  - en: Buxar
+    hi: बक्सर
+    slug: buxar
+    aliases: []
+  - en: Darbhanga
+    hi: दरभंगा
+    slug: darbhanga
+    aliases: []
+  - en: East Champaran
+    hi: पूर्वी चम्पारण
+    slug: eastchamparan
+    aliases: [motihari, purbi champaran, मोतिहारी, पूर्वी चंपारण]
+  - en: Gaya
+    hi: गया
+    slug: gaya
+    aliases: [bodh gaya, bodhgaya, बोधगया]
+  - en: Gopalganj
+    hi: गोपालगंज
+    slug: gopalganj
+    aliases: []
+  - en: Jamui
+    hi: जमुई
+    slug: jamui
+    aliases: []
+  - en: Jehanabad
+    hi: जहानाबाद
+    slug: jehanabad
+    aliases: []
+  - en: Kaimur
+    hi: कैमूर
+    slug: kaimur
+    aliases: [bhabua, भभुआ]
+  - en: Katihar
+    hi: कटिहार
+    slug: katihar
+    aliases: []
+  - en: Khagaria
+    hi: खगड़िया
+    slug: khagaria
+    aliases: []
+  - en: Kishanganj
+    hi: किशनगंज
+    slug: kishanganj
+    aliases: []
+  - en: Lakhisarai
+    hi: लखीसराय
+    slug: lakhisarai
+    aliases: []
+  - en: Madhepura
+    hi: मधेपुरा
+    slug: madhepura
+    aliases: []
+  - en: Madhubani
+    hi: मधुबनी
+    slug: madhubani
+    aliases: []
+  - en: Munger
+    hi: मुंगेर
+    slug: munger
+    aliases: []
+  - en: Muzaffarpur
+    hi: मुजफ्फरपुर
+    slug: muzaffarpur
+    aliases: []
+  - en: Nalanda
+    hi: नालन्दा
+    slug: nalanda
+    aliases: [biharsharif, bihar sharif, rajgir, नालंदा, राजगीर, बिहारशरीफ]
+  - en: Nawada
+    hi: नवादा
+    slug: nawada
+    aliases: []
+  - en: Patna
+    hi: पटना
+    slug: patna
+    aliases: [danapur, bihta, patliputra, दानापुर, बिहटा]
+  - en: Purnea
+    hi: पूर्णिया
+    slug: purnea
+    aliases: [purnia]
+  - en: Rohtas
+    hi: रोहतास
+    slug: rohtas
+    aliases: [sasaram, dehri, सासाराम]
+  - en: Saharsa
+    hi: सहरसा
+    slug: saharsa
+    aliases: []
+  - en: Samastipur
+    hi: समस्तीपुर
+    slug: samastipur
+    aliases: []
+  - en: Saran
+    hi: सारण
+    slug: saran
+    aliases: [chhapra, chapra, छपरा]
+  - en: Sheikhpura
+    hi: शेखपुरा
+    slug: sheikhpura
+    aliases: []
+  - en: Sheohar
+    hi: शिवहर
+    slug: sheohar
+    aliases: []
+  - en: Sitamarhi
+    hi: सीतामढ़ी
+    slug: sitamarhi
+    aliases: []
+  - en: Siwan
+    hi: सिवान
+    slug: siwan
+    aliases: []
+  - en: Supaul
+    hi: सुपौल
+    slug: supaul
+    aliases: []
+  - en: Vaishali
+    hi: वैशाली
+    slug: vaishali
+    aliases: [hajipur, हाजीपुर]
+  - en: West Champaran
+    hi: पश्चिम चम्पारण
+    slug: westchamparan
+    aliases: [bettiah, पश्चिम चंपारण, बेतिया]
+
+# Additional major Bihar institutions, infrastructure, rivers & landmarks
+landmarks_and_institutions:
+  - aiims patna
+  - iit patna
+  - nit patna
+  - iim bodh gaya
+  - nalanda university
+  - vikramshila
+  - kosi river
+  - gandak river
+  - sone river
+  - patna metro
+  - darbhanga aiims
+  - darbhanga airport
+  - bihta airport
+  - east central railway
+  - hajipur zone
+  - barauni refinery
+  - patna junction
+  - makhana board
+  - mithila
+  - magadh
+  - bhojpuri
+  - maithili
+
+# Disambiguation terms indicating Aurangabad (Maharashtra) rather than Bihar
+negative_context_for_ambiguous:
+  aurangabad:
+    - maharashtra
+    - marathwada
+    - chhatrapati sambhajinagar
+    - sambhajinagar
+    - ajanta
+    - ellora
+    - महाराष्ट्र
+    - संभाजीनगर

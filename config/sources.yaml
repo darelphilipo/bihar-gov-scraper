@@ -1,0 +1,255 @@
+# Declarative source registry for the Bihar Government & Central-Gov (Bihar-only) Scraper Pipeline.
+# Each source runs independently; one failing/unreachable portal never aborts the pipeline.
+
+defaults:
+  timeout_seconds: 25
+  delay_seconds: 1.0
+  max_retries: 2
+  max_items_per_source: 40
+  max_cms_pdf_resolves_per_dept: 10
+  respect_robots: false  # Public .gov.in portals often lack or misconfigure robots.txt; polite delay is enforced.
+  allow_insecure_ssl_fallback: true  # Required for Sectigo/NIC intermediate cert chain quirks on *.bihar.gov.in.
+
+sources:
+  # ---------------------------------------------------------------------------
+  # Group 1: Bihar State Departments (Mainet CMS on state.bihar.gov.in)
+  # ---------------------------------------------------------------------------
+  - id: bihar_gad
+    name: General Administration Department (GAD), Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/gad/
+    department: General Administration Department
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_finance
+    name: Finance Department, Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/finance/
+    department: Finance Department
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_home
+    name: Home Department, Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/home/
+    department: Home Department
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_education
+    name: Education Department, Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/educationbihar/
+    department: Education Department
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_health
+    name: Health Department, Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/health/
+    department: Health Department
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_industries
+    name: Department of Industries, Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/industries/
+    department: Department of Industries
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_rdd
+    name: Rural Development Department, Bihar
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/rdd/
+    department: Rural Development Department
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_prd
+    name: Information & Public Relations Dept (PRDBihar)
+    group: bihar_departments
+    extractor: bihar_cms
+    url: https://state.bihar.gov.in/prdbihar/
+    department: Information and Public Relations Department
+    doc_type: press_release
+    enabled: true
+
+  - id: bihar_wrd
+    name: Water Resources Department, Bihar
+    group: bihar_departments
+    extractor: generic_pdf_links
+    url: https://wrd.bihar.gov.in/
+    department: Water Resources Department
+    doc_type: notification
+    enabled: true
+
+  # ---------------------------------------------------------------------------
+  # Group 2: Bihar Apex Offices, Commissions & Statutory Portals
+  # ---------------------------------------------------------------------------
+  - id: bihar_cm_press
+    name: Chief Minister Secretariat Press Releases
+    group: bihar_apex
+    extractor: cm_press_release
+    url: https://cm.bihar.gov.in/users/preessrelease.aspx
+    department: Chief Minister Secretariat
+    doc_type: press_release
+    enabled: true
+
+  - id: bihar_governor_notifications
+    name: Governor of Bihar (Lok Bhavan) Notifications
+    group: bihar_apex
+    extractor: s3waas_table
+    url: https://governor.bih.nic.in/notifications/
+    department: Governor Secretariat (Lok Bhavan)
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_governor_press
+    name: Governor of Bihar (Lok Bhavan) Press Releases
+    group: bihar_apex
+    extractor: s3waas_table
+    url: https://governor.bih.nic.in/document-category/press-release/
+    department: Governor Secretariat (Lok Bhavan)
+    doc_type: press_release
+    enabled: true
+
+  - id: bihar_bpsc
+    name: Bihar Public Service Commission (BPSC)
+    group: bihar_apex
+    extractor: bpsc_notices
+    url: https://bpsc.bihar.gov.in/
+    department: Bihar Public Service Commission
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_shs
+    name: State Health Society, Bihar (SHSB)
+    group: bihar_apex
+    extractor: generic_pdf_links
+    url: https://shs.bihar.gov.in/
+    department: State Health Society Bihar
+    doc_type: notification
+    enabled: true
+
+  - id: bihar_egazette
+    name: Bihar e-Gazette (Finance Dept / Secretariat Press)
+    group: bihar_apex
+    extractor: generic_pdf_links
+    url: https://egazette.bihar.gov.in/GazettePrinting/RecentGazette.aspx
+    department: Bihar Secretariat Printing Press
+    doc_type: gazette
+    enabled: true
+
+  - id: bihar_police
+    name: Bihar Police Portal
+    group: bihar_apex
+    extractor: generic_pdf_links
+    url: https://police.bihar.gov.in/
+    department: Bihar Police
+    doc_type: notification
+    enabled: true
+
+  # ---------------------------------------------------------------------------
+  # Group 3: Indian Central Government (STRICTLY filtered for Bihar-only items)
+  # ---------------------------------------------------------------------------
+  - id: pib_india_en
+    name: Press Information Bureau (PIB) India - English
+    group: central_gov
+    extractor: pib_index
+    url: https://www.pib.gov.in/indexd.aspx?reg=3&lang=1
+    department: Press Information Bureau (GoI)
+    doc_type: press_release
+    enabled: true
+
+  - id: pib_india_hi
+    name: Press Information Bureau (PIB) India - Hindi
+    group: central_gov
+    extractor: pib_index
+    url: https://www.pib.gov.in/indexd.aspx?reg=3&lang=2
+    department: Press Information Bureau (GoI)
+    doc_type: press_release
+    enabled: true
+
+  - id: rbi_press_releases
+    name: Reserve Bank of India (RBI) Press Releases RSS
+    group: central_gov
+    extractor: rss_feed
+    url: https://www.rbi.org.in/pressreleases_rss.xml
+    department: Reserve Bank of India
+    doc_type: press_release
+    enabled: true
+
+  - id: rbi_notifications
+    name: Reserve Bank of India (RBI) Notifications RSS
+    group: central_gov
+    extractor: rss_feed
+    url: https://www.rbi.org.in/notifications_rss.xml
+    department: Reserve Bank of India
+    doc_type: notification
+    enabled: true
+
+# ---------------------------------------------------------------------------
+# Group 4: Bihar District S3WaaS Portals (all 38 districts discovered live
+# from https://bihar.s3waas.gov.in/ or fallback list below)
+# ---------------------------------------------------------------------------
+district_discovery:
+  enabled: true
+  portal_url: https://bihar.s3waas.gov.in/
+  paths:
+    - /notice_category/public-notice/
+    - /notice_category/tenders/
+    - /notice_category/recruitment/
+  default_max_districts: 38
+  max_items_per_district: 15
+  # Verified fallback registry of all 38 districts in case bihar.s3waas.gov.in is transiently down
+  fallback_districts:
+    - {name: Araria, url: "https://araria.nic.in"}
+    - {name: Arwal, url: "https://arwal.nic.in"}
+    - {name: Aurangabad, url: "https://aurangabad.bih.nic.in"}
+    - {name: Banka, url: "https://banka.nic.in"}
+    - {name: Begusarai, url: "https://begusarai.nic.in"}
+    - {name: Bhagalpur, url: "https://bhagalpur.nic.in"}
+    - {name: Bhojpur, url: "https://bhojpur.nic.in"}
+    - {name: Buxar, url: "https://buxar.nic.in"}
+    - {name: Darbhanga, url: "https://darbhanga.nic.in"}
+    - {name: East Champaran, url: "https://eastchamparan.nic.in"}
+    - {name: Gaya, url: "https://gaya.nic.in"}
+    - {name: Gopalganj, url: "https://gopalganj.nic.in"}
+    - {name: Jamui, url: "https://jamui.nic.in"}
+    - {name: Jehanabad, url: "https://jehanabad.nic.in"}
+    - {name: Kaimur, url: "https://kaimur.nic.in"}
+    - {name: Katihar, url: "https://katihar.nic.in"}
+    - {name: Khagaria, url: "https://khagaria.nic.in"}
+    - {name: Kishanganj, url: "https://kishanganj.nic.in"}
+    - {name: Lakhisarai, url: "https://lakhisarai.nic.in"}
+    - {name: Madhepura, url: "https://madhepura.nic.in"}
+    - {name: Madhubani, url: "https://madhubani.nic.in"}
+    - {name: Munger, url: "https://munger.nic.in"}
+    - {name: Muzaffarpur, url: "https://muzaffarpur.nic.in"}
+    - {name: Nalanda, url: "https://nalanda.nic.in"}
+    - {name: Nawada, url: "https://nawada.nic.in"}
+    - {name: Patna, url: "https://patna.nic.in"}
+    - {name: Purnea, url: "https://purnea.nic.in"}
+    - {name: Rohtas, url: "https://rohtas.nic.in"}
+    - {name: Saharsa, url: "https://saharsa.nic.in"}
+    - {name: Samastipur, url: "https://samastipur.nic.in"}
+    - {name: Saran, url: "https://saran.nic.in"}
+    - {name: Sheikhpura, url: "https://sheikhpura.nic.in"}
+    - {name: Sheohar, url: "https://sheohar.nic.in"}
+    - {name: Sitamarhi, url: "https://sitamarhi.nic.in"}
+    - {name: Siwan, url: "https://siwan.nic.in"}
+    - {name: Supaul, url: "https://supaul.nic.in"}
+    - {name: Vaishali, url: "https://vaishali.nic.in"}
+    - {name: West Champaran, url: "https://westchamparan.nic.in"}

@@ -1,0 +1,157 @@
+name: Bihar Government Scraper Pipeline
+
+on:
+  schedule:
+    # Twice daily: 06:30 IST (01:00 UTC) and 18:30 IST (13:00 UTC)
+    - cron: '0 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      group:
+        description: Source group to scrape
+        type: choice
+        default: all
+        options:
+          - all
+          - bihar_departments
+          - bihar_apex
+          - central_gov
+          - bihar_districts
+      source_id:
+        description: Optional single source ID (e.g. bihar_gad, bihar_cm_press, pib_india_en)
+        type: string
+        default: ''
+      max_districts:
+        description: Max number of Bihar districts to scan (up to 38)
+        type: string
+        default: '38'
+      max_pdfs:
+        description: Max new binary PDFs/docs to download and archive per run
+        type: string
+        default: '30'
+      download_pdfs:
+        description: Download PDFs and extract text to data/docs_text/
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bihar-gov-scraper-pipeline
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compute release tag
+        id: meta
+        run: |
+          TAG="docs-$(date -u +%Y-%m-%d)"
+          echo "release_tag=${TAG}" >> "$GITHUB_OUTPUT"
+
+      - name: Run Scrapling Bihar pipeline
+        env:
+          PYTHONUNBUFFERED: "1"
+          INPUT_GROUP: ${{ inputs.group || 'all' }}
+          INPUT_SOURCE_ID: ${{ inputs.source_id || '' }}
+          INPUT_MAX_DISTRICTS: ${{ inputs.max_districts || '38' }}
+          INPUT_MAX_PDFS: ${{ inputs.max_pdfs || '30' }}
+          INPUT_DOWNLOAD_PDFS: ${{ inputs.download_pdfs }}
+          RELEASE_TAG: ${{ steps.meta.outputs.release_tag }}
+        run: |
+          ARGS=(
+            --group "${INPUT_GROUP}"
+            --max-districts "${INPUT_MAX_DISTRICTS}"
+            --max-pdfs "${INPUT_MAX_PDFS}"
+            --release-tag "${RELEASE_TAG}"
+          )
+          if [ -n "${INPUT_SOURCE_ID}" ]; then
+            ARGS+=(--source-id "${INPUT_SOURCE_ID}")
+          fi
+          if [ "${INPUT_DOWNLOAD_PDFS}" = "false" ]; then
+            ARGS+=(--no-download-pdfs)
+          else
+            ARGS+=(--download-pdfs)
+          fi
+          python -m scraper "${ARGS[@]}"
+
+      - name: Package downloaded documents for artifact & Release
+        id: pack
+        run: |
+          mkdir -p tmp
+          COUNT=$(python scripts/package_release.py \
+            --downloads-dir downloads \
+            --out-zip "tmp/bihar-gov-${{ steps.meta.outputs.release_tag }}.zip" \
+            --manifest "tmp/bihar-gov-${{ steps.meta.outputs.release_tag }}-manifest.json" \
+            | awk '/Packaged/{print $2}')
+          echo "file_count=${COUNT:-0}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload Actions artifact (PDF bundle + catalog)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bihar-gov-run-${{ github.run_number }}
+          path: |
+            data/index.json
+            data/index.csv
+            data/status.json
+            tmp/*.zip
+            tmp/*.json
+          retention-days: 30
+          if-no-files-found: warn
+
+      - name: Publish PDF bundle to GitHub Releases
+        if: steps.pack.outputs.file_count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.meta.outputs.release_tag }}
+        run: |
+          ZIP_FILE="tmp/bihar-gov-${TAG}.zip"
+          MANIFEST="tmp/bihar-gov-${TAG}-manifest.json"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${ZIP_FILE}" "${MANIFEST}" --clobber
+          else
+            gh release create "${TAG}" "${ZIP_FILE}" "${MANIFEST}" \
+              --title "Bihar Gov Documents (${TAG})" \
+              --notes "Automated Scrapling archive of newly collected Bihar & Central-Gov (Bihar-filtered) PDFs and office documents. See \`data/index.csv\` and \`data/docs_text/\` for searchable metadata and extracted text." \
+              --latest
+          fi
+
+      - name: Commit updated indexes and extracted Markdown text
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+
+          git add data/
+          if ! git diff --cached --quiet; then
+            NEW_DOCS=$(python -c "import json; print(json.load(open('data/status.json')).get('run_meta', {}).get('new_documents', 0))")
+            PDFS=$(python -c "import json; print(json.load(open('data/status.json')).get('run_meta', {}).get('pdfs_downloaded', 0))")
+            git commit -m "chore(data): sync Bihar gov index (+${NEW_DOCS} docs, ${PDFS} PDFs)"
+            git push
+          else
+            echo "No catalog changes detected."
+          fi
+
+      - name: Write job summary
+        if: always()
+        run: |
+          if [ -f data/README.md ]; then
+            cat data/README.md >> "$GITHUB_STEP_SUMMARY"
+          fi

@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Downloaded binary documents (stored in GitHub Releases / Actions artifacts, not git)
+downloads/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.zip
+
+# Keep placeholder dirs
+!downloads/.gitkeep
+
+# Temporary / run artifacts
+tmp/
+.cache/
+*.log
+.DS_Store

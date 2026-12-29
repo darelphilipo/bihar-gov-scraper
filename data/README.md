@@ -1,18 +1,18 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2026-12-29T08:08:27+00:00`
-- **Total unique Bihar documents:** **499**
-- **New documents in last run:** **202**
+- **Last updated (UTC):** `2026-12-29T20:51:55+00:00`
+- **Total unique Bihar documents:** **565**
+- **New documents in last run:** **66**
 - **PDFs downloaded in last run:** **30**
 
 ## Counts by Source Group
 
 | Group | Documents |
 | --- | ---: |
-| `bihar_apex` | 142 |
-| `bihar_departments` | 142 |
-| `bihar_districts` | 214 |
-| `central_gov` | 1 |
+| `bihar_apex` | 143 |
+| `bihar_departments` | 204 |
+| `bihar_districts` | 216 |
+| `central_gov` | 2 |
 
 ## Source Health (Last Run)
 
@@ -30,13 +30,13 @@
 | Chief Minister Secretariat Press Releases | `bihar_apex` | OK | 40 / 40 |  |
 | Governor of Bihar (Lok Bhavan) Notifications | `bihar_apex` | OK | 25 / 25 |  |
 | Governor of Bihar (Lok Bhavan) Press Releases | `bihar_apex` | OK | 25 / 25 |  |
-| Bihar Public Service Commission (BPSC) | `bihar_apex` | OK | 11 / 11 |  |
+| Bihar Public Service Commission (BPSC) | `bihar_apex` | OK | 12 / 12 |  |
 | State Health Society, Bihar (SHSB) | `bihar_apex` | OK | 40 / 40 | (SSL chain fallback) |
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
 | Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 15 |  |
-| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 15 |  |
-| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 1 / 10 |  |
+| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 1 / 15 |  |
+| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 0 / 10 |  |
 | Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 10 |  |
 | Araria District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Araria District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
@@ -63,7 +63,7 @@
 | Buxar District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Buxar District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Darbhanga District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Darbhanga District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
+| Darbhanga District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Darbhanga District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | East Champaran District (Public Notice) | `bihar_districts` | OK | 1 / 1 |  |
 | East Champaran District (Tenders) | `bihar_districts` | OK | 0 / 0 |  |
@@ -72,7 +72,7 @@
 | Gaya District (Tenders) | `bihar_districts` | OK | 8 / 8 |  |
 | Gaya District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Gopalganj District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Gopalganj District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
+| Gopalganj District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
 | Gopalganj District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Jamui District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Jamui District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
@@ -99,7 +99,7 @@
 | Madhepura District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Madhepura District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Madhubani District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Madhubani District (Tenders) | `bihar_districts` | OK | 7 / 7 |  |
+| Madhubani District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Madhubani District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
 | Munger District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Munger District (Tenders) | `bihar_districts` | OK | 8 / 8 |  |
@@ -123,7 +123,7 @@
 | Purnea District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Purnea District (Recruitment) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Rohtas District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Rohtas District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
+| Rohtas District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
 | Rohtas District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Saharsa District (Public Notice) | `bihar_districts` | OK | 2 / 2 |  |
 | Saharsa District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
@@ -133,7 +133,7 @@
 | Samastipur District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Saran District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Saran District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
-| Saran District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
+| Saran District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Sheikhpura District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Sheikhpura District (Tenders) | `bihar_districts` | OK | 0 / 0 |  |
 | Sheikhpura District (Recruitment) | `bihar_districts` | OK | 10 / 10 |  |
@@ -161,6 +161,10 @@
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
 | 2026-12-30 | Supaul District (Tenders) | [short-term quotation notice (Notice No. 04/2026–27) from the District Institute of Education and Training (DIE](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980214359239.pdf) | `tender` | Supaul |
 | 2026-12-30 | Supaul District (Tenders) | [Short-term quotation notice (Notice No. 05/2026–27).](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980218943905.pdf) | `tender` | Supaul |
+| 2026-12-29 | Madhubani District (Tenders) | [General Auction Notice — Excise and Prohibition Department, Madhubani](https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2026/12/17985438678949.pdf) | `tender` | Madhubani |
+| 2026-12-29 | Darbhanga District (Tenders) | [Office of the Superintendent, Divisional Jail, Darbhanga](https://cdn.s3waas.gov.in/s3beed13602b9b0e6ecb5b568ff5058f07/uploads/2026/12/17985381001646.pdf) | `tender` | Darbhanga |
+| 2026-12-29 | Press Information Bureau (PIB) India - Hindi | [भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत स...](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356811) | `press_release` | Patna |
+| 2026-12-29 | Bihar Public Service Commission (BPSC) | [Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO](https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf) | `notification` | - |
 | 2026-12-29 | Saharsa District (Recruitment) | [Notification](https://cdn.s3waas.gov.in/s38eefcfdf5990e441f0fb6f3fad709e21/uploads/2019/09/2019092325.pdf) | `notice` | Saharsa |
 | 2026-12-29 | Banka District (Recruitment) | [List of Non Bailable Warrants](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2019/04/2019040293.pdf) | `notice` | Banka |
 | 2026-12-29 | Banka District (Recruitment) | [List of Polling Stations in Bhagalpur- Banka Local Authority Constituency.](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2022/03/2022030738.pdf) | `notice` | Banka |
@@ -171,9 +175,5 @@
 | 2026-12-29 | Banka District (Recruitment) | [Stay List As Per Registry Office.](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2020/03/2020031711.pdf) | `notice` | Banka |
 | 2026-12-29 | Banka District (Recruitment) | [Handbook on Sexual Harassment of Women at Workplace](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2023/05/2023053046.pdf) | `notice` | Banka |
 | 2026-12-29 | Banka District (Recruitment) | [EVM brochure for Elector](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2025/10/17598379054841.pdf) | `notice` | Banka |
+| 2026-12-28 | Finance Department, Bihar | [Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation a](https://state.bihar.gov.in/finance/cache/1/30-Dec-26/SHOW_DOCS/corrigendum-241026_0001.pdf) | `tender` | - |
 | 2026-12-28 | Lakhisarai District (Recruitment) | [District Mining Office](https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2026/12/17984424948577.pdf) | `notification` | Lakhisarai |
-| 2026-12-28 | Kaimur District (Recruitment) | [Recruitment-Provisional List for Support Person-District Child Protection Unit, Kaimur(Bhabhua)](https://cdn.s3waas.gov.in/s3daca41214b39c5dc66674d09081940f0/uploads/2026/12/17984528056302.pdf) | `tender` | Kaimur |
-| 2026-12-28 | Gopalganj District (Tenders) | [Very Short Notice for Vechile Auction](https://cdn.s3waas.gov.in/s3f387624df552cea2f369918c5e1e12bc/uploads/2026/12/17975029553528.pdf) | `tender` | Gopalganj |
-| 2026-12-28 | Governor of Bihar (Lok Bhavan) Press Releases | [Hon’ble Governor paid tribute to former Union Minister Late Arun Jaitley on birth anniversary.](https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2026/12/20261229134223993.pdf) | `press_release` | - |
-| 2026-12-28 | Reserve Bank of India (RBI) Press Releases RSS | [Conversion/Switch of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270) | `press_release` | - |
-| 2026-12-28 | State Health Society, Bihar (SHSB) | [Advertisement Cancellation Order against Advt No. 09/2025](https://shs.bihar.gov.in/shs/notice_board/Advt%20Cancellation%20Order%20against%20Advt%20No.%2009_2025.pdf) | `notification` | - |

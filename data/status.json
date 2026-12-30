@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T20:51:55+00:00",
+  "generated_at": "2026-12-30T07:52:12+00:00",
   "run_meta": {
-    "started_at": "2026-12-29T20:42:47+00:00",
-    "finished_at": "2026-12-29T20:51:55+00:00",
+    "started_at": "2026-12-30T07:47:21+00:00",
+    "finished_at": "2026-12-30T07:52:12+00:00",
     "group": "all",
     "sources_attempted": 134,
     "sources_ok": 98,
     "sources_skipped": 36,
     "sources_failed": 0,
-    "new_documents": 66,
-    "total_documents": 565,
-    "pdfs_downloaded": 30,
-    "release_tag": "docs-2026-12-29"
+    "new_documents": 2,
+    "total_documents": 567,
+    "pdfs_downloaded": 2,
+    "release_tag": "docs-2026-12-30"
   },
   "sources": [
     {
@@ -229,7 +229,7 @@
       "url": "https://www.pib.gov.in/indexd.aspx?reg=3&lang=1",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 15,
+      "items_found": 14,
       "items_kept": 0,
       "status": "ok",
       "skipped_reason": "",

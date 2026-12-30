@@ -1,17 +1,17 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2026-12-29T20:51:55+00:00`
-- **Total unique Bihar documents:** **565**
-- **New documents in last run:** **66**
-- **PDFs downloaded in last run:** **30**
+- **Last updated (UTC):** `2026-12-30T07:52:12+00:00`
+- **Total unique Bihar documents:** **567**
+- **New documents in last run:** **2**
+- **PDFs downloaded in last run:** **2**
 
 ## Counts by Source Group
 
 | Group | Documents |
 | --- | ---: |
-| `bihar_apex` | 143 |
+| `bihar_apex` | 144 |
 | `bihar_departments` | 204 |
-| `bihar_districts` | 216 |
+| `bihar_districts` | 217 |
 | `central_gov` | 2 |
 
 ## Source Health (Last Run)
@@ -34,7 +34,7 @@
 | State Health Society, Bihar (SHSB) | `bihar_apex` | OK | 40 / 40 | (SSL chain fallback) |
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
-| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 15 |  |
+| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 14 |  |
 | Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 1 / 15 |  |
 | Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 0 / 10 |  |
 | Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 10 |  |
@@ -159,6 +159,8 @@
 | --- | --- | --- | --- | --- |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2026-12-30 | Jehanabad District (Public Notice) | [A cordial invitation to participate in the Investors’ Summit and to make industrial investments.](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986119082837.pdf) | `notice` | Jehanabad |
+| 2026-12-30 | Chief Minister Secretariat Press Releases | [पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ के नाम से जाना जाएगा पटना जंक्शन का पेडेस्ट्रियन सब-वे मुख्यमंत्री ने कि](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11645) | `press_release` | Patna |
 | 2026-12-30 | Supaul District (Tenders) | [short-term quotation notice (Notice No. 04/2026–27) from the District Institute of Education and Training (DIE](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980214359239.pdf) | `tender` | Supaul |
 | 2026-12-30 | Supaul District (Tenders) | [Short-term quotation notice (Notice No. 05/2026–27).](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980218943905.pdf) | `tender` | Supaul |
 | 2026-12-29 | Madhubani District (Tenders) | [General Auction Notice — Excise and Prohibition Department, Madhubani](https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2026/12/17985438678949.pdf) | `tender` | Madhubani |
@@ -175,5 +177,3 @@
 | 2026-12-29 | Banka District (Recruitment) | [Stay List As Per Registry Office.](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2020/03/2020031711.pdf) | `notice` | Banka |
 | 2026-12-29 | Banka District (Recruitment) | [Handbook on Sexual Harassment of Women at Workplace](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2023/05/2023053046.pdf) | `notice` | Banka |
 | 2026-12-29 | Banka District (Recruitment) | [EVM brochure for Elector](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2025/10/17598379054841.pdf) | `notice` | Banka |
-| 2026-12-28 | Finance Department, Bihar | [Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation a](https://state.bihar.gov.in/finance/cache/1/30-Dec-26/SHOW_DOCS/corrigendum-241026_0001.pdf) | `tender` | - |
-| 2026-12-28 | Lakhisarai District (Recruitment) | [District Mining Office](https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2026/12/17984424948577.pdf) | `notification` | Lakhisarai |

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T07:52:12+00:00",
+  "generated_at": "2026-12-30T20:19:04+00:00",
   "run_meta": {
-    "started_at": "2026-12-30T07:47:21+00:00",
-    "finished_at": "2026-12-30T07:52:12+00:00",
+    "started_at": "2026-12-30T20:10:27+00:00",
+    "finished_at": "2026-12-30T20:19:04+00:00",
     "group": "all",
     "sources_attempted": 134,
     "sources_ok": 98,
     "sources_skipped": 36,
     "sources_failed": 0,
-    "new_documents": 2,
-    "total_documents": 567,
-    "pdfs_downloaded": 2,
+    "new_documents": 78,
+    "total_documents": 645,
+    "pdfs_downloaded": 30,
     "release_tag": "docs-2026-12-30"
   },
   "sources": [
@@ -73,8 +73,8 @@
       "url": "https://state.bihar.gov.in/health/",
       "http_status": 200,
       "ssl_insecure_fallback": true,
-      "items_found": 8,
-      "items_kept": 8,
+      "items_found": 7,
+      "items_kept": 7,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -86,8 +86,8 @@
       "url": "https://state.bihar.gov.in/industries/",
       "http_status": 200,
       "ssl_insecure_fallback": true,
-      "items_found": 16,
-      "items_kept": 16,
+      "items_found": 15,
+      "items_kept": 15,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -243,7 +243,7 @@
       "http_status": 200,
       "ssl_insecure_fallback": false,
       "items_found": 15,
-      "items_kept": 1,
+      "items_kept": 0,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -294,8 +294,8 @@
       "url": "https://araria.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 6,
-      "items_kept": 6,
+      "items_found": 5,
+      "items_kept": 5,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -307,8 +307,8 @@
       "url": "https://araria.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 4,
+      "items_kept": 4,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1113,8 +1113,8 @@
       "url": "https://munger.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 8,
-      "items_kept": 8,
+      "items_found": 5,
+      "items_kept": 5,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1633,8 +1633,8 @@
       "url": "https://sitamarhi.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 1,
-      "items_kept": 1,
+      "items_found": 10,
+      "items_kept": 10,
       "status": "ok",
       "skipped_reason": "",
       "error": ""

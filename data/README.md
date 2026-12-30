@@ -1,17 +1,17 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2026-12-30T07:52:12+00:00`
-- **Total unique Bihar documents:** **567**
-- **New documents in last run:** **2**
-- **PDFs downloaded in last run:** **2**
+- **Last updated (UTC):** `2026-12-30T20:19:04+00:00`
+- **Total unique Bihar documents:** **645**
+- **New documents in last run:** **78**
+- **PDFs downloaded in last run:** **30**
 
 ## Counts by Source Group
 
 | Group | Documents |
 | --- | ---: |
-| `bihar_apex` | 144 |
-| `bihar_departments` | 204 |
-| `bihar_districts` | 217 |
+| `bihar_apex` | 148 |
+| `bihar_departments` | 265 |
+| `bihar_districts` | 230 |
 | `central_gov` | 2 |
 
 ## Source Health (Last Run)
@@ -22,8 +22,8 @@
 | Finance Department, Bihar | `bihar_departments` | OK | 40 / 40 | (SSL chain fallback) |
 | Home Department, Bihar | `bihar_departments` | OK | 14 / 14 | (SSL chain fallback) |
 | Education Department, Bihar | `bihar_departments` | OK | 40 / 40 | (SSL chain fallback) |
-| Health Department, Bihar | `bihar_departments` | OK | 8 / 8 | (SSL chain fallback) |
-| Department of Industries, Bihar | `bihar_departments` | OK | 16 / 16 | (SSL chain fallback) |
+| Health Department, Bihar | `bihar_departments` | OK | 7 / 7 | (SSL chain fallback) |
+| Department of Industries, Bihar | `bihar_departments` | OK | 15 / 15 | (SSL chain fallback) |
 | Rural Development Department, Bihar | `bihar_departments` | OK | 16 / 16 | (SSL chain fallback) |
 | Information & Public Relations Dept (PRDBihar) | `bihar_departments` | OK | 0 / 0 | (SSL chain fallback) |
 | Water Resources Department, Bihar | `bihar_departments` | OK | 0 / 0 | (SSL chain fallback) |
@@ -35,12 +35,12 @@
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
 | Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 14 |  |
-| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 1 / 15 |  |
+| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 15 |  |
 | Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 0 / 10 |  |
 | Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 10 |  |
 | Araria District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Araria District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
-| Araria District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
+| Araria District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
+| Araria District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
 | Arwal District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Arwal District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Arwal District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
@@ -102,7 +102,7 @@
 | Madhubani District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Madhubani District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
 | Munger District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Munger District (Tenders) | `bihar_districts` | OK | 8 / 8 |  |
+| Munger District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Munger District (Recruitment) | `bihar_districts` | OK | 6 / 6 |  |
 | Muzaffarpur District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Muzaffarpur District (Tenders) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
@@ -142,7 +142,7 @@
 | Sheohar District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
 | Sitamarhi District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Sitamarhi District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
-| Sitamarhi District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
+| Sitamarhi District (Recruitment) | `bihar_districts` | OK | 10 / 10 |  |
 | Siwan District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Siwan District (Tenders) | `bihar_districts` | OK | 0 / 0 |  |
 | Siwan District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
@@ -159,21 +159,21 @@
 | --- | --- | --- | --- | --- |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Runnisaidpur,Bathnaha,Sonba](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986293074181.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [L1375Dt30-12-2026: General Notice, District Supply Office Sitamarhi.](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986188771337.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block –Bathnaha, Sonbarsa, Parihar)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986280498240.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Bairgania,Parihar) Sitamarh](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986222459846.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Runnisaidpur)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986307441803.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Dumra)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986204311308.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Riga, Suppi, Mejarganj)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986270886621.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Bairgania)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986218761894.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Dumra) Sitamarhi Sadar Subd](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986212617507.pdf) | `notification` | Sitamarhi |
+| 2026-12-30 | Jehanabad District (Public Notice) | [District Mining Office, Collectorate, Jehanabad – Public Notice. Memo No. 1529, Dated 29/12/26](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986243423188.pdf) | `notice` | Jehanabad |
+| 2026-12-30 | Bhagalpur District (Tenders) | [Prohibition and Excise Office, Bhagalpur:-Notice of Auction of Confiscated Vehicles](https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2026/12/17986209649585.pdf) | `tender` | Bhagalpur |
+| 2026-12-30 | Araria District (Recruitment) | [Notice regarding claims and objections concerning applications received for the post of Nurse at the Specializ](https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17986270253478.pdf) | `tender` | Araria |
+| 2026-12-30 | Chief Minister Secretariat Press Releases | [वैशाली में लिच्छवी विश्वविद्यालय और मुंगेर में अंग राज कर्ण वानिकी विश्वविद्यालय की होगी स्थापना उच्च शिक्षा क](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11646) | `press_release` | Munger |
+| 2026-12-30 | Chief Minister Secretariat Press Releases | [गोलघर की ऐतिहासिक गरिमा को मिलेगा नया आयाम सौंदर्गीकरण से संवरेगा परिसर - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11648) | `press_release` | - |
+| 2026-12-30 | Chief Minister Secretariat Press Releases | [स्टेच्यू ऑफ विजडम के नाम से डॉ० राजेंद्र प्रसाद की पटना में सबसे बड़ी प्रतिमा लगाई जाएगी - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11647) | `press_release` | Patna |
 | 2026-12-30 | Jehanabad District (Public Notice) | [A cordial invitation to participate in the Investors’ Summit and to make industrial investments.](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986119082837.pdf) | `notice` | Jehanabad |
 | 2026-12-30 | Chief Minister Secretariat Press Releases | [पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ के नाम से जाना जाएगा पटना जंक्शन का पेडेस्ट्रियन सब-वे मुख्यमंत्री ने कि](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11645) | `press_release` | Patna |
 | 2026-12-30 | Supaul District (Tenders) | [short-term quotation notice (Notice No. 04/2026–27) from the District Institute of Education and Training (DIE](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980214359239.pdf) | `tender` | Supaul |
-| 2026-12-30 | Supaul District (Tenders) | [Short-term quotation notice (Notice No. 05/2026–27).](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980218943905.pdf) | `tender` | Supaul |
-| 2026-12-29 | Madhubani District (Tenders) | [General Auction Notice — Excise and Prohibition Department, Madhubani](https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2026/12/17985438678949.pdf) | `tender` | Madhubani |
-| 2026-12-29 | Darbhanga District (Tenders) | [Office of the Superintendent, Divisional Jail, Darbhanga](https://cdn.s3waas.gov.in/s3beed13602b9b0e6ecb5b568ff5058f07/uploads/2026/12/17985381001646.pdf) | `tender` | Darbhanga |
-| 2026-12-29 | Press Information Bureau (PIB) India - Hindi | [भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत स...](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356811) | `press_release` | Patna |
-| 2026-12-29 | Bihar Public Service Commission (BPSC) | [Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO](https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf) | `notification` | - |
-| 2026-12-29 | Saharsa District (Recruitment) | [Notification](https://cdn.s3waas.gov.in/s38eefcfdf5990e441f0fb6f3fad709e21/uploads/2019/09/2019092325.pdf) | `notice` | Saharsa |
-| 2026-12-29 | Banka District (Recruitment) | [List of Non Bailable Warrants](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2019/04/2019040293.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [List of Polling Stations in Bhagalpur- Banka Local Authority Constituency.](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2022/03/2022030738.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [Form-1 for 21-Bhagalpur-Banka Local Authority Constituency](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2022/03/2022030936.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [EVM Brochure for Candidates & Political Parties](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2024/02/2024022941.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [List of BLOs](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2019/10/2019101178.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [Dharmik Nyas Details](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2022/02/2022020916.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [Stay List As Per Registry Office.](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2020/03/2020031711.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [Handbook on Sexual Harassment of Women at Workplace](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2023/05/2023053046.pdf) | `notice` | Banka |
-| 2026-12-29 | Banka District (Recruitment) | [EVM brochure for Elector](https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2025/10/17598379054841.pdf) | `notice` | Banka |

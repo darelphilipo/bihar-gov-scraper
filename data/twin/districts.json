@@ -1,0 +1,727 @@
+{
+  "generated_at": "2026-12-31T09:50:59+00:00",
+  "districts": [
+    {
+      "district": "Araria",
+      "dt_code": "209",
+      "division": "Purnia",
+      "centroid": [
+        87.36151,
+        26.199
+      ],
+      "doc_count": 12,
+      "project_count": 13,
+      "tender_count": 8,
+      "parsed_text_count": 12,
+      "fog_density": 0.18,
+      "digitization_pct": 82.0,
+      "utilization_pct": 33.4,
+      "budget_allocated_crore": 61.0,
+      "anomaly_count": 1,
+      "portal_url": "https://araria.nic.in"
+    },
+    {
+      "district": "Arwal",
+      "dt_code": "240",
+      "division": "Magadh",
+      "centroid": [
+        84.67643,
+        25.16267
+      ],
+      "doc_count": 5,
+      "project_count": 5,
+      "tender_count": 2,
+      "parsed_text_count": 5,
+      "fog_density": 0.34,
+      "digitization_pct": 66.2,
+      "utilization_pct": 26.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 1,
+      "portal_url": "https://arwal.nic.in"
+    },
+    {
+      "district": "Aurangabad",
+      "dt_code": "235",
+      "division": "Magadh",
+      "centroid": [
+        84.40932,
+        24.79039
+      ],
+      "doc_count": 8,
+      "project_count": 9,
+      "tender_count": 4,
+      "parsed_text_count": 8,
+      "fog_density": 0.27,
+      "digitization_pct": 73.0,
+      "utilization_pct": 31.6,
+      "budget_allocated_crore": 88.0,
+      "anomaly_count": 1,
+      "portal_url": "https://aurangabad.bih.nic.in"
+    },
+    {
+      "district": "Banka",
+      "dt_code": "225",
+      "division": "Bhagalpur",
+      "centroid": [
+        86.8378,
+        24.85421
+      ],
+      "doc_count": 18,
+      "project_count": 19,
+      "tender_count": 7,
+      "parsed_text_count": 11,
+      "fog_density": 0.26,
+      "digitization_pct": 74.1,
+      "utilization_pct": 25.6,
+      "budget_allocated_crore": 117.0,
+      "anomaly_count": 2,
+      "portal_url": "https://banka.nic.in"
+    },
+    {
+      "district": "Begusarai",
+      "dt_code": "222",
+      "division": "Munger",
+      "centroid": [
+        86.12835,
+        25.49754
+      ],
+      "doc_count": 20,
+      "project_count": 21,
+      "tender_count": 12,
+      "parsed_text_count": 20,
+      "fog_density": 0.05,
+      "digitization_pct": 100.0,
+      "utilization_pct": 35.4,
+      "budget_allocated_crore": 845.0,
+      "anomaly_count": 1,
+      "portal_url": "https://begusarai.nic.in"
+    },
+    {
+      "district": "Bhagalpur",
+      "dt_code": "224",
+      "division": "Bhagalpur",
+      "centroid": [
+        87.08336,
+        25.26952
+      ],
+      "doc_count": 6,
+      "project_count": 7,
+      "tender_count": 2,
+      "parsed_text_count": 6,
+      "fog_density": 0.31,
+      "digitization_pct": 68.5,
+      "utilization_pct": 38.9,
+      "budget_allocated_crore": 1710.0,
+      "anomaly_count": 1,
+      "portal_url": "https://bhagalpur.nic.in"
+    },
+    {
+      "district": "Bhojpur",
+      "dt_code": "231",
+      "division": "Patna",
+      "centroid": [
+        84.54017,
+        25.47461
+      ],
+      "doc_count": 5,
+      "project_count": 5,
+      "tender_count": 1,
+      "parsed_text_count": 5,
+      "fog_density": 0.34,
+      "digitization_pct": 66.2,
+      "utilization_pct": 36.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://bhojpur.nic.in"
+    },
+    {
+      "district": "Buxar",
+      "dt_code": "232",
+      "division": "Patna",
+      "centroid": [
+        84.09316,
+        25.48727
+      ],
+      "doc_count": 2,
+      "project_count": 3,
+      "tender_count": 1,
+      "parsed_text_count": 2,
+      "fog_density": 0.41,
+      "digitization_pct": 59.5,
+      "utilization_pct": 51.7,
+      "budget_allocated_crore": 238.0,
+      "anomaly_count": 0,
+      "portal_url": "https://buxar.nic.in"
+    },
+    {
+      "district": "Darbhanga",
+      "dt_code": "215",
+      "division": "Darbhanga",
+      "centroid": [
+        86.05542,
+        26.08429
+      ],
+      "doc_count": 5,
+      "project_count": 6,
+      "tender_count": 2,
+      "parsed_text_count": 4,
+      "fog_density": 0.45,
+      "digitization_pct": 55.2,
+      "utilization_pct": 27.5,
+      "budget_allocated_crore": 1264.0,
+      "anomaly_count": 0,
+      "portal_url": "https://darbhanga.nic.in"
+    },
+    {
+      "district": "East Champaran",
+      "dt_code": "204",
+      "division": "Tirhut",
+      "centroid": [
+        84.92177,
+        26.61802
+      ],
+      "doc_count": 4,
+      "project_count": 5,
+      "tender_count": 0,
+      "parsed_text_count": 3,
+      "fog_density": 0.5,
+      "digitization_pct": 50.2,
+      "utilization_pct": 17.2,
+      "budget_allocated_crore": 48.0,
+      "anomaly_count": 1,
+      "portal_url": "https://eastchamparan.nic.in"
+    },
+    {
+      "district": "Gaya",
+      "dt_code": "236",
+      "division": "Magadh",
+      "centroid": [
+        84.93455,
+        24.69687
+      ],
+      "doc_count": 17,
+      "project_count": 18,
+      "tender_count": 8,
+      "parsed_text_count": 8,
+      "fog_density": 0.36,
+      "digitization_pct": 64.1,
+      "utilization_pct": 32.8,
+      "budget_allocated_crore": 324.0,
+      "anomaly_count": 0,
+      "portal_url": "https://gaya.nic.in"
+    },
+    {
+      "district": "Gopalganj",
+      "dt_code": "217",
+      "division": "Saran",
+      "centroid": [
+        84.37357,
+        26.44435
+      ],
+      "doc_count": 5,
+      "project_count": 5,
+      "tender_count": 5,
+      "parsed_text_count": 2,
+      "fog_density": 0.67,
+      "digitization_pct": 33.2,
+      "utilization_pct": 50.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://gopalganj.nic.in"
+    },
+    {
+      "district": "Jamui",
+      "dt_code": "238",
+      "division": "Munger",
+      "centroid": [
+        86.29248,
+        24.78462
+      ],
+      "doc_count": 12,
+      "project_count": 12,
+      "tender_count": 6,
+      "parsed_text_count": 12,
+      "fog_density": 0.18,
+      "digitization_pct": 82.0,
+      "utilization_pct": 30.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://jamui.nic.in"
+    },
+    {
+      "district": "Jehanabad",
+      "dt_code": "239",
+      "division": "Magadh",
+      "centroid": [
+        85.01656,
+        25.15562
+      ],
+      "doc_count": 5,
+      "project_count": 5,
+      "tender_count": 1,
+      "parsed_text_count": 5,
+      "fog_density": 0.34,
+      "digitization_pct": 66.2,
+      "utilization_pct": 18.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://jehanabad.nic.in"
+    },
+    {
+      "district": "Kaimur",
+      "dt_code": "233",
+      "division": "Patna",
+      "centroid": [
+        83.60551,
+        24.99208
+      ],
+      "doc_count": 8,
+      "project_count": 8,
+      "tender_count": 2,
+      "parsed_text_count": 8,
+      "fog_density": 0.27,
+      "digitization_pct": 73.0,
+      "utilization_pct": 20.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://kaimur.nic.in"
+    },
+    {
+      "district": "Katihar",
+      "dt_code": "212",
+      "division": "Purnia",
+      "centroid": [
+        87.6408,
+        25.55
+      ],
+      "doc_count": 4,
+      "project_count": 5,
+      "tender_count": 2,
+      "parsed_text_count": 4,
+      "fog_density": 0.36,
+      "digitization_pct": 64.0,
+      "utilization_pct": 36.2,
+      "budget_allocated_crore": 129.0,
+      "anomaly_count": 0,
+      "portal_url": "https://katihar.nic.in"
+    },
+    {
+      "district": "Khagaria",
+      "dt_code": "223",
+      "division": "Munger",
+      "centroid": [
+        86.60221,
+        25.5095
+      ],
+      "doc_count": 7,
+      "project_count": 7,
+      "tender_count": 2,
+      "parsed_text_count": 7,
+      "fog_density": 0.29,
+      "digitization_pct": 70.8,
+      "utilization_pct": 21.4,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://khagaria.nic.in"
+    },
+    {
+      "district": "Kishanganj",
+      "dt_code": "210",
+      "division": "Purnia",
+      "centroid": [
+        87.93977,
+        26.2986
+      ],
+      "doc_count": 0,
+      "project_count": 1,
+      "tender_count": 0,
+      "parsed_text_count": 0,
+      "fog_density": 0.95,
+      "digitization_pct": 0.0,
+      "utilization_pct": 28.0,
+      "budget_allocated_crore": 74.0,
+      "anomaly_count": 1,
+      "portal_url": "https://kishanganj.nic.in"
+    },
+    {
+      "district": "Lakhisarai",
+      "dt_code": "227",
+      "division": "Munger",
+      "centroid": [
+        86.1378,
+        25.16204
+      ],
+      "doc_count": 5,
+      "project_count": 5,
+      "tender_count": 2,
+      "parsed_text_count": 5,
+      "fog_density": 0.34,
+      "digitization_pct": 66.2,
+      "utilization_pct": 26.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://lakhisarai.nic.in"
+    },
+    {
+      "district": "Madhepura",
+      "dt_code": "213",
+      "division": "Kosi",
+      "centroid": [
+        86.89715,
+        25.82151
+      ],
+      "doc_count": 6,
+      "project_count": 6,
+      "tender_count": 1,
+      "parsed_text_count": 3,
+      "fog_density": 0.59,
+      "digitization_pct": 41.0,
+      "utilization_pct": 61.7,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://madhepura.nic.in"
+    },
+    {
+      "district": "Madhubani",
+      "dt_code": "207",
+      "division": "Darbhanga",
+      "centroid": [
+        86.22184,
+        26.40194
+      ],
+      "doc_count": 13,
+      "project_count": 14,
+      "tender_count": 9,
+      "parsed_text_count": 13,
+      "fog_density": 0.16,
+      "digitization_pct": 84.2,
+      "utilization_pct": 38.7,
+      "budget_allocated_crore": 108.0,
+      "anomaly_count": 2,
+      "portal_url": "https://madhubani.nic.in"
+    },
+    {
+      "district": "Munger",
+      "dt_code": "226",
+      "division": "Munger",
+      "centroid": [
+        86.52475,
+        25.20941
+      ],
+      "doc_count": 19,
+      "project_count": 20,
+      "tender_count": 9,
+      "parsed_text_count": 17,
+      "fog_density": 0.08,
+      "digitization_pct": 92.0,
+      "utilization_pct": 41.5,
+      "budget_allocated_crore": 696.0,
+      "anomaly_count": 0,
+      "portal_url": "https://munger.nic.in"
+    },
+    {
+      "district": "Muzaffarpur",
+      "dt_code": "216",
+      "division": "Tirhut",
+      "centroid": [
+        85.32923,
+        26.15189
+      ],
+      "doc_count": 3,
+      "project_count": 4,
+      "tender_count": 1,
+      "parsed_text_count": 3,
+      "fog_density": 0.38,
+      "digitization_pct": 61.8,
+      "utilization_pct": 25.2,
+      "budget_allocated_crore": 218.0,
+      "anomaly_count": 1,
+      "portal_url": "https://muzaffarpur.nic.in"
+    },
+    {
+      "district": "Nalanda",
+      "dt_code": "229",
+      "division": "Patna",
+      "centroid": [
+        85.44841,
+        25.21839
+      ],
+      "doc_count": 6,
+      "project_count": 7,
+      "tender_count": 1,
+      "parsed_text_count": 5,
+      "fog_density": 0.41,
+      "digitization_pct": 59.3,
+      "utilization_pct": 27.7,
+      "budget_allocated_crore": 412.0,
+      "anomaly_count": 0,
+      "portal_url": "https://nalanda.nic.in"
+    },
+    {
+      "district": "Nawada",
+      "dt_code": "237",
+      "division": "Magadh",
+      "centroid": [
+        85.58914,
+        24.8101
+      ],
+      "doc_count": 7,
+      "project_count": 7,
+      "tender_count": 6,
+      "parsed_text_count": 7,
+      "fog_density": 0.29,
+      "digitization_pct": 70.8,
+      "utilization_pct": 44.3,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://nawada.nic.in"
+    },
+    {
+      "district": "Patna",
+      "dt_code": "230",
+      "division": "Patna",
+      "centroid": [
+        85.22822,
+        25.45456
+      ],
+      "doc_count": 368,
+      "project_count": 370,
+      "tender_count": 23,
+      "parsed_text_count": 141,
+      "fog_density": 0.34,
+      "digitization_pct": 66.1,
+      "utilization_pct": 23.1,
+      "budget_allocated_crore": 5129.0,
+      "anomaly_count": 24,
+      "portal_url": "https://patna.nic.in"
+    },
+    {
+      "district": "Purnia",
+      "dt_code": "211",
+      "division": "Purnia",
+      "centroid": [
+        87.40376,
+        25.81483
+      ],
+      "doc_count": 2,
+      "project_count": 3,
+      "tender_count": 1,
+      "parsed_text_count": 1,
+      "fog_density": 0.68,
+      "digitization_pct": 32.0,
+      "utilization_pct": 44.0,
+      "budget_allocated_crore": 64.0,
+      "anomaly_count": 0,
+      "portal_url": "https://purnea.nic.in"
+    },
+    {
+      "district": "Rohtas",
+      "dt_code": "234",
+      "division": "Patna",
+      "centroid": [
+        84.02614,
+        24.97907
+      ],
+      "doc_count": 8,
+      "project_count": 9,
+      "tender_count": 7,
+      "parsed_text_count": 8,
+      "fog_density": 0.27,
+      "digitization_pct": 73.0,
+      "utilization_pct": 46.1,
+      "budget_allocated_crore": 142.0,
+      "anomaly_count": 1,
+      "portal_url": "https://rohtas.nic.in"
+    },
+    {
+      "district": "Saharsa",
+      "dt_code": "214",
+      "division": "Kosi",
+      "centroid": [
+        86.59054,
+        25.81426
+      ],
+      "doc_count": 6,
+      "project_count": 7,
+      "tender_count": 2,
+      "parsed_text_count": 5,
+      "fog_density": 0.41,
+      "digitization_pct": 59.3,
+      "utilization_pct": 28.3,
+      "budget_allocated_crore": 52.0,
+      "anomaly_count": 0,
+      "portal_url": "https://saharsa.nic.in"
+    },
+    {
+      "district": "Samastipur",
+      "dt_code": "221",
+      "division": "Darbhanga",
+      "centroid": [
+        85.86587,
+        25.77396
+      ],
+      "doc_count": 9,
+      "project_count": 10,
+      "tender_count": 6,
+      "parsed_text_count": 9,
+      "fog_density": 0.25,
+      "digitization_pct": 75.2,
+      "utilization_pct": 37.8,
+      "budget_allocated_crore": 188.0,
+      "anomaly_count": 0,
+      "portal_url": "https://samastipur.nic.in"
+    },
+    {
+      "district": "Saran",
+      "dt_code": "219",
+      "division": "Saran",
+      "centroid": [
+        84.82651,
+        25.90338
+      ],
+      "doc_count": 9,
+      "project_count": 10,
+      "tender_count": 5,
+      "parsed_text_count": 9,
+      "fog_density": 0.25,
+      "digitization_pct": 75.2,
+      "utilization_pct": 31.2,
+      "budget_allocated_crore": 96.0,
+      "anomaly_count": 2,
+      "portal_url": "https://saran.nic.in"
+    },
+    {
+      "district": "Sheikhpura",
+      "dt_code": "228",
+      "division": "Munger",
+      "centroid": [
+        85.83893,
+        25.12618
+      ],
+      "doc_count": 11,
+      "project_count": 11,
+      "tender_count": 1,
+      "parsed_text_count": 1,
+      "fog_density": 0.7,
+      "digitization_pct": 29.8,
+      "utilization_pct": 13.6,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 2,
+      "portal_url": "https://sheikhpura.nic.in"
+    },
+    {
+      "district": "Sheohar",
+      "dt_code": "205",
+      "division": "Tirhut",
+      "centroid": [
+        85.30145,
+        26.49779
+      ],
+      "doc_count": 5,
+      "project_count": 5,
+      "tender_count": 2,
+      "parsed_text_count": 5,
+      "fog_density": 0.34,
+      "digitization_pct": 66.2,
+      "utilization_pct": 26.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://sheohar.nic.in"
+    },
+    {
+      "district": "Sitamarhi",
+      "dt_code": "206",
+      "division": "Tirhut",
+      "centroid": [
+        85.55202,
+        26.58493
+      ],
+      "doc_count": 16,
+      "project_count": 17,
+      "tender_count": 5,
+      "parsed_text_count": 6,
+      "fog_density": 0.43,
+      "digitization_pct": 56.6,
+      "utilization_pct": 53.2,
+      "budget_allocated_crore": 39.0,
+      "anomaly_count": 1,
+      "portal_url": "https://sitamarhi.nic.in"
+    },
+    {
+      "district": "Siwan",
+      "dt_code": "218",
+      "division": "Saran",
+      "centroid": [
+        84.38639,
+        26.16165
+      ],
+      "doc_count": 2,
+      "project_count": 3,
+      "tender_count": 0,
+      "parsed_text_count": 2,
+      "fog_density": 0.41,
+      "digitization_pct": 59.5,
+      "utilization_pct": 40.0,
+      "budget_allocated_crore": 34.0,
+      "anomaly_count": 0,
+      "portal_url": "https://siwan.nic.in"
+    },
+    {
+      "district": "Supaul",
+      "dt_code": "208",
+      "division": "Kosi",
+      "centroid": [
+        86.80823,
+        26.24479
+      ],
+      "doc_count": 4,
+      "project_count": 4,
+      "tender_count": 3,
+      "parsed_text_count": 4,
+      "fog_density": 0.36,
+      "digitization_pct": 64.0,
+      "utilization_pct": 40.0,
+      "budget_allocated_crore": 0.0,
+      "anomaly_count": 0,
+      "portal_url": "https://supaul.nic.in"
+    },
+    {
+      "district": "Vaishali",
+      "dt_code": "220",
+      "division": "Tirhut",
+      "centroid": [
+        85.36684,
+        25.76758
+      ],
+      "doc_count": 4,
+      "project_count": 5,
+      "tender_count": 2,
+      "parsed_text_count": 3,
+      "fog_density": 0.5,
+      "digitization_pct": 50.2,
+      "utilization_pct": 32.2,
+      "budget_allocated_crore": 165.0,
+      "anomaly_count": 0,
+      "portal_url": "https://vaishali.nic.in"
+    },
+    {
+      "district": "West Champaran",
+      "dt_code": "203",
+      "division": "Tirhut",
+      "centroid": [
+        84.3378,
+        27.08097
+      ],
+      "doc_count": 1,
+      "project_count": 2,
+      "tender_count": 0,
+      "parsed_text_count": 1,
+      "fog_density": 0.43,
+      "digitization_pct": 57.2,
+      "utilization_pct": 55.0,
+      "budget_allocated_crore": 155.0,
+      "anomaly_count": 0,
+      "portal_url": "https://westchamparan.nic.in"
+    }
+  ]
+}

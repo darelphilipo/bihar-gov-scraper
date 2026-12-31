@@ -23,3 +23,8 @@ tmp/
 .cache/
 *.log
 .DS_Store
+
+# OpenBihar 3D web build outputs & synced public data copy
+web/node_modules/
+web/dist/
+web/public/data/

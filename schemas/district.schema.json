@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/darelphilipo/bihar-gov-scraper/schemas/district.schema.json",
+  "title": "OpenBihar 3D District Rollup Metrics",
+  "type": "object",
+  "required": ["generated_at", "districts"],
+  "properties": {
+    "generated_at": { "type": "string" },
+    "districts": {
+      "type": "array",
+      "minItems": 38,
+      "maxItems": 38,
+      "items": {
+        "type": "object",
+        "required": [
+          "district",
+          "dt_code",
+          "division",
+          "centroid",
+          "doc_count",
+          "project_count",
+          "fog_density",
+          "digitization_pct",
+          "utilization_pct",
+          "anomaly_count"
+        ],
+        "properties": {
+          "district": { "type": "string" },
+          "dt_code": { "type": "string" },
+          "division": { "type": "string" },
+          "centroid": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": { "type": "number" }
+          },
+          "doc_count": { "type": "integer", "minimum": 0 },
+          "project_count": { "type": "integer", "minimum": 0 },
+          "tender_count": { "type": "integer", "minimum": 0 },
+          "parsed_text_count": { "type": "integer", "minimum": 0 },
+          "fog_density": { "type": "number", "minimum": 0, "maximum": 1 },
+          "digitization_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "utilization_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "budget_allocated_crore": { "type": "number", "minimum": 0 },
+          "anomaly_count": { "type": "integer", "minimum": 0 },
+          "portal_url": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -190,17 +190,26 @@ def run_pipeline(args: argparse.Namespace) -> int:
 
     merged, newly_added = merge_records(existing, all_kept)
 
-    # Download PDFs/Office docs for newly added (or not-yet-hashed) Bihar records
+    # Download PDFs/Office docs for newly added records first, then backfill older un-archived PDFs
     pdfs_downloaded = 0
     if args.download_pdfs and args.max_pdfs > 0:
-        download_candidates = [
+        priority = {"bihar_apex": 0, "bihar_departments": 1, "central_gov": 2, "bihar_districts": 3}
+        new_ids = {r.doc_id for r in newly_added}
+        fresh_candidates = [
             r
             for r in newly_added
             if (r.file_ext and f".{r.file_ext}" in DOCUMENT_EXTENSIONS)
         ]
-        # Prioritize Bihar apex & state departments first, then districts
-        priority = {"bihar_apex": 0, "bihar_departments": 1, "central_gov": 2, "bihar_districts": 3}
-        download_candidates.sort(key=lambda r: (priority.get(r.source_group, 9), r.published_date or ""), reverse=False)
+        fresh_candidates.sort(key=lambda r: (priority.get(r.source_group, 9), r.published_date or ""))
+        backfill_candidates = [
+            r
+            for r in merged.values()
+            if r.doc_id not in new_ids
+            and not r.file_sha256
+            and (r.file_ext and f".{r.file_ext}" in DOCUMENT_EXTENSIONS)
+        ]
+        backfill_candidates.sort(key=lambda r: (priority.get(r.source_group, 9), r.published_date or ""))
+        download_candidates = fresh_candidates + backfill_candidates
 
         for rec in download_candidates:
             if pdfs_downloaded >= args.max_pdfs:

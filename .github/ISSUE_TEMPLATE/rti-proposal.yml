@@ -1,0 +1,31 @@
+name: "RTI & Civic Proposal Cluster"
+description: "Upvote or submit a formal RTI Act 2005 draft or civic infrastructure proposal for a Bihar block/district."
+title: "[RTI / Proposal] "
+labels: ["rti-draft", "civic-proposal"]
+body:
+  - type: input
+    id: district
+    attributes:
+      label: District & Block
+      placeholder: "e.g. Muzaffarpur / Musahri"
+    validations:
+      required: true
+  - type: input
+    id: department
+    attributes:
+      label: Target Department / PIO
+      placeholder: "e.g. Urban Development Department / Road Construction Dept"
+    validations:
+      required: true
+  - type: textarea
+    id: rti_text
+    attributes:
+      label: Draft RTI Questions or Civic Proposal
+      placeholder: "Paste the generated RTI draft from OpenBihar 3D or list your specific information requests..."
+    validations:
+      required: true
+  - type: input
+    id: refs
+    attributes:
+      label: Related Reality Check Issues / Project IDs
+      placeholder: "e.g. #12, #15, demo-muzaffarpur-07"

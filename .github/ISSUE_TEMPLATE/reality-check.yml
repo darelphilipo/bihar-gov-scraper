@@ -1,0 +1,54 @@
+name: "Reality Check (Ground Truth Dispute)"
+description: "Report ground reality for a Bihar infrastructure project or document (photo evidence, coordinates, delay, or status dispute)."
+title: "[Reality Check] "
+labels: ["reality-check", "ground-truth"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for submitting a **Pull Request for Reality** to OpenBihar 3D!
+        Every report here is public, auditable, and cannot be silently deleted.
+  - type: input
+    id: project_id
+    attributes:
+      label: Project / Document ID
+      placeholder: "e.g. demo-begusarai-03 or 6b90ccd6025b64ba"
+    validations:
+      required: true
+  - type: input
+    id: district
+    attributes:
+      label: District & Block
+      placeholder: "e.g. Begusarai / Barauni"
+    validations:
+      required: true
+  - type: dropdown
+    id: dispute_type
+    attributes:
+      label: Issue Category
+      options:
+        - "Marked completed on portal, actually incomplete/damaged"
+        - "Stalled or abandoned work"
+        - "Missing or inaccurate geo-coordinates"
+        - "Quality defect / pothole / drainage failure"
+        - "Cost overrun / tender irregularity"
+        - "Data correction / OCR error"
+    validations:
+      required: true
+  - type: input
+    id: coords
+    attributes:
+      label: GPS Coordinates (Latitude, Longitude)
+      placeholder: "e.g. 25.4186, 86.1357"
+  - type: textarea
+    id: description
+    attributes:
+      label: What did you observe on the ground?
+      placeholder: "Describe exact location, landmark, date visited, and discrepancy with official record..."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Timestamped Photo / Video / Document Links
+      placeholder: "Paste image links, drag & drop photos into GitHub, or link official docs..."

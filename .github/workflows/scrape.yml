@@ -63,7 +63,7 @@ jobs:
       - name: Compute release tag
         id: meta
         run: |
-          TAG="docs-$(date -u +%Y-%m-%d)"
+          TAG="docs-$(date -u +%Y-%m-%d-%H%M)"
           echo "release_tag=${TAG}" >> "$GITHUB_OUTPUT"
 
       - name: Run Scrapling Bihar pipeline
@@ -92,6 +92,11 @@ jobs:
           fi
           python -m scraper "${ARGS[@]}"
 
+      - name: Rebuild & validate OpenBihar 3D twin data
+        run: |
+          python scripts/build_twin_data.py
+          python scripts/validate_schemas.py
+
       - name: Package downloaded documents for artifact & Release
         id: pack
         run: |
@@ -112,6 +117,8 @@ jobs:
             data/index.json
             data/index.csv
             data/status.json
+            data/twin/*.json
+            data/twin/*.geojson
             tmp/*.zip
             tmp/*.json
           retention-days: 30
@@ -125,14 +132,10 @@ jobs:
         run: |
           ZIP_FILE="tmp/bihar-gov-${TAG}.zip"
           MANIFEST="tmp/bihar-gov-${TAG}-manifest.json"
-          if gh release view "${TAG}" >/dev/null 2>&1; then
-            gh release upload "${TAG}" "${ZIP_FILE}" "${MANIFEST}" --clobber
-          else
-            gh release create "${TAG}" "${ZIP_FILE}" "${MANIFEST}" \
-              --title "Bihar Gov Documents (${TAG})" \
-              --notes "Automated Scrapling archive of newly collected Bihar & Central-Gov (Bihar-filtered) PDFs and office documents. See \`data/index.csv\` and \`data/docs_text/\` for searchable metadata and extracted text." \
-              --latest
-          fi
+          gh release create "${TAG}" "${ZIP_FILE}" "${MANIFEST}" \
+            --title "Bihar Gov Documents (${TAG})" \
+            --notes "Automated Scrapling archive of newly collected Bihar & Central-Gov (Bihar-filtered) PDFs and office documents. See \`data/index.csv\`, \`data/docs_text/\`, and **OpenBihar 3D** for searchable metadata." \
+            --latest
 
       - name: Commit updated indexes and extracted Markdown text
         run: |

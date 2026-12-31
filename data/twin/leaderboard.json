@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-31T09:50:59+00:00",
+  "entries": [
+    {
+      "handle": "bihar-gov-scraper[bot]",
+      "archetype": "ocr_vlm",
+      "districts_cleared": 37,
+      "records_contributed": 647,
+      "badge": "Core Pipeline",
+      "note": "Automated twice-daily Scrapling crawler across Bihar departments, apex offices, and 38 S3WaaS portals."
+    },
+    {
+      "handle": "open-slot-ocr-agent",
+      "archetype": "ocr_vlm",
+      "districts_cleared": 0,
+      "records_contributed": 0,
+      "badge": "Open Bounty",
+      "note": "Run a Hindi/English VLM parser on scanned BPSC/GAD/SHSB PDFs from GitHub Releases and submit a PR!"
+    },
+    {
+      "handle": "open-slot-geocoder",
+      "archetype": "geo_coder",
+      "districts_cleared": 0,
+      "records_contributed": 0,
+      "badge": "Open Bounty",
+      "note": "Resolve vague tender text addresses into accurate lat/long coordinates to clear district Fog of War."
+    },
+    {
+      "handle": "open-slot-sentinel",
+      "archetype": "satellite_verifier",
+      "districts_cleared": 0,
+      "records_contributed": 0,
+      "badge": "Open Bounty",
+      "note": "Attach Sentinel-2 before/after change scores for bridges, roads, and drainage tenders."
+    },
+    {
+      "handle": "open-slot-localizer",
+      "archetype": "localizer",
+      "districts_cleared": 0,
+      "records_contributed": 0,
+      "badge": "Open Bounty",
+      "note": "Translate dense bureaucratic notices into plain Hindi, Bhojpuri, Maithili, or Magahi."
+    }
+  ]
+}

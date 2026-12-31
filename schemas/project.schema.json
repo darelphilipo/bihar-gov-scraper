@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/darelphilipo/bihar-gov-scraper/schemas/project.schema.json",
+  "title": "OpenBihar 3D Civic Project FeatureCollection",
+  "type": "object",
+  "required": ["type", "features"],
+  "properties": {
+    "type": { "const": "FeatureCollection" },
+    "generated_at": { "type": "string" },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "geometry", "properties"],
+        "properties": {
+          "type": { "const": "Feature" },
+          "geometry": {
+            "type": "object",
+            "required": ["type", "coordinates"],
+            "properties": {
+              "type": { "const": "Point" },
+              "coordinates": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": { "type": "number" }
+              }
+            }
+          },
+          "properties": {
+            "type": "object",
+            "required": [
+              "id",
+              "title",
+              "district",
+              "department",
+              "category",
+              "status",
+              "year",
+              "source_kind",
+              "source_url"
+            ],
+            "properties": {
+              "id": { "type": "string", "minLength": 3 },
+              "title": { "type": "string", "minLength": 3 },
+              "district": { "type": "string", "minLength": 2 },
+              "block": { "type": "string" },
+              "department": { "type": "string" },
+              "category": {
+                "enum": ["road", "bridge", "school", "health", "water", "tender", "notification", "press_release", "gazette"]
+              },
+              "status": {
+                "enum": ["completed", "in_progress", "delayed", "stalled", "unverified"]
+              },
+              "year": { "type": "integer", "minimum": 2018, "maximum": 2030 },
+              "published_date": { "type": "string" },
+              "budget_crore": { "type": ["number", "null"], "minimum": 0 },
+              "contractor": { "type": "string" },
+              "deadline": { "type": "string" },
+              "completion_pct": { "type": "integer", "minimum": 0, "maximum": 100 },
+              "has_exact_coords": { "type": "boolean" },
+              "digitized": { "type": "boolean" },
+              "source_kind": { "enum": ["live_scraped", "community_verified", "sample_demo"] },
+              "source_url": { "type": "string", "minLength": 5 },
+              "release_asset": { "type": "string" },
+              "language": { "type": "string" },
+              "summaries": {
+                "type": "object",
+                "properties": {
+                  "en": { "type": "string" },
+                  "hi": { "type": "string" },
+                  "bho": { "type": "string" },
+                  "mai": { "type": "string" }
+                }
+              },
+              "satellite_confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+              "anomaly_flag": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

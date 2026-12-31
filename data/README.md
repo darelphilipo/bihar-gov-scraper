@@ -1,9 +1,9 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2026-12-30T20:19:04+00:00`
-- **Total unique Bihar documents:** **645**
-- **New documents in last run:** **78**
-- **PDFs downloaded in last run:** **30**
+- **Last updated (UTC):** `2026-12-31T07:57:46+00:00`
+- **Total unique Bihar documents:** **647**
+- **New documents in last run:** **2**
+- **PDFs downloaded in last run:** **2**
 
 ## Counts by Source Group
 
@@ -11,7 +11,7 @@
 | --- | ---: |
 | `bihar_apex` | 148 |
 | `bihar_departments` | 265 |
-| `bihar_districts` | 230 |
+| `bihar_districts` | 232 |
 | `central_gov` | 2 |
 
 ## Source Health (Last Run)
@@ -34,12 +34,12 @@
 | State Health Society, Bihar (SHSB) | `bihar_apex` | OK | 40 / 40 | (SSL chain fallback) |
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
-| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 14 |  |
-| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 15 |  |
+| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 15 |  |
+| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 14 |  |
 | Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 0 / 10 |  |
 | Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 10 |  |
 | Araria District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Araria District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
+| Araria District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
 | Araria District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
 | Arwal District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Arwal District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
@@ -48,7 +48,7 @@
 | Aurangabad District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
 | Aurangabad District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Banka District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Banka District (Tenders) | `bihar_districts` | OK | 7 / 7 |  |
+| Banka District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
 | Banka District (Recruitment) | `bihar_districts` | OK | 9 / 9 |  |
 | Begusarai District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Begusarai District (Tenders) | `bihar_districts` | OK | 10 / 10 |  |
@@ -123,7 +123,7 @@
 | Purnea District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Purnea District (Recruitment) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Rohtas District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Rohtas District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
+| Rohtas District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Rohtas District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Saharsa District (Public Notice) | `bihar_districts` | OK | 2 / 2 |  |
 | Saharsa District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
@@ -159,6 +159,8 @@
 | --- | --- | --- | --- | --- |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2026-12-31 | Rohtas District (Tenders) | [Mines & Geology](https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/12/17986982014682.pdf) | `tender` | Rohtas |
+| 2026-12-30 | Araria District (Tenders) | [Notice Inviting Tenders for Bookshelves under the Chief Minister’s Area Development Scheme – District Planning](https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17987032083399.pdf) | `tender` | Araria |
 | 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Runnisaidpur,Bathnaha,Sonba](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986293074181.pdf) | `notification` | Sitamarhi |
 | 2026-12-30 | Sitamarhi District (Recruitment) | [L1375Dt30-12-2026: General Notice, District Supply Office Sitamarhi.](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986188771337.pdf) | `notification` | Sitamarhi |
 | 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block –Bathnaha, Sonbarsa, Parihar)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986280498240.pdf) | `notification` | Sitamarhi |
@@ -175,5 +177,3 @@
 | 2026-12-30 | Chief Minister Secretariat Press Releases | [गोलघर की ऐतिहासिक गरिमा को मिलेगा नया आयाम सौंदर्गीकरण से संवरेगा परिसर - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11648) | `press_release` | - |
 | 2026-12-30 | Chief Minister Secretariat Press Releases | [स्टेच्यू ऑफ विजडम के नाम से डॉ० राजेंद्र प्रसाद की पटना में सबसे बड़ी प्रतिमा लगाई जाएगी - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11647) | `press_release` | Patna |
 | 2026-12-30 | Jehanabad District (Public Notice) | [A cordial invitation to participate in the Investors’ Summit and to make industrial investments.](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986119082837.pdf) | `notice` | Jehanabad |
-| 2026-12-30 | Chief Minister Secretariat Press Releases | [पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ के नाम से जाना जाएगा पटना जंक्शन का पेडेस्ट्रियन सब-वे मुख्यमंत्री ने कि](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11645) | `press_release` | Patna |
-| 2026-12-30 | Supaul District (Tenders) | [short-term quotation notice (Notice No. 04/2026–27) from the District Institute of Education and Training (DIE](https://cdn.s3waas.gov.in/s367f7fb873eaf29526a11a9b7ac33bfac/uploads/2026/12/17980214359239.pdf) | `tender` | Supaul |

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T07:57:46+00:00",
+  "generated_at": "2026-12-31T20:37:57+00:00",
   "run_meta": {
-    "started_at": "2026-12-31T07:50:36+00:00",
-    "finished_at": "2026-12-31T07:57:46+00:00",
+    "started_at": "2026-12-31T20:28:44+00:00",
+    "finished_at": "2026-12-31T20:37:57+00:00",
     "group": "all",
     "sources_attempted": 134,
     "sources_ok": 98,
     "sources_skipped": 36,
     "sources_failed": 0,
-    "new_documents": 2,
-    "total_documents": 647,
-    "pdfs_downloaded": 2,
-    "release_tag": "docs-2026-12-31"
+    "new_documents": 68,
+    "total_documents": 715,
+    "pdfs_downloaded": 30,
+    "release_tag": "docs-2026-12-31-2028"
   },
   "sources": [
     {
@@ -47,8 +47,8 @@
       "url": "https://state.bihar.gov.in/home/",
       "http_status": 200,
       "ssl_insecure_fallback": true,
-      "items_found": 14,
-      "items_kept": 14,
+      "items_found": 12,
+      "items_kept": 12,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -99,8 +99,8 @@
       "url": "https://state.bihar.gov.in/rdd/",
       "http_status": 200,
       "ssl_insecure_fallback": true,
-      "items_found": 16,
-      "items_kept": 16,
+      "items_found": 14,
+      "items_kept": 14,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -242,8 +242,8 @@
       "url": "https://www.pib.gov.in/indexd.aspx?reg=3&lang=2",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 14,
-      "items_kept": 0,
+      "items_found": 15,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -256,7 +256,7 @@
       "http_status": 200,
       "ssl_insecure_fallback": false,
       "items_found": 10,
-      "items_kept": 0,
+      "items_kept": 2,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -632,8 +632,8 @@
       "url": "https://eastchamparan.nic.in/notice_category/public-notice/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 1,
-      "items_kept": 1,
+      "items_found": 4,
+      "items_kept": 4,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -658,8 +658,8 @@
       "url": "https://eastchamparan.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 3,
+      "items_kept": 3,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -723,8 +723,8 @@
       "url": "https://gopalganj.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 4,
-      "items_kept": 4,
+      "items_found": 3,
+      "items_kept": 3,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1243,8 +1243,8 @@
       "url": "https://nalanda.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 4,
-      "items_kept": 4,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1269,8 +1269,8 @@
       "url": "https://nawada.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 6,
-      "items_kept": 6,
+      "items_found": 5,
+      "items_kept": 5,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1412,8 +1412,8 @@
       "url": "https://saharsa.nic.in/notice_category/public-notice/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1425,8 +1425,8 @@
       "url": "https://saharsa.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1594,8 +1594,8 @@
       "url": "https://sheohar.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:50:59+00:00",
+  "generated_at": "2026-12-31T20:37:57+00:00",
   "districts": [
     {
       "district": "Araria",
@@ -180,13 +180,13 @@
         84.92177,
         26.61802
       ],
-      "doc_count": 4,
-      "project_count": 5,
+      "doc_count": 7,
+      "project_count": 8,
       "tender_count": 0,
-      "parsed_text_count": 3,
-      "fog_density": 0.5,
-      "digitization_pct": 50.2,
-      "utilization_pct": 17.2,
+      "parsed_text_count": 6,
+      "fog_density": 0.37,
+      "digitization_pct": 62.9,
+      "utilization_pct": 14.5,
       "budget_allocated_crore": 48.0,
       "anomaly_count": 1,
       "portal_url": "https://eastchamparan.nic.in"
@@ -199,13 +199,13 @@
         84.93455,
         24.69687
       ],
-      "doc_count": 17,
-      "project_count": 18,
+      "doc_count": 19,
+      "project_count": 20,
       "tender_count": 8,
       "parsed_text_count": 8,
-      "fog_density": 0.36,
-      "digitization_pct": 64.1,
-      "utilization_pct": 32.8,
+      "fog_density": 0.34,
+      "digitization_pct": 65.9,
+      "utilization_pct": 30.5,
       "budget_allocated_crore": 324.0,
       "anomaly_count": 0,
       "portal_url": "https://gaya.nic.in"
@@ -484,15 +484,15 @@
         85.22822,
         25.45456
       ],
-      "doc_count": 368,
-      "project_count": 370,
-      "tender_count": 23,
-      "parsed_text_count": 141,
+      "doc_count": 430,
+      "project_count": 432,
+      "tender_count": 29,
+      "parsed_text_count": 165,
       "fog_density": 0.34,
       "digitization_pct": 66.1,
-      "utilization_pct": 23.1,
+      "utilization_pct": 22.5,
       "budget_allocated_crore": 5129.0,
-      "anomaly_count": 24,
+      "anomaly_count": 29,
       "portal_url": "https://patna.nic.in"
     },
     {
@@ -579,13 +579,13 @@
         84.82651,
         25.90338
       ],
-      "doc_count": 9,
-      "project_count": 10,
+      "doc_count": 10,
+      "project_count": 11,
       "tender_count": 5,
       "parsed_text_count": 9,
-      "fog_density": 0.25,
-      "digitization_pct": 75.2,
-      "utilization_pct": 31.2,
+      "fog_density": 0.28,
+      "digitization_pct": 72.0,
+      "utilization_pct": 29.3,
       "budget_allocated_crore": 96.0,
       "anomaly_count": 2,
       "portal_url": "https://saran.nic.in"

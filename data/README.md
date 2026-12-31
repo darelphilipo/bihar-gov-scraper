@@ -1,18 +1,18 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2026-12-31T07:57:46+00:00`
-- **Total unique Bihar documents:** **647**
-- **New documents in last run:** **2**
-- **PDFs downloaded in last run:** **2**
+- **Last updated (UTC):** `2026-12-31T20:37:57+00:00`
+- **Total unique Bihar documents:** **715**
+- **New documents in last run:** **68**
+- **PDFs downloaded in last run:** **30**
 
 ## Counts by Source Group
 
 | Group | Documents |
 | --- | ---: |
 | `bihar_apex` | 148 |
-| `bihar_departments` | 265 |
-| `bihar_districts` | 232 |
-| `central_gov` | 2 |
+| `bihar_departments` | 327 |
+| `bihar_districts` | 235 |
+| `central_gov` | 5 |
 
 ## Source Health (Last Run)
 
@@ -20,11 +20,11 @@
 | --- | --- | --- | ---: | --- |
 | General Administration Department (GAD), Bihar | `bihar_departments` | OK | 9 / 9 | (SSL chain fallback) |
 | Finance Department, Bihar | `bihar_departments` | OK | 40 / 40 | (SSL chain fallback) |
-| Home Department, Bihar | `bihar_departments` | OK | 14 / 14 | (SSL chain fallback) |
+| Home Department, Bihar | `bihar_departments` | OK | 12 / 12 | (SSL chain fallback) |
 | Education Department, Bihar | `bihar_departments` | OK | 40 / 40 | (SSL chain fallback) |
 | Health Department, Bihar | `bihar_departments` | OK | 7 / 7 | (SSL chain fallback) |
 | Department of Industries, Bihar | `bihar_departments` | OK | 15 / 15 | (SSL chain fallback) |
-| Rural Development Department, Bihar | `bihar_departments` | OK | 16 / 16 | (SSL chain fallback) |
+| Rural Development Department, Bihar | `bihar_departments` | OK | 14 / 14 | (SSL chain fallback) |
 | Information & Public Relations Dept (PRDBihar) | `bihar_departments` | OK | 0 / 0 | (SSL chain fallback) |
 | Water Resources Department, Bihar | `bihar_departments` | OK | 0 / 0 | (SSL chain fallback) |
 | Chief Minister Secretariat Press Releases | `bihar_apex` | OK | 40 / 40 |  |
@@ -35,8 +35,8 @@
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
 | Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 15 |  |
-| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 14 |  |
-| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 0 / 10 |  |
+| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 1 / 15 |  |
+| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 2 / 10 |  |
 | Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 10 |  |
 | Araria District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Araria District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
@@ -65,14 +65,14 @@
 | Darbhanga District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Darbhanga District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Darbhanga District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
-| East Champaran District (Public Notice) | `bihar_districts` | OK | 1 / 1 |  |
+| East Champaran District (Public Notice) | `bihar_districts` | OK | 4 / 4 |  |
 | East Champaran District (Tenders) | `bihar_districts` | OK | 0 / 0 |  |
-| East Champaran District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
+| East Champaran District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Gaya District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Gaya District (Tenders) | `bihar_districts` | OK | 8 / 8 |  |
 | Gaya District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Gopalganj District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Gopalganj District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
+| Gopalganj District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
 | Gopalganj District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Jamui District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Jamui District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
@@ -112,9 +112,9 @@
 | NIC District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Nalanda District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Nalanda District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
-| Nalanda District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
+| Nalanda District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Nawada District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Nawada District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
+| Nawada District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Nawada District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Patna District (Public Notice) | `bihar_districts` | OK | 2 / 2 |  |
 | Patna District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
@@ -125,8 +125,8 @@
 | Rohtas District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Rohtas District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Rohtas District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
-| Saharsa District (Public Notice) | `bihar_districts` | OK | 2 / 2 |  |
-| Saharsa District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
+| Saharsa District (Public Notice) | `bihar_districts` | OK | 1 / 1 |  |
+| Saharsa District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Saharsa District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Samastipur District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Samastipur District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
@@ -139,7 +139,7 @@
 | Sheikhpura District (Recruitment) | `bihar_districts` | OK | 10 / 10 |  |
 | Sheohar District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Sheohar District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
-| Sheohar District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
+| Sheohar District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Sitamarhi District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Sitamarhi District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Sitamarhi District (Recruitment) | `bihar_districts` | OK | 10 / 10 |  |
@@ -159,6 +159,10 @@
 | --- | --- | --- | --- | --- |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2026-12-31 | East Champaran District (Public Notice) | [Public notic DSR](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987191353067.pdf) | `notice` | East Champaran |
+| 2026-12-31 | East Champaran District (Public Notice) | [DSR Info & Public Relation Dpt (1)](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987187833119.pdf) | `notice` | East Champaran |
+| 2026-12-31 | East Champaran District (Public Notice) | [DSR East Champaran](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987181979166.pdf) | `notice` | East Champaran |
+| 2026-12-31 | Press Information Bureau (PIB) India - Hindi | [केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का...](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357830) | `press_release` | Saran |
 | 2026-12-31 | Rohtas District (Tenders) | [Mines & Geology](https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/12/17986982014682.pdf) | `tender` | Rohtas |
 | 2026-12-30 | Araria District (Tenders) | [Notice Inviting Tenders for Bookshelves under the Chief Minister’s Area Development Scheme – District Planning](https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17987032083399.pdf) | `tender` | Araria |
 | 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Runnisaidpur,Bathnaha,Sonba](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986293074181.pdf) | `notification` | Sitamarhi |
@@ -173,7 +177,3 @@
 | 2026-12-30 | Jehanabad District (Public Notice) | [District Mining Office, Collectorate, Jehanabad – Public Notice. Memo No. 1529, Dated 29/12/26](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986243423188.pdf) | `notice` | Jehanabad |
 | 2026-12-30 | Bhagalpur District (Tenders) | [Prohibition and Excise Office, Bhagalpur:-Notice of Auction of Confiscated Vehicles](https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2026/12/17986209649585.pdf) | `tender` | Bhagalpur |
 | 2026-12-30 | Araria District (Recruitment) | [Notice regarding claims and objections concerning applications received for the post of Nurse at the Specializ](https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17986270253478.pdf) | `tender` | Araria |
-| 2026-12-30 | Chief Minister Secretariat Press Releases | [वैशाली में लिच्छवी विश्वविद्यालय और मुंगेर में अंग राज कर्ण वानिकी विश्वविद्यालय की होगी स्थापना उच्च शिक्षा क](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11646) | `press_release` | Munger |
-| 2026-12-30 | Chief Minister Secretariat Press Releases | [गोलघर की ऐतिहासिक गरिमा को मिलेगा नया आयाम सौंदर्गीकरण से संवरेगा परिसर - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11648) | `press_release` | - |
-| 2026-12-30 | Chief Minister Secretariat Press Releases | [स्टेच्यू ऑफ विजडम के नाम से डॉ० राजेंद्र प्रसाद की पटना में सबसे बड़ी प्रतिमा लगाई जाएगी - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11647) | `press_release` | Patna |
-| 2026-12-30 | Jehanabad District (Public Notice) | [A cordial invitation to participate in the Investors’ Summit and to make industrial investments.](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986119082837.pdf) | `notice` | Jehanabad |

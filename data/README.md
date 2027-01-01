@@ -1,17 +1,17 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2026-12-31T20:37:57+00:00`
-- **Total unique Bihar documents:** **715**
-- **New documents in last run:** **68**
+- **Last updated (UTC):** `2027-01-01T08:06:25+00:00`
+- **Total unique Bihar documents:** **725**
+- **New documents in last run:** **10**
 - **PDFs downloaded in last run:** **30**
 
 ## Counts by Source Group
 
 | Group | Documents |
 | --- | ---: |
-| `bihar_apex` | 148 |
+| `bihar_apex` | 153 |
 | `bihar_departments` | 327 |
-| `bihar_districts` | 235 |
+| `bihar_districts` | 240 |
 | `central_gov` | 5 |
 
 ## Source Health (Last Run)
@@ -34,10 +34,10 @@
 | State Health Society, Bihar (SHSB) | `bihar_apex` | OK | 40 / 40 | (SSL chain fallback) |
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
-| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 15 |  |
-| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 1 / 15 |  |
-| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 2 / 10 |  |
-| Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 10 |  |
+| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 7 |  |
+| Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 15 |  |
+| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | FAIL | 0 / 0 | HTTP 404 |
+| Reserve Bank of India (RBI) Notifications RSS | `central_gov` | FAIL | 0 / 0 | HTTP 404 |
 | Araria District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Araria District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
 | Araria District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
@@ -72,7 +72,7 @@
 | Gaya District (Tenders) | `bihar_districts` | OK | 8 / 8 |  |
 | Gaya District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Gopalganj District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Gopalganj District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
+| Gopalganj District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
 | Gopalganj District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Jamui District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Jamui District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
@@ -99,8 +99,8 @@
 | Madhepura District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Madhepura District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Madhubani District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Madhubani District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
-| Madhubani District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
+| Madhubani District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
+| Madhubani District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Munger District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Munger District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Munger District (Recruitment) | `bihar_districts` | OK | 6 / 6 |  |
@@ -132,7 +132,7 @@
 | Samastipur District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Samastipur District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Saran District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Saran District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
+| Saran District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Saran District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Sheikhpura District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Sheikhpura District (Tenders) | `bihar_districts` | OK | 0 / 0 |  |
@@ -157,8 +157,17 @@
 
 | Date | Source | Title | Type | District |
 | --- | --- | --- | --- | --- |
+| 2027-01-31 | Chief Minister Secretariat Press Releases | [मुख्यमंत्री ने राज्यवासियों को नववर्ष की हार्दिक बधाई एवं शुभकामनायें दी](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11651) | `press_release` | - |
+| 2027-01-31 | Chief Minister Secretariat Press Releases | [गंगा नदी पर बनने वाले विक्रमशिला-कटरिया नवगछिया रेल परियोजना के तहत रेल पुल के ऊपर 4 लेन सड़क बनाया जायेगा- सम](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11650) | `press_release` | - |
+| 2027-01-31 | Chief Minister Secretariat Press Releases | [पूर्व मुख्यमंत्री स्व० कृष्ण बल्लभ सहाय जी की जयंती पर उन्हें नमन किया गया](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11649) | `press_release` | Gaya |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2027-01-01 | Saran District (Recruitment) | [Regarding interviews and practical tests for the recruitment of Class IV staff at KGBV.](https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2027/01/17987788764228.pdf) | `notification` | Saran |
+| 2027-01-01 | Saran District (Tenders) | [Tender Notice for the supply of manpower/staff for the District Hub for Empowerment of Women, Saran, One Stop ](https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2027/01/17987906346884.pdf) | `tender` | Saran |
+| 2027-01-01 | Lakhisarai District (Recruitment) | [Training Schedule](https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2019/03/2019030216.pdf) | `notice` | Lakhisarai |
+| 2027-01-01 | Lakhisarai District (Recruitment) | [Notice For Medical Board](https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2019/04/2019040267.pdf) | `notice` | Lakhisarai |
+| 2026-12-31 | Governor of Bihar (Lok Bhavan) Press Releases | [Hon’ble Governor paid homage to the late Naveen Kishore Prasad Sinha on his death anniversary.](https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2027/01/202701011569438271.pdf) | `press_release` | - |
+| 2026-12-31 | Governor of Bihar (Lok Bhavan) Press Releases | [Hon’ble Governor paid homage to former Chief Minister Late Krishna Ballabh Sahay on his birth anniversary.](https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2027/01/202701011723497819.pdf) | `press_release` | - |
 | 2026-12-31 | East Champaran District (Public Notice) | [Public notic DSR](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987191353067.pdf) | `notice` | East Champaran |
 | 2026-12-31 | East Champaran District (Public Notice) | [DSR Info & Public Relation Dpt (1)](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987187833119.pdf) | `notice` | East Champaran |
 | 2026-12-31 | East Champaran District (Public Notice) | [DSR East Champaran](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987181979166.pdf) | `notice` | East Champaran |
@@ -168,12 +177,3 @@
 | 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Runnisaidpur,Bathnaha,Sonba](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986293074181.pdf) | `notification` | Sitamarhi |
 | 2026-12-30 | Sitamarhi District (Recruitment) | [L1375Dt30-12-2026: General Notice, District Supply Office Sitamarhi.](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986188771337.pdf) | `notification` | Sitamarhi |
 | 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block –Bathnaha, Sonbarsa, Parihar)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986280498240.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Bairgania,Parihar) Sitamarh](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986222459846.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Runnisaidpur)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986307441803.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Dumra)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986204311308.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Riga, Suppi, Mejarganj)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986270886621.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block – Bairgania)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986218761894.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Dumra) Sitamarhi Sadar Subd](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986212617507.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Jehanabad District (Public Notice) | [District Mining Office, Collectorate, Jehanabad – Public Notice. Memo No. 1529, Dated 29/12/26](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2026/12/17986243423188.pdf) | `notice` | Jehanabad |
-| 2026-12-30 | Bhagalpur District (Tenders) | [Prohibition and Excise Office, Bhagalpur:-Notice of Auction of Confiscated Vehicles](https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2026/12/17986209649585.pdf) | `tender` | Bhagalpur |
-| 2026-12-30 | Araria District (Recruitment) | [Notice regarding claims and objections concerning applications received for the post of Nurse at the Specializ](https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17986270253478.pdf) | `tender` | Araria |

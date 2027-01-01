@@ -1,36 +1,36 @@
 {
-  "generated_at": "2027-01-01T08:06:26+00:00",
-  "total_documents": 725,
+  "generated_at": "2027-01-01T20:54:57+00:00",
+  "total_documents": 797,
   "counts_by_group": {
-    "bihar_apex": 153,
-    "bihar_departments": 327,
-    "bihar_districts": 240,
+    "bihar_apex": 154,
+    "bihar_departments": 388,
+    "bihar_districts": 250,
     "central_gov": 5
   },
   "counts_by_type": {
     "gazette": 3,
     "notice": 22,
-    "notification": 448,
-    "press_release": 93,
-    "tender": 159
+    "notification": 505,
+    "press_release": 97,
+    "tender": 170
   },
   "counts_by_language": {
     "bilingual": 28,
-    "en": 558,
-    "hi": 139
+    "en": 607,
+    "hi": 162
   },
   "run_meta": {
-    "started_at": "2027-01-01T08:00:40+00:00",
-    "finished_at": "2027-01-01T08:06:25+00:00",
+    "started_at": "2027-01-01T20:46:35+00:00",
+    "finished_at": "2027-01-01T20:54:57+00:00",
     "group": "all",
     "sources_attempted": 134,
-    "sources_ok": 96,
+    "sources_ok": 98,
     "sources_skipped": 36,
-    "sources_failed": 2,
-    "new_documents": 10,
-    "total_documents": 725,
+    "sources_failed": 0,
+    "new_documents": 72,
+    "total_documents": 797,
     "pdfs_downloaded": 30,
-    "release_tag": "docs-2027-01-01-0800"
+    "release_tag": "docs-2027-01-01-2046"
   },
   "documents": [
     {
@@ -57,7 +57,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T08:02:17+00:00",
-      "last_seen": "2027-01-01T08:02:17+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "779c885f9b900336",
@@ -83,7 +83,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T08:02:17+00:00",
-      "last_seen": "2027-01-01T08:02:17+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "56a4591ecbe36d44",
@@ -110,7 +110,7 @@
         "district:Gaya"
       ],
       "first_seen": "2027-01-01T08:02:17+00:00",
-      "last_seen": "2027-01-01T08:02:17+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "718f3033f7885800",
@@ -137,7 +137,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5689c3db1f28550b",
@@ -163,7 +163,138 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:11+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "2d691375ecf0f200",
+      "source_id": "dist_siwan_tenders",
+      "source_name": "Siwan District (Tenders)",
+      "source_group": "bihar_districts",
+      "title": "Notice Inviting Quotations.",
+      "url": "https://cdn.s3waas.gov.in/s30d0fd7c6e093f7b804fa0150b875b868/uploads/2027/01/17987957797226.pdf",
+      "page_url": "https://siwan.nic.in/notice_category/tenders/",
+      "published_date": "2027-01-01",
+      "doc_type": "tender",
+      "department": "District Administration, Siwan",
+      "district": "Siwan",
+      "summary": "Notice Inviting Quotations. | 01/01/2027 | 07/01/2027 | View (981 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "data/docs_text/bihar_districts/2d691375ecf0f200.md",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar-native-portal"
+      ],
+      "first_seen": "2027-01-01T20:51:37+00:00",
+      "last_seen": "2027-01-01T20:51:37+00:00"
+    },
+    {
+      "doc_id": "6d62277a359e332b",
+      "source_id": "dist_madhubani_tenders",
+      "source_name": "Madhubani District (Tenders)",
+      "source_group": "bihar_districts",
+      "title": "Tender for CCTV",
+      "url": "https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2027/01/17988001292590.pdf",
+      "page_url": "https://madhubani.nic.in/notice_category/tenders/",
+      "published_date": "2027-01-01",
+      "doc_type": "tender",
+      "department": "District Administration, Madhubani",
+      "district": "Madhubani",
+      "summary": "Tender for CCTV | 01/01/2027 | 18/01/2027 | View (414 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "data/docs_text/bihar_districts/6d62277a359e332b.md",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar-native-portal"
+      ],
+      "first_seen": "2027-01-01T20:50:37+00:00",
+      "last_seen": "2027-01-01T20:50:37+00:00"
+    },
+    {
+      "doc_id": "f74e47ba83c348ca",
+      "source_id": "dist_bhagalpur_tenders",
+      "source_name": "Bhagalpur District (Tenders)",
+      "source_group": "bihar_districts",
+      "title": "Ganga Pump Canal Division, Kahalgaon (Bhagalpur): Re-auction Notice No. 08/2026-27",
+      "url": "https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2027/01/17987989535839.pdf",
+      "page_url": "https://bhagalpur.nic.in/notice_category/tenders/",
+      "published_date": "2027-01-01",
+      "doc_type": "tender",
+      "department": "District Administration, Bhagalpur",
+      "district": "Bhagalpur",
+      "summary": "Re-auction Notice No. 08/2026-27 (Letter No. 1901) | 01/01/2027 | 17/01/2027 | View (1 MB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "data/docs_text/bihar_districts/f74e47ba83c348ca.md",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Bhagalpur"
+      ],
+      "first_seen": "2027-01-01T20:49:37+00:00",
+      "last_seen": "2027-01-01T20:49:37+00:00"
+    },
+    {
+      "doc_id": "2fe02d6f9fee9de2",
+      "source_id": "dist_bhagalpur_tenders",
+      "source_name": "Bhagalpur District (Tenders)",
+      "source_group": "bihar_districts",
+      "title": "Ganga Pump Canal Division, Kahalgaon (Bhagalpur): Notice for Very Short-Term Auction No. 09/2026-27",
+      "url": "https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2027/01/17987999487428.pdf",
+      "page_url": "https://bhagalpur.nic.in/notice_category/tenders/",
+      "published_date": "2027-01-01",
+      "doc_type": "tender",
+      "department": "District Administration, Bhagalpur",
+      "district": "Bhagalpur",
+      "summary": "Notice for Very Short-Term Auction No. 09/2026-27 (Letter No. 1902) | 01/01/2027 | 17/01/2027 | View (1 MB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "data/docs_text/bihar_districts/2fe02d6f9fee9de2.md",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Bhagalpur"
+      ],
+      "first_seen": "2027-01-01T20:49:37+00:00",
+      "last_seen": "2027-01-01T20:49:37+00:00"
+    },
+    {
+      "doc_id": "2e6571d436cba5fa",
+      "source_id": "bihar_cm_press",
+      "source_name": "Chief Minister Secretariat Press Releases",
+      "source_group": "bihar_apex",
+      "title": "वर्ष 2027 में बिहार को दोगुनी गति से विकास के पथ पर आगे बढ़ाने का लक्ष्य - सम्राट",
+      "url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11652",
+      "page_url": "https://cm.bihar.gov.in/users/preessrelease.aspx",
+      "published_date": "2027-01-01",
+      "doc_type": "press_release",
+      "department": "Chief Minister Secretariat",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 86237,
+      "file_sha256": "4c56043e104f57a485c0acd0fe1ee0d3d3b76b4073d7b7bef89e1b9c510b352c",
+      "text_path": "data/docs_text/bihar_apex/2e6571d436cba5fa.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 10,
+      "matched_terms": [
+        "bihar",
+        "बिहार"
+      ],
+      "first_seen": "2027-01-01T20:48:12+00:00",
+      "last_seen": "2027-01-01T20:48:12+00:00"
     },
     {
       "doc_id": "5b8c680b616bdaec",
@@ -189,7 +320,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:04:46+00:00",
-      "last_seen": "2027-01-01T08:04:46+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "bf0c689dd908a961",
@@ -215,7 +346,7 @@
         "district:Saran"
       ],
       "first_seen": "2027-01-01T08:04:45+00:00",
-      "last_seen": "2027-01-01T08:04:45+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "eb132a93c80402f4",
@@ -241,7 +372,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:03:50+00:00",
-      "last_seen": "2027-01-01T08:03:50+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "55afa76ccb0b30de",
@@ -267,7 +398,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:03:50+00:00",
-      "last_seen": "2027-01-01T08:03:50+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "fb6eadad1282bbcd",
@@ -293,7 +424,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:02:20+00:00",
-      "last_seen": "2027-01-01T08:02:20+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "66b4d267fb3256e8",
@@ -319,7 +450,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:02:20+00:00",
-      "last_seen": "2027-01-01T08:02:20+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "aee2930ca745efd1",
@@ -345,7 +476,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-31T20:31:29+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a6b5a7deb8480b23",
@@ -371,7 +502,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-31T20:31:29+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9ec8719413ca0b5c",
@@ -397,7 +528,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-31T20:31:29+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "85c19f2007140c17",
@@ -449,7 +580,33 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-31T07:56:13+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "53f3038f224bc70f",
+      "source_id": "dist_madhepura_tenders",
+      "source_name": "Madhepura District (Tenders)",
+      "source_group": "bihar_districts",
+      "title": "Department of Revenue and Land Reforms (Directorate of Land Acquisition) Office of the Collector/Additional Collector-cum-Appropriate Government (Collectorate, Madhepura)",
+      "url": "https://cdn.s3waas.gov.in/s3138bb0696595b338afbab333c555292a/uploads/2026/12/17987066579158.pdf",
+      "page_url": "https://madhepura.nic.in/notice_category/tenders/",
+      "published_date": "2026-12-30",
+      "doc_type": "tender",
+      "department": "District Administration, Madhepura",
+      "district": "Madhepura",
+      "summary": "30/12/2026 | 30/03/2027 | View (3 MB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Madhepura"
+      ],
+      "first_seen": "2027-01-01T20:50:34+00:00",
+      "last_seen": "2027-01-01T20:50:34+00:00"
     },
     {
       "doc_id": "80630970096250d1",
@@ -475,7 +632,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-31T07:52:52+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "fb8bd3be0158ca32",
@@ -501,7 +658,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f13750ffe5ae0da8",
@@ -527,7 +684,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b47482b6ead667d9",
@@ -553,7 +710,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8c943b1370f5bd68",
@@ -579,7 +736,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "769cff3ed2c31007",
@@ -605,7 +762,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "71f797dab209a094",
@@ -631,7 +788,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6dcc88ef6ca538b9",
@@ -657,7 +814,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "48764d7a8e7db1c7",
@@ -683,7 +840,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1638545746355ced",
@@ -709,7 +866,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0ec685385b09adce",
@@ -735,7 +892,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-30T20:13:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "eda7b066586dc49c",
@@ -761,7 +918,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-30T20:12:56+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "67f07fcc064db95c",
@@ -787,7 +944,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-30T20:12:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e82b8ec54277d2e4",
@@ -815,7 +972,7 @@
         "district:Vaishali"
       ],
       "first_seen": "2026-12-30T20:12:08+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c1dccf40b3b7fb82",
@@ -841,7 +998,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-30T20:12:08+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7f2dfdb23220ba91",
@@ -868,7 +1025,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-30T20:12:08+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c68d85303ab55b40",
@@ -894,7 +1051,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-30T07:50:19+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c4deb7ef7506ecd7",
@@ -921,7 +1078,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-30T07:49:04+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d6fbcad07a8a2bd5",
@@ -1000,7 +1157,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:03:19+00:00",
-      "last_seen": "2027-01-01T08:03:19+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "872283857f2be797",
@@ -1026,7 +1183,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-30T20:12:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2fb87a87a635e761",
@@ -1078,7 +1235,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-29T20:45:32+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "3f6a0842bd45df31",
@@ -1131,7 +1288,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-29T20:44:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c6d1514fbaf7fb8a",
@@ -1157,7 +1314,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "fdd7e690362ce737",
@@ -1183,7 +1340,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c4a628e33481207d",
@@ -1210,7 +1367,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8db4118813da8ea8",
@@ -1237,7 +1394,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "825cbf9b466c1cb6",
@@ -1263,7 +1420,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7d7247e257bbd210",
@@ -1289,7 +1446,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5d5eb9d94d40d127",
@@ -1315,7 +1472,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4251e8f2c5e6bd4b",
@@ -1341,7 +1498,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "154a357a45c0ae1a",
@@ -1367,7 +1524,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1350e84566be9391",
@@ -1393,7 +1550,33 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "6193795debf275b4",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation and rollout of Comprehensive Financial Management System (CFMS)",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/corrigendum-241026_0001.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-12-28",
+      "doc_type": "tender",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:02+00:00",
+      "last_seen": "2027-01-01T20:47:02+00:00"
     },
     {
       "doc_id": "15b572fd458ee923",
@@ -1523,7 +1706,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "99efad79b515b044",
@@ -1575,7 +1758,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:07+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6b90ccd6025b64ba",
@@ -1627,7 +1810,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "db6038f82e80c866",
@@ -1653,7 +1836,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b8c975921959c23a",
@@ -1679,7 +1862,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b3b253c9fd16afb2",
@@ -1705,7 +1888,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a171afb37dfe6c7d",
@@ -1731,7 +1914,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "86ef84d43fc2b3fb",
@@ -1757,7 +1940,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "80006fba3b623167",
@@ -1783,7 +1966,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "655d292d716b554f",
@@ -1809,7 +1992,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "596b13cf1c33e7b3",
@@ -1835,7 +2018,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "544de066fe800925",
@@ -1861,7 +2044,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "295a055ad88f1166",
@@ -1887,7 +2070,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1cbc8b6064e300d8",
@@ -1913,7 +2096,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "16c29d35b8b4d4a2",
@@ -1939,7 +2122,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0e8e2e7f1ad5e953",
@@ -1965,7 +2148,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "de485a58b09a5399",
@@ -1993,7 +2176,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "dd8263bff972a1b5",
@@ -2020,7 +2203,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "cfca09f27dfdb2e9",
@@ -2047,7 +2230,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a6249285ccf558df",
@@ -2074,7 +2257,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9b889c85968d4779",
@@ -2101,7 +2284,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "632f1b6cde91e1b7",
@@ -2128,7 +2311,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2838cdb322a0008f",
@@ -2155,7 +2338,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0f96ca8f10891cc7",
@@ -2182,7 +2365,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c509ca032a44a88f",
@@ -2208,7 +2391,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "82a1af436c64c9a9",
@@ -2260,7 +2443,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "5c4f20f7a5e02450",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "आदेश ज्ञापांक- 1522 दिनांक- 22-12 -26 से आच्छादित सभी 914 प्रधानाध्यपको से सम्बंधित सूचना।",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/IMG_9115.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-12-27",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:26+00:00",
+      "last_seen": "2027-01-01T20:47:26+00:00"
     },
     {
       "doc_id": "883b9b9de42ac564",
@@ -2364,7 +2573,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ff7553b414691fdd",
@@ -2390,7 +2599,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e3697bb26920efb2",
@@ -2417,7 +2626,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b1ccb91e05dee8f4",
@@ -2443,7 +2652,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e8491e03642b147b",
@@ -2495,7 +2704,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-30T20:12:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9f28f99965ea7fd6",
@@ -2521,7 +2730,7 @@
         "district:Bhojpur"
       ],
       "first_seen": "2026-12-29T08:04:48+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "fbe21624716c7c77",
@@ -2547,7 +2756,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e59adec128aa70aa",
@@ -2600,7 +2809,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0227d744a2ebb770",
@@ -2627,7 +2836,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a6928dd4c18912e3",
@@ -2653,7 +2862,7 @@
         "district:Gopalganj"
       ],
       "first_seen": "2026-12-29T08:05:07+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "fd4195edf8bf95fe",
@@ -2680,7 +2889,7 @@
         "district:Bhojpur"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "50c9817834d1be86",
@@ -2706,7 +2915,7 @@
         "bihari"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "efe80bb71dca7c49",
@@ -2732,7 +2941,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "74167e5c93e12ac4",
@@ -2758,7 +2967,7 @@
         "district:Bhojpur"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e6a44d24e4fb8a2d",
@@ -2785,7 +2994,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "552202edd7a108e3",
@@ -2813,7 +3022,7 @@
         "बिहारी"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "409b1efb2b6bc83f",
@@ -2840,7 +3049,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1ddef174fc3f3ff8",
@@ -2869,7 +3078,34 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "426de9613ba2b6a2",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "शिक्षा विभाग से संबंधित माननीय न्यायालयों में दायर याचिकाओं आदि में तथ्य कथन विवरणी तैयार कर ससमय प्रतिशपथ पत्र दायर करने में सहयोग हेतु नए सुयोग्य इच्छुक अधिवक्ताओं से आवेदन आमंत्रित किया गया था। उक्त विज्ञापन के आलोक में प्राप्त आवेदनों की समीक्षा हेतु दिनांक 24.12.2026 को 06.30 बजे अप० में साक्षात्कार हेतु आमंत्रित किया जाता है।",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Scanned%20Document%2080.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-12-24",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "Gaya",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 8,
+      "matched_terms": [
+        "bihar",
+        "district:Gaya"
+      ],
+      "first_seen": "2027-01-01T20:47:26+00:00",
+      "last_seen": "2027-01-01T20:47:26+00:00"
     },
     {
       "doc_id": "c19949f923ec498b",
@@ -2976,7 +3212,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:32+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d6b731e3d0941ced",
@@ -3002,7 +3238,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:09+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "17fa0e8e326d302f",
@@ -3028,7 +3264,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "87634cb8a243155b",
@@ -3054,7 +3290,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9f093083688414ad",
@@ -3080,7 +3316,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:37+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4e78fa6e3bb1812a",
@@ -3106,7 +3342,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6a506d8d7080a433",
@@ -3132,7 +3368,7 @@
         "district:Gopalganj"
       ],
       "first_seen": "2026-12-29T08:05:07+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0685032a7cf49996",
@@ -3158,7 +3394,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0c737542cdf46365",
@@ -3184,7 +3420,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b0b758cc7bbd3bca",
@@ -3210,7 +3446,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "618b90fb186d160b",
@@ -3236,7 +3472,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "59f7949f8d01a9de",
@@ -3262,7 +3498,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d31bc2bb93ab40ee",
@@ -3288,7 +3524,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a3d78ac69005cf7c",
@@ -3314,7 +3550,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "71aad6f30e96a356",
@@ -3340,7 +3576,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "48ef488a8aa7d8b1",
@@ -3366,7 +3602,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "23868d1d9e63c42f",
@@ -3445,7 +3681,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:09+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "dc2b9f73000b4619",
@@ -3471,7 +3707,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9fa2100f07cb9fac",
@@ -3497,7 +3733,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:46+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f775b7ccc8fe83bb",
@@ -3523,7 +3759,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:45+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "54372d44116c3cf3",
@@ -3549,7 +3785,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2026-12-29T08:05:42+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "93b063084bfaa6d1",
@@ -3575,7 +3811,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6d4e87b2bfe7b5d3",
@@ -3601,7 +3837,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "339b1d31d45cb1d1",
@@ -3627,7 +3863,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c9586d2ac77ffdee",
@@ -3653,7 +3889,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:29:55+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ce9f18bf0ff23523",
@@ -3679,7 +3915,7 @@
         "district:Arwal"
       ],
       "first_seen": "2026-12-28T20:29:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "21dbbebe063c49bc",
@@ -3706,7 +3942,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5696f23cc71db35a",
@@ -3732,7 +3968,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "07cbe7a8cbdebc6a",
@@ -3758,7 +3994,34 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "52d02718a486c3f5",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "माननीय उच्च न्यायालय, पटना द्वारा सी0डब्लू0जे0सी0 सं0-11252/2025 में दिनांक-30.08.2025 एवं सी0डब्लू0जे0सी0 सं0-3802/2026 में दिनांक-28.07.2026 को पारित आदेश के आलोक में 914 प्रधानाध्यापक अभ्यर्थियो के विद्यालय आवंटन से संबंधित",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Letter%20No-1522%20%20Dated-22-12-2026.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-12-22",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "Patna",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 8,
+      "matched_terms": [
+        "bihar",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:26+00:00",
+      "last_seen": "2027-01-01T20:47:26+00:00"
     },
     {
       "doc_id": "148987a516e1fabe",
@@ -3865,7 +4128,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:02+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a0b4021e0cd807c2",
@@ -3891,7 +4154,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:29+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "840a8507f41542ba",
@@ -3917,7 +4180,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-29T08:05:14+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4d66bf11ccb8fc8f",
@@ -3943,7 +4206,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-29T08:05:14+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "bc6ab1db872dfe04",
@@ -3969,7 +4232,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1d200c09049f3b96",
@@ -3995,7 +4258,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1b2208d97374a65d",
@@ -4021,7 +4284,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5094496a783fb66c",
@@ -4100,7 +4363,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f09b6573320c9fab",
@@ -4126,7 +4389,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "15b331be9b51a708",
@@ -4152,7 +4415,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:11+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "3432c2e66d394063",
@@ -4178,7 +4441,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-29T08:04:56+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2dfa68bbccc16226",
@@ -4230,7 +4493,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8ff7f133047d0880",
@@ -4256,7 +4519,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:28+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "05a916a6de5c3a31",
@@ -4282,7 +4545,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "eaceed29137a9de7",
@@ -4309,7 +4572,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8c683addeb54ee5d",
@@ -4335,7 +4598,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-29T08:04:45+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0eb5021192c909cd",
@@ -4361,7 +4624,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-29T08:06:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ad5b62fc97c44b0e",
@@ -4413,7 +4676,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f32ce249d1384d3e",
@@ -4465,7 +4728,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ad47a27ede37ae43",
@@ -4491,7 +4754,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c49fe59f1380fab5",
@@ -4517,7 +4780,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b350e1e25990f2ce",
@@ -4543,7 +4806,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:41+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e672a3baea930610",
@@ -4569,7 +4832,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:37+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8305d104ff2e8ff1",
@@ -4596,7 +4859,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:29+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a82c6ffbd2ec24e6",
@@ -4622,7 +4885,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a721969fdf26a1eb",
@@ -4648,7 +4911,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "90f9ebed9e3bc399",
@@ -4675,7 +4938,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "802319f2d9de2439",
@@ -4701,7 +4964,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f82daa67b4ce0442",
@@ -4727,7 +4990,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "89780e617ffa98e8",
@@ -4754,7 +5017,7 @@
         "district:Banka"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "81b9725708c3dda4",
@@ -4783,7 +5046,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1af26446e14ee9ad",
@@ -4810,7 +5073,33 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "39ea3dea24db75fc",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "3302- Result Sheet for interview conducted on 15.12.2026 for engagement of HR Office Secretarial under MSME-ODR scheme aginst vide Adv No.-3136 dated 30.11.2026.",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/not-msme-3302-dtd-16-12-26.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2026-12-17",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:47+00:00",
+      "last_seen": "2027-01-01T20:47:47+00:00"
     },
     {
       "doc_id": "7d8ce20ae8a42615",
@@ -4941,7 +5230,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:10+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7611a3708584a573",
@@ -4968,7 +5257,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f3e3b88c465fa399",
@@ -4994,7 +5283,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:00+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "78e185d522a07c88",
@@ -5046,7 +5335,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "757026dbe6fbe98d",
@@ -5073,7 +5362,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "60a53aaf42cbb2c1",
@@ -5100,6 +5389,60 @@
       ],
       "first_seen": "2026-12-28T20:25:02+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "95f7d81527074e36",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "3296- Result Sheet for interview conducted on 15.12.2026 for engagement of HR Legal Consultant under MSME-ODR scheme aginst vide Adv No.-3136 dated 30.11.2026.",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/not-msme-3296-dtd-16-12-26.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2026-12-16",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:47+00:00",
+      "last_seen": "2027-01-01T20:47:47+00:00"
+    },
+    {
+      "doc_id": "2f20ccd7287fa308",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "माननीय उच्च न्यायालय, पटना सी0डब्ल्यू0जे0सी0 सख्या 11252/2025 में दिनांक 30.08.2025 के अनुपालन में दिनांक 20.08.2026 एवं सी0डब्ल्यू0जे0सी0 संख्या 3802/2026 मं दिनांक 01.09.2026 को पारित आदेश के आलोक में निर्णय लिया गया कि प्रधान शिक्षक के 2662 अभ्यर्थियों में से 1499 प्रधान शिक्षक अभ्यर्थियों को उनके द्वारा तीन-तीन जिला के विकल्प अथवा गृह जिला को ध्यान में रखकर यथा संभव समीपवर्ती जिला का आवंटन मैनुअली सूची। (उल्लेखनीय है कि राजस्व एवं भूमि सुधार विभाग (जनगणना कोषांग) के पत्रांक 309 दिनांक 16.12.2026 के आलोक में 1499 प्रधान शिक्षकों के योगदान की कार्रवाई जनगणना 2027 पूर्ण होने के उपरांत की जाएगी)।",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Order%20no.%203416%20dated%2016.12.2026_0001.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-12-16",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "Gaya",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 11,
+      "matched_terms": [
+        "bihar",
+        "district:Gaya",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:27+00:00",
+      "last_seen": "2027-01-01T20:47:27+00:00"
     },
     {
       "doc_id": "157a4312c55368d5",
@@ -5313,7 +5656,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:11+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "68ba6a3fce36888a",
@@ -5342,7 +5685,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "42f97a634861531e",
@@ -5368,7 +5711,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d6fe776b33aea61a",
@@ -5394,7 +5737,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2fa47a91f965b05a",
@@ -5420,7 +5763,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a499ba53fa66ec92",
@@ -5447,7 +5790,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "871e290d571385d1",
@@ -5473,7 +5816,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8231f48c1002c091",
@@ -5499,7 +5842,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "bace16acf6e5b87a",
@@ -5525,7 +5868,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4c03bee80ca10e7d",
@@ -5552,7 +5895,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0193863ea3f9defd",
@@ -5579,7 +5922,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0d1e9bc57e8cf9b0",
@@ -5634,6 +5977,32 @@
       ],
       "first_seen": "2026-12-28T20:24:29+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "fcc5ae65251657b7",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the disbursement of financial assistance to beneficiaries under the Pradhan Mantri Awas Yojana-Gramin for the financial year 2026-27 and subsequent years.",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/6660267_0001.pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-12-15",
+      "doc_type": "notification",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:58+00:00",
+      "last_seen": "2027-01-01T20:47:58+00:00"
     },
     {
       "doc_id": "2accb75a1ccf0e9e",
@@ -5737,7 +6106,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9e298f61af78c55d",
@@ -5763,7 +6132,7 @@
         "district:Purnea"
       ],
       "first_seen": "2026-12-29T08:06:15+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "72ee5ac4651ae14e",
@@ -5789,7 +6158,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ca85f8849a628dc1",
@@ -5815,7 +6184,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b497b6761d263a30",
@@ -5841,7 +6210,7 @@
         "district:Banka"
       ],
       "first_seen": "2026-12-29T08:04:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2ac67bf67f4e0f11",
@@ -5919,7 +6288,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6801869050da30f7",
@@ -5945,7 +6314,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e1f33f5dab310e35",
@@ -5972,7 +6341,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d796e931a3c5dc83",
@@ -5999,7 +6368,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ba5f20331a83d923",
@@ -6025,7 +6394,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "96ba5854e053925c",
@@ -6052,7 +6421,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4eff80b80573f437",
@@ -6079,7 +6448,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2640ad6a15359f36",
@@ -6105,7 +6474,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4e6338cf9d2bf567",
@@ -6132,6 +6501,32 @@
       ],
       "first_seen": "2026-12-28T20:25:21+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "95e92c2b6bc7678e",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Reference No. 6659927 Public Notice Regarding Withdrawal of Candidacy in Relation to a Tender",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/6659927_0001.pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-12-14",
+      "doc_type": "tender",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:57+00:00",
+      "last_seen": "2027-01-01T20:47:57+00:00"
     },
     {
       "doc_id": "70e5a48fe94b515d",
@@ -6235,7 +6630,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0ceebf86665e7228",
@@ -6287,7 +6682,7 @@
         "district:Saharsa"
       ],
       "first_seen": "2026-12-29T08:06:22+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4cca9ea2aaf5531d",
@@ -6313,7 +6708,7 @@
         "mithila"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c2fc7a3eb987db9a",
@@ -6339,7 +6734,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b4adaa329190eefb",
@@ -6365,7 +6760,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "230d3aa02dff335d",
@@ -6444,7 +6839,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "62f865b3be2f9289",
@@ -6470,7 +6865,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2cdc2219b539238e",
@@ -6496,7 +6891,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "dc3245313b8373b2",
@@ -6548,7 +6943,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a50b68245ce7d970",
@@ -6734,7 +7129,7 @@
         "district:Gopalganj"
       ],
       "first_seen": "2026-12-29T08:05:07+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "67ec8805572aa06a",
@@ -6786,7 +7181,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "15fb880cd7fc02b3",
@@ -6812,7 +7207,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c456cbcf91a458f4",
@@ -6840,6 +7235,110 @@
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
       "last_seen": "2026-12-30T07:52:07+00:00"
+    },
+    {
+      "doc_id": "7f87116b9c2c8afc",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Clarification Or Reply Regarding Claims and Objection of CA Firm as per RFP Criteria",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/Clarification_Reply%20Regarding%20Claim%20&%20Objection%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-12-10",
+      "doc_type": "tender",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:59+00:00",
+      "last_seen": "2027-01-01T20:47:59+00:00"
+    },
+    {
+      "doc_id": "c42cc4b282f85008",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "List of Disqualiafied CA Firms as per RFP Criteria",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/List%20of%20Disqualiafied%20CA%20Firms%20as%20per%20RFP%20Criteria%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-12-10",
+      "doc_type": "tender",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:58+00:00",
+      "last_seen": "2027-01-01T20:47:58+00:00"
+    },
+    {
+      "doc_id": "38dcdc7c936d2ac2",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Revised Final List of Qualified CA firms with Rank as per RFp Criteria",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/Revised%20Final%20List%20of%20Qualified%20CA%20firms%20with%20Rank%20as%20per%20RFp%20Criteria%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-12-10",
+      "doc_type": "tender",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:58+00:00",
+      "last_seen": "2027-01-01T20:47:58+00:00"
+    },
+    {
+      "doc_id": "571c9eea9031df8c",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "CORRIGENDUM - 02 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Institutions Banks NBFCs and FinTech Companies for Implementing Short-Term Salary/Pension Advance and Long-Term Salary/Pension-Based Loan Facilities for the Employees and Pensioners of the Govt. of Bihar.",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/EOI%20Corrigendum-02.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-12-10",
+      "doc_type": "press_release",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:02+00:00",
+      "last_seen": "2027-01-01T20:47:02+00:00"
     },
     {
       "doc_id": "5762b6f652b13223",
@@ -7231,7 +7730,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:28+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2775bac704cf4f5c",
@@ -7257,7 +7756,7 @@
         "district:Katihar"
       ],
       "first_seen": "2026-12-29T08:05:25+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8fc6e5623a815fdb",
@@ -7283,7 +7782,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5e330e7d445d9b78",
@@ -7415,6 +7914,32 @@
       ],
       "first_seen": "2026-12-28T20:23:49+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "c13b192dd15ad070",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the completion of houses for beneficiaries of the Pradhan Mantri Awas Yojana-Gramin (PMAY-G) under the Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan (PM-JANMAN) by 31.03.2027.",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/6614356%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-12-09",
+      "doc_type": "notification",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:58+00:00",
+      "last_seen": "2027-01-01T20:47:58+00:00"
     },
     {
       "doc_id": "a0af0a26fa72603e",
@@ -7727,7 +8252,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "85b7807ad248a5e0",
@@ -7753,7 +8278,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "eb54d53a12111709",
@@ -7860,6 +8385,58 @@
       ],
       "first_seen": "2026-12-28T20:25:22+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "15b338d8c92e6e1a",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "राज्य के सार्वजनिक पुस्तकालयों के विकास के लिए एक राज्य पुस्तकालय निधि की संरचना पुस्तकालयों हेतु (निजी कम्पनियों, संस्थानों, संस्थाओं एवं व्यक्तियों) से संबंधित सूचना।",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Library%20notice%20pdf-1.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-12-08",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:27+00:00",
+      "last_seen": "2027-01-01T20:47:27+00:00"
+    },
+    {
+      "doc_id": "658220696e6d227c",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "CORRIGENDUM - 01 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Institutions Banks NBFCs and FinTech Companies for Implementing Short-Term Salary/Pension Advance and Long-Term Salary/Pension-Based Loan Facilities for the Employees and Pensioners of the Govt. of Bihar.",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/EOI%20Corrigendum-01.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-12-08",
+      "doc_type": "press_release",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:02+00:00",
+      "last_seen": "2027-01-01T20:47:02+00:00"
     },
     {
       "doc_id": "380677c458c30b24",
@@ -8041,7 +8618,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d417b2df72738da5",
@@ -8067,7 +8644,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "33b22c78fd5822d8",
@@ -8093,7 +8670,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "09df2a92395b7089",
@@ -8119,7 +8696,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2f0a948a2c4ce3a4",
@@ -8145,7 +8722,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-29T08:06:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "902091b1497d810c",
@@ -8171,7 +8748,7 @@
         "district:Saharsa"
       ],
       "first_seen": "2026-12-29T08:06:23+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5ad4b28d112ebd86",
@@ -8223,7 +8800,7 @@
         "district:Katihar"
       ],
       "first_seen": "2026-12-29T08:05:25+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f56cda35d5ddc6d7",
@@ -8249,7 +8826,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8e1ccbdb8be9fbeb",
@@ -8275,7 +8852,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d2541aa97557fb5b",
@@ -8353,7 +8930,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:44+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1f1ba91afffb1860",
@@ -8406,7 +8983,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6a4f4f7b14aca794",
@@ -8432,7 +9009,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2a6448cdbaa3476b",
@@ -8510,7 +9087,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:25+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "bbec68957030fd1e",
@@ -8536,7 +9113,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-29T08:05:00+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5377d2e6b0558f85",
@@ -8562,7 +9139,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "38b561b62b0b30f4",
@@ -8588,7 +9165,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e2c782a2bba05895",
@@ -8640,7 +9217,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "455c5c16f3127e17",
@@ -8666,7 +9243,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "28613d1e1eedf150",
@@ -8692,7 +9269,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "27c293c7adf92125",
@@ -8744,7 +9321,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e301a5508b865e66",
@@ -8770,7 +9347,7 @@
         "district:Muzaffarpur"
       ],
       "first_seen": "2026-12-29T08:05:56+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ba4ee86cbae66fc3",
@@ -8796,7 +9373,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c13205f12e1bc88d",
@@ -8822,7 +9399,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "94af1e20ffcb2402",
@@ -8848,7 +9425,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e55116eee274e73a",
@@ -8874,7 +9451,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:11+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "eeabcc3fe2a267a0",
@@ -8900,7 +9477,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5e17475ae6e896d4",
@@ -8926,7 +9503,7 @@
         "district:Vaishali"
       ],
       "first_seen": "2026-12-29T08:06:57+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "145c4a505925d6c0",
@@ -8952,7 +9529,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "60d06e9ffc926b54",
@@ -8978,7 +9555,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "577fc66f102e933a",
@@ -9057,7 +9634,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-29T08:06:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1f3e90c9d670729f",
@@ -9190,6 +9767,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "f08aa1d3ec08a59b",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "शिक्षा विभाग से संबंधित माननीय न्यायालयों में दायर याचिकाओं आदि में तथ्य कथन विवरणी तैयार कर ससमय प्रतिशपथ दायर करने हेतु सहयोग हेतु विभाग में पूर्व से विद्यमान पैनल तथा विभाग से संलग्न कार्यालयों में नये सुयोग्य अधिवक्ताओं को सम्मिलित करने से संबंधित",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Press%20vigyapti.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-12-01",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:27+00:00",
+      "last_seen": "2027-01-01T20:47:27+00:00"
+    },
+    {
       "doc_id": "2959adf84a10b73c",
       "source_id": "bihar_education",
       "source_name": "Education Department, Bihar",
@@ -9317,7 +9920,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b10417389358660d",
@@ -9395,7 +9998,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1f4add21ca10ad4e",
@@ -9525,7 +10128,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e10f3b06e2df16c9",
@@ -9551,7 +10154,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ce2ca8f2cb557c33",
@@ -9577,7 +10180,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "cce69f8053e87893",
@@ -9603,7 +10206,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c279f277ca0e4940",
@@ -9629,7 +10232,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a49751b7e449b605",
@@ -9655,7 +10258,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a19ec34a3b392ea3",
@@ -9681,7 +10284,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8ba57df9dcc3e4c0",
@@ -9707,7 +10310,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "73207bcb5ddc81c5",
@@ -9733,7 +10336,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "658d9fc0f20ef203",
@@ -9759,7 +10362,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "43e6abd03c7fe79a",
@@ -9785,7 +10388,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "356016f838a9f442",
@@ -9811,7 +10414,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4ffd4e2019b02a36",
@@ -9837,7 +10440,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7db2d52111f5fcf9",
@@ -9863,7 +10466,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9d72f7337ca2eb0b",
@@ -9915,7 +10518,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "45e69834f6b60606",
@@ -9941,7 +10544,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:20+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "43608eb9f494bd19",
@@ -10019,7 +10622,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "10b1185c3a8c898d",
@@ -10046,7 +10649,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7b5655d4832da8c4",
@@ -10099,7 +10702,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8877f5c6e1d4809e",
@@ -10151,7 +10754,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:32+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0ecc58a973531af8",
@@ -10203,7 +10806,33 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:32+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "df9cd9091facae37",
+      "source_id": "bihar_gad",
+      "source_name": "General Administration Department (GAD), Bihar",
+      "source_group": "bihar_departments",
+      "title": "पत्रांक 21001 विभिन्न लोक कार्यक्रमों / राजकीय समारोहों का शुभारंभ / शिलान्यास /उद्घाटन कार्यक्रमों में स्थानीय सांसद / विधान मंडल के सदस्य / अन्य जन प्रतिनिधियों को अनिवार्य रूप से आमंत्रित किये जाने के संबंध में",
+      "url": "https://state.bihar.gov.in/gad/cache/1/02-Jan-27/SHOW_DOCS/21001%20(2).pdf",
+      "page_url": "https://state.bihar.gov.in/gad/CitizenHome.html",
+      "published_date": "2026-11-18",
+      "doc_type": "notification",
+      "department": "General Administration Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:46:48+00:00",
+      "last_seen": "2027-01-01T20:46:48+00:00"
     },
     {
       "doc_id": "e93459ccd7f3b8c3",
@@ -10359,7 +10988,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:48+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "05b0ff2c33d91b33",
@@ -10385,7 +11014,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b4e4656b2182b0b7",
@@ -10620,7 +11249,33 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "11d7bf4d1c7e4a13",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding payment of salaries of employees before the festivals Diwali and Chhath.",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/10258.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-11-06",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:02+00:00",
+      "last_seen": "2027-01-01T20:47:02+00:00"
     },
     {
       "doc_id": "4aa70ad6b61024a1",
@@ -10724,7 +11379,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f524fc48aa45dde0",
@@ -10802,7 +11457,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8f0c8e6ebce8fc9c",
@@ -10828,7 +11483,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "3a6d4b987e95256d",
@@ -10854,7 +11509,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "95602b297e82340a",
@@ -10906,7 +11561,33 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "6b2c3969b6f5c539",
+      "source_id": "bihar_gad",
+      "source_name": "General Administration Department (GAD), Bihar",
+      "source_group": "bihar_departments",
+      "title": "अधिसूचना 19063 वर्ष 2027 में अवकाश की सूची.",
+      "url": "https://state.bihar.gov.in/gad/cache/1/02-Jan-27/SHOW_DOCS/19063.pdf",
+      "page_url": "https://state.bihar.gov.in/gad/CitizenHome.html",
+      "published_date": "2026-10-15",
+      "doc_type": "notification",
+      "department": "General Administration Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:46:49+00:00",
+      "last_seen": "2027-01-01T20:46:49+00:00"
     },
     {
       "doc_id": "43e5f9287df80b0e",
@@ -11036,7 +11717,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8f899d35da127033",
@@ -11062,7 +11743,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "661d923f787735ec",
@@ -11088,7 +11769,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e9f364332af4de08",
@@ -11114,7 +11795,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:28+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a1d567624950eb81",
@@ -11192,7 +11873,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ea8b6643cc89cacb",
@@ -11244,7 +11925,111 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "ded60efb90c263b0",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the publication of the merit list for the appointment of Specialist Doctors on a contractual basis under the Home Department (Prison).",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/2.Final%20merit%20LIst%20OF%20Specialist%20Doctor.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-10-06",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:14+00:00",
+      "last_seen": "2027-01-01T20:47:14+00:00"
+    },
+    {
+      "doc_id": "6b1a23fc1a7ffa9f",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the cancellation of the candidature of 20 applicants who applied for engagement as General Doctors on a contractual basis under the Home Department (Prison).",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/3.General%20Doctors%20Candidature%20cancelled.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-10-06",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:14+00:00",
+      "last_seen": "2027-01-01T20:47:14+00:00"
+    },
+    {
+      "doc_id": "58d165976cbb29bf",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the cancellation of the candidature of 03 applicants who applied for engagement as Specialist Doctors on a contractual basis under the Home Department (Prison).",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/4.Specialist%20Doctors%20Candidature%20Cancelled.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-10-06",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:14+00:00",
+      "last_seen": "2027-01-01T20:47:14+00:00"
+    },
+    {
+      "doc_id": "c3f39fbc53dfb69d",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the publication of the merit list for the appointment of general doctors on a contractual basis under the Home Department (Prison).",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/1_Final%20Merit%20List%20Of%20General%20Doctors_compressed%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-10-06",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:13+00:00",
+      "last_seen": "2027-01-01T20:47:13+00:00"
     },
     {
       "doc_id": "8a87529ecb410cd6",
@@ -11687,7 +12472,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4fa76cd74217ed54",
@@ -11713,7 +12498,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:13+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ad97c665a8dc05f4",
@@ -11739,7 +12524,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8837d2f72042aaa4",
@@ -11765,7 +12550,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "722449932b4d25c9",
@@ -11791,7 +12576,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "19a498184ad97593",
@@ -11817,7 +12602,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "fea9748fea72abee",
@@ -11843,7 +12628,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "bd630362df2a0ac6",
@@ -11869,7 +12654,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "945ab8388d8537a1",
@@ -11895,7 +12680,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6b0acece00b45f99",
@@ -11921,7 +12706,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1571d4c69dd9166c",
@@ -11947,7 +12732,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9977c1329e528773",
@@ -11973,7 +12758,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "94e14ac5c0dd0f54",
@@ -11999,7 +12784,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7704eb645f0d4f17",
@@ -12025,7 +12810,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2daa8d2eb5e9a7d6",
@@ -12051,7 +12836,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c423acfdb530a430",
@@ -12077,7 +12862,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:32+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "789d09d90dd30be0",
@@ -12103,7 +12888,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "639d4e362a066fb2",
@@ -12129,7 +12914,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f85b8af4927e1bd9",
@@ -12155,7 +12940,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "99e1077453f1130d",
@@ -12181,7 +12966,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "87b9502f0db74aa0",
@@ -12207,7 +12992,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5235665df5640c50",
@@ -12233,7 +13018,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "469f717f7afe45be",
@@ -12259,7 +13044,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "39e6a5e37e5e8bfc",
@@ -12285,7 +13070,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "19831be544b182e5",
@@ -12311,7 +13096,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9727b0cf4002ebce",
@@ -12337,7 +13122,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:32+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "78fa4fd794cbd60d",
@@ -12363,7 +13148,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2e0d6ad73126440b",
@@ -12415,7 +13200,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "3060deb53432d761",
@@ -12441,7 +13226,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ea089913385359aa",
@@ -12467,7 +13252,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "1fe45cae012c0088",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "गृह विभाग (कारा) अंतर्गत संविदा आधारित सामान्य एवं विशेषज्ञ चिकित्सकों के नियोजन हेतु दिनांक-08.09.2026 से 11.09.2026 तक आयोजित किये गये वाॅक-इन-इन्टरव्यू में उपस्थित अभ्यर्थियों द्वारा जाँच दल के समक्ष प्रस्तुत किये गये सूचनाओं के प्रकाशन के संबंध में",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/General%20Doctor%20(1)_merged_compressed.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-09-16",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:15+00:00",
+      "last_seen": "2027-01-01T20:47:15+00:00"
     },
     {
       "doc_id": "588b3362e9ea753d",
@@ -12571,7 +13382,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "503df93e270e97ef",
@@ -12597,7 +13408,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d3e5f8ff41ddcb38",
@@ -12649,7 +13460,35 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "28b8ea9bbbe85232",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "विषय - बिहार लोक सेवा आयोग, पटना द्वारा अनुशंसित 70th बैच के अभ्यर्थियों के अवधि विस्तार करने के संबंध में ।",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/6202275_0001.pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-09-09",
+      "doc_type": "notification",
+      "department": "Rural Development Department",
+      "district": "Patna",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 13,
+      "matched_terms": [
+        "bihar",
+        "बिहार",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:59+00:00",
+      "last_seen": "2027-01-01T20:47:59+00:00"
     },
     {
       "doc_id": "5b3d1b66ecadb9d7",
@@ -12787,7 +13626,33 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "d2d11cf222c671aa",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "राज्य की काराओं में संविदा के आधार पर चिकित्सकों (विशेषज्ञ एवं सामान्य) के नियोजन हेतु अभ्यर्थियों के Walk-in-Interview में उपस्थित होने से संबंधित आवश्यक सूचना |",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/dr_compressed.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-09-06",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:15+00:00",
+      "last_seen": "2027-01-01T20:47:15+00:00"
     },
     {
       "doc_id": "8f9c94491de37421",
@@ -12917,7 +13782,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "977cfd211f2fcb38",
@@ -12943,7 +13808,7 @@
         "district:Begusarai"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2545f27b947ce86e",
@@ -12969,7 +13834,34 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "684b239fe38bf0a4",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the extension of the tenure of candidates from the 70th batch recommended by the Bihar Public Service Commission Patna.",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/6163056_0001.pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-09-01",
+      "doc_type": "notification",
+      "department": "Rural Development Department",
+      "district": "Patna",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 8,
+      "matched_terms": [
+        "bihar",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:59+00:00",
+      "last_seen": "2027-01-01T20:47:59+00:00"
     },
     {
       "doc_id": "abe7b22bdf37a8aa",
@@ -13103,7 +13995,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-29T08:04:58+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e7b41ab09f4994b4",
@@ -13129,7 +14021,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5cb8fc65ca489101",
@@ -13155,7 +14047,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "601a3c1918fd6d1d",
@@ -13181,7 +14073,33 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "c01b747b50daa21f",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "वित्तीय वर्ष 2027-28 का बजट प्राक्कलन तथा वित्तीय वर्ष 2026-27 का पुनरीक्षित बजट प्राक्कलन तैयार कर वित्त विभाग को ससमय उपलब्ध कराने के संबंध में दिशा-निर्देश",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/Guideline%20for%20Budget%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-08-12",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:03+00:00",
+      "last_seen": "2027-01-01T20:47:03+00:00"
     },
     {
       "doc_id": "9003e8e2923bc5c4",
@@ -13288,6 +14206,33 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "3be0862509661a1d",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the appointment of candidates recommended for the post of Rural Development Officer selected through the 70th BPSC examination.",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/70th%20bpsc%20posting.pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-08-09",
+      "doc_type": "notification",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 9,
+      "matched_terms": [
+        "bihar",
+        "bpsc"
+      ],
+      "first_seen": "2027-01-01T20:48:00+00:00",
+      "last_seen": "2027-01-01T20:48:00+00:00"
+    },
+    {
       "doc_id": "7d369c2595c610ff",
       "source_id": "bihar_rdd",
       "source_name": "Rural Development Department, Bihar",
@@ -13365,7 +14310,33 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "b6495cec55a45da3",
+      "source_id": "bihar_rdd",
+      "source_name": "Rural Development Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the document verification of the remaining 38 candidates out of the 390 recommended for the Rural Development Service.",
+      "url": "https://state.bihar.gov.in/rdd/cache/1/02-Jan-27/SHOW_DOCS/Adobe%20Scan%20Jul%2031%20%202026.pdf",
+      "page_url": "https://state.bihar.gov.in/rdd/CitizenHome.html",
+      "published_date": "2026-07-31",
+      "doc_type": "notification",
+      "department": "Rural Development Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 363001,
+      "file_sha256": "1851d9ba3b6f8e511d53e7af5bc64cbb56568fa043bd67eed8027a23238c9d66",
+      "text_path": "data/docs_text/bihar_departments/b6495cec55a45da3.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:48:00+00:00",
+      "last_seen": "2027-01-01T20:48:00+00:00"
     },
     {
       "doc_id": "909e0b442764837f",
@@ -13443,7 +14414,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8edfe5b3913136e5",
@@ -13469,7 +14440,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8ea9aefc61256998",
@@ -13495,7 +14466,59 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "c129a6aaf4f075fe",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "First Supplementary Book 2026-27",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/1Supplementary_26-27_final%20Book.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-07-20",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 12296581,
+      "file_sha256": "c0311ba52bc0343e13c08ba4f6c457f5866ad2ef5340464450f3cab70093e331",
+      "text_path": "data/docs_text/bihar_departments/c129a6aaf4f075fe.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:04+00:00",
+      "last_seen": "2027-01-01T20:47:04+00:00"
+    },
+    {
+      "doc_id": "5c64c95bad6fcd5c",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "वित्तीय वर्ष 2026–27 के प्रथम अनुपूरक व्यय विवरणी के अनुदानों की मांगों के संबंध में।",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/857.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-07-20",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 1324220,
+      "file_sha256": "41c774e395d7bd68cb76a8468116f63b4531ad3bd589f28f0d338bd087214a68",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:03+00:00",
+      "last_seen": "2027-01-01T20:47:03+00:00"
     },
     {
       "doc_id": "6c441a591da47065",
@@ -13729,7 +14752,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "1f9625f7574419ce",
@@ -13755,7 +14778,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5fdedf5a58021321",
@@ -13781,7 +14804,7 @@
         "district:Begusarai"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "02d804e7d5e4739e",
@@ -13807,7 +14830,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c15506fe75b9d154",
@@ -13833,7 +14856,59 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "9dc0a7fa95cede9e",
+      "source_id": "dist_sheikhpura_recruitment",
+      "source_name": "Sheikhpura District (Recruitment)",
+      "source_group": "bihar_districts",
+      "title": "INTERVIEW NOTIFICATION FOR KGBV Gourth Grade Staffs – DPO Education Sheikhpura 20-06-2026",
+      "url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/06/17819536774754.pdf",
+      "page_url": "https://sheikhpura.nic.in/notice_category/recruitment/",
+      "published_date": "2026-06-20",
+      "doc_type": "notification",
+      "department": "District Administration, Sheikhpura",
+      "district": "Sheikhpura",
+      "summary": "20/06/2026 | 30/06/2027 | View (2 MB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Sheikhpura"
+      ],
+      "first_seen": "2027-01-01T20:51:26+00:00",
+      "last_seen": "2027-01-01T20:51:26+00:00"
+    },
+    {
+      "doc_id": "50eba08f16dd7f0c",
+      "source_id": "dist_sheikhpura_recruitment",
+      "source_name": "Sheikhpura District (Recruitment)",
+      "source_group": "bihar_districts",
+      "title": "Final Counseling Date for Fourth Grade Post under KGV – DPO Education Sheikhpura 17-06-2026",
+      "url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/06/17816761137935.pdf",
+      "page_url": "https://sheikhpura.nic.in/notice_category/recruitment/",
+      "published_date": "2026-06-17",
+      "doc_type": "notification",
+      "department": "District Administration, Sheikhpura",
+      "district": "Sheikhpura",
+      "summary": "17/06/2026 | 30/06/2027 | View (61 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Sheikhpura"
+      ],
+      "first_seen": "2027-01-01T20:51:26+00:00",
+      "last_seen": "2027-01-01T20:51:26+00:00"
     },
     {
       "doc_id": "2af5645f8564752b",
@@ -13859,7 +14934,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "843fe816de9d0f0d",
+      "source_id": "dist_sheikhpura_recruitment",
+      "source_name": "Sheikhpura District (Recruitment)",
+      "source_group": "bihar_districts",
+      "title": "Final Selection List of Teacher – DEO Education Sheikhpura 16-06-2026",
+      "url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/06/17815937977896.pdf",
+      "page_url": "https://sheikhpura.nic.in/notice_category/recruitment/",
+      "published_date": "2026-06-16",
+      "doc_type": "notification",
+      "department": "District Administration, Sheikhpura",
+      "district": "Sheikhpura",
+      "summary": "16/06/2026 | 30/06/2027 | View (94 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Sheikhpura"
+      ],
+      "first_seen": "2027-01-01T20:51:26+00:00",
+      "last_seen": "2027-01-01T20:51:26+00:00"
     },
     {
       "doc_id": "8a74ba95f2083416",
@@ -13885,7 +14986,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2c115c84c26aa33e",
@@ -13911,7 +15012,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e4a72d47166cb70f",
@@ -13963,7 +15064,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f9796cd18d0c4f87",
@@ -13989,7 +15090,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f7ba528cf5068006",
@@ -14015,7 +15116,60 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "3631a0c5d013eb84",
+      "source_id": "dist_sheikhpura_recruitment",
+      "source_name": "Sheikhpura District (Recruitment)",
+      "source_group": "bihar_districts",
+      "title": "Joining Letter of PET Instructor – BDO Sheikhpura – 30-05-2026",
+      "url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/05/17801253963805.pdf",
+      "page_url": "https://sheikhpura.nic.in/notice_category/recruitment/",
+      "published_date": "2026-05-30",
+      "doc_type": "notification",
+      "department": "District Administration, Sheikhpura",
+      "district": "Sheikhpura",
+      "summary": "30/05/2026 | 31/05/2028 | View (197 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Sheikhpura"
+      ],
+      "first_seen": "2027-01-01T20:51:26+00:00",
+      "last_seen": "2027-01-01T20:51:26+00:00"
+    },
+    {
+      "doc_id": "9aae11b26a628594",
+      "source_id": "dist_sheikhpura_recruitment",
+      "source_name": "Sheikhpura District (Recruitment)",
+      "source_group": "bihar_districts",
+      "title": "Notice – Final Merit List of Model School Teacher – Bihar Education Project Sheikhpura 26-05-2026",
+      "url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/05/17797932738064.pdf",
+      "page_url": "https://sheikhpura.nic.in/notice_category/recruitment/",
+      "published_date": "2026-05-26",
+      "doc_type": "notification",
+      "department": "District Administration, Sheikhpura",
+      "district": "Sheikhpura",
+      "summary": "26/05/2026 | 31/05/2029 | View (176 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 8,
+      "matched_terms": [
+        "bihar",
+        "district:Sheikhpura"
+      ],
+      "first_seen": "2027-01-01T20:51:26+00:00",
+      "last_seen": "2027-01-01T20:51:26+00:00"
     },
     {
       "doc_id": "cd0efa189fbe6388",
@@ -14041,7 +15195,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "45ea9e89821db6a0",
@@ -14067,7 +15221,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "e6de6c5dfe7184f2",
@@ -14093,7 +15247,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "cb1759d740f7dbcb",
@@ -14119,7 +15273,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a7551141b61f64e9",
@@ -14145,7 +15299,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7009e42a994681eb",
@@ -14171,7 +15325,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d4d375136832daf9",
@@ -14197,7 +15351,35 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "42281741bd06e405",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "शिक्षा विभाग, बिहार, पटना के लिए सृजित अतिरिक्त अभिलेखागार में संचिकाओं के सुरक्षित संधारण हेतु 20 गेज चदरे (Sheet) से निर्मित 8 खाने वाला 120 रैक उपलब्ध कराने हेतु इच्छुक निविदादाता से निम्न शर्तो के अधीन मुहरबन्द निविदा आमंत्रित करने से संबंधित",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/tender%20notice.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-04-22",
+      "doc_type": "tender",
+      "department": "Education Department",
+      "district": "Patna",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 503592,
+      "file_sha256": "6c97b72d89a7782420ef771bd71ef8229343f88c96e7a064f12c92b37dc11d06",
+      "text_path": "data/docs_text/bihar_departments/42281741bd06e405.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 13,
+      "matched_terms": [
+        "bihar",
+        "बिहार",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:28+00:00",
+      "last_seen": "2027-01-01T20:47:28+00:00"
     },
     {
       "doc_id": "01ae9cf0dcee03dc",
@@ -14312,6 +15494,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "fe4f059cfacd7f21",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Block & School Allotment to HM - Round 2 - Publication",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Block%20&%20School%20Allotment%20to%20HM%20-%20Round%202%20-%20Publication.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-04-18",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 13414968,
+      "file_sha256": "472a617bba4ac733025e3296af69dfe1a551c4593201c50001ed544a72ea41c7",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:28+00:00",
+      "last_seen": "2027-01-01T20:47:28+00:00"
+    },
+    {
       "doc_id": "131dc70ff427676c",
       "source_id": "bihar_education",
       "source_name": "Education Department, Bihar",
@@ -14414,6 +15622,34 @@
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "63b8f977d6c6bab6",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "बिहार लोक सेवा आयोग, पटना द्वारा आयोजित प्रधान शिक्षक नियुक्ति प्रतियोगिता परीक्षा में सफल एवं सफलतापूर्वक काउन्सिलिंग पूर्ण कराने वाले उम्मीदवारों को विभाग द्वारा निर्धारित मापदंड के अनुरूप जिलान्तर्गत द्धितीय चरण के तहत आवंटित प्रखंड/विद्यालय की सूची",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Letter%20No-1345%20%20Dated-17-04-2026.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-04-17",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "Patna",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 9267277,
+      "file_sha256": "f526ad7d89c3875eeb9fdc67b0e8d16b662fe858ea2552396bdeffba0a7a4a25",
+      "text_path": "data/docs_text/bihar_departments/63b8f977d6c6bab6.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 13,
+      "matched_terms": [
+        "bihar",
+        "बिहार",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:28+00:00",
+      "last_seen": "2027-01-01T20:47:28+00:00"
     },
     {
       "doc_id": "0b56190c47ace3af",
@@ -14551,7 +15787,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b0797493dbd157d3",
@@ -14577,7 +15813,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "03f894873fe8bec3",
@@ -14603,7 +15839,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "b6f1da12cfb995e2",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "वित्तीय वर्ष 2026-27 में निधि निकासी एवं व्यय नियंत्रण की व्यवस्था के संबंध में",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/314.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-04-01",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 506684,
+      "file_sha256": "8d63d87d2a2de7981d18eea61acee23aeee0845c510d1aa1b506cc476df7d3df",
+      "text_path": "data/docs_text/bihar_departments/b6f1da12cfb995e2.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:04+00:00",
+      "last_seen": "2027-01-01T20:47:04+00:00"
     },
     {
       "doc_id": "c47d0175011a4075",
@@ -14733,7 +15995,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2bdb0f8548eb24f0",
@@ -14759,7 +16021,33 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "4180363822a0cddb",
+      "source_id": "bihar_education",
+      "source_name": "Education Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "भू-सम्पदा पदाधिकारी एवं सहायक भू-सम्पदा पदाधिकारी के पद पर संविदा के आधार पर नियोजन किये जाने के संबंध में आम सूचना",
+      "url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Letter%20No-456%20%20Dated-10-03-2026%20%20%20website.pdf",
+      "page_url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+      "published_date": "2026-03-10",
+      "doc_type": "notification",
+      "department": "Education Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 244282,
+      "file_sha256": "c49292f109d5a1a518f304b99fd3401ab3cccd1555c1394fe934d1a33e43de8e",
+      "text_path": "data/docs_text/bihar_departments/4180363822a0cddb.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:29+00:00",
+      "last_seen": "2027-01-01T20:47:29+00:00"
     },
     {
       "doc_id": "08f2986700f659b2",
@@ -14866,6 +16154,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "f59c8e6360a0369a",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "वित्त विभागीय पत्रांक-2182 दिनांक 27.02.2026 को निरस्त करने के संबंध में",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/WhatsApp%20Image%202026-02-28%20at%206.40.30%20PM.pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-02-28",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 267990,
+      "file_sha256": "b6f1ae82f19e43a07a4ed1bee89d8a208feb67bc5d36eac992edd784c265f929",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:04+00:00",
+      "last_seen": "2027-01-01T20:47:04+00:00"
+    },
+    {
       "doc_id": "af35c0ebca28b051",
       "source_id": "bihar_finance",
       "source_name": "Finance Department, Bihar",
@@ -14970,6 +16284,33 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "973ee449131eec84",
+      "source_id": "bihar_finance",
+      "source_name": "Finance Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "बिहार विनियोग अधिनियम 2026 के आलोक में वित्तीय वर्ष 2025-26 में उपबंधित राशि के व्यय के संबंध में",
+      "url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/191%20(1)%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/finance/CitizenHome.html",
+      "published_date": "2026-02-17",
+      "doc_type": "notification",
+      "department": "Finance Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 5845508,
+      "file_sha256": "b52285281edab12b630a344eec5bb6228b953fabddbff14387b943a8583f1858",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 10,
+      "matched_terms": [
+        "bihar",
+        "बिहार"
+      ],
+      "first_seen": "2027-01-01T20:47:05+00:00",
+      "last_seen": "2027-01-01T20:47:05+00:00"
+    },
+    {
       "doc_id": "5f2a29056a7e9a58",
       "source_id": "bihar_finance",
       "source_name": "Finance Department, Bihar",
@@ -15022,6 +16363,34 @@
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
       "last_seen": "2026-12-31T07:57:17+00:00"
+    },
+    {
+      "doc_id": "3a27b80713c90a22",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "A COMPENDIUM OF RECENT SUPREME COURT CASES ON CRIMINAL TRIAL With Patna High Court Judgements On Service Matter",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/important%20cases%2019.04.23%20-%20Copy.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2026-02-06",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "Patna",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 2179207,
+      "file_sha256": "089a0ef8bf25f19f1cc7496c5234602b38ea9fe5f921d8a03f7dedd012a00632",
+      "text_path": "data/docs_text/bihar_departments/3a27b80713c90a22.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 12,
+      "matched_terms": [
+        "bihar",
+        "patna high court",
+        "district:Patna"
+      ],
+      "first_seen": "2027-01-01T20:47:16+00:00",
+      "last_seen": "2027-01-01T20:47:16+00:00"
     },
     {
       "doc_id": "2d3c6747ccd43b3f",
@@ -15159,7 +16528,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "41d01c3ee2b617bd",
+      "source_id": "bihar_gad",
+      "source_name": "General Administration Department (GAD), Bihar",
+      "source_group": "bihar_departments",
+      "title": "An easy understanding of Disciplinary action",
+      "url": "https://state.bihar.gov.in/gad/cache/1/02-Jan-27/SHOW_DOCS/30.pdf",
+      "page_url": "https://state.bihar.gov.in/gad/CitizenHome.html",
+      "published_date": "2026-01-30",
+      "doc_type": "notification",
+      "department": "General Administration Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:46:50+00:00",
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b6d13a63f391eb51",
@@ -15289,7 +16684,7 @@
         "district:Buxar"
       ],
       "first_seen": "2026-12-29T08:04:52+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f6c7903d925890a3",
@@ -15315,7 +16710,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4c406888bfcd1377",
@@ -15341,7 +16736,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c8f2dae427441a7b",
@@ -15368,7 +16763,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a8f8b7af02dd8181",
@@ -15395,7 +16790,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7389f88f6683496a",
@@ -15421,7 +16816,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "3a207f718f9ee31a",
@@ -15447,7 +16842,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "14eead7b72a9efa7",
@@ -15473,7 +16868,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ef83b2c2b30afbeb",
@@ -15499,7 +16894,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "dd72edf2766a30bb",
@@ -15525,7 +16920,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "23dad1d0037c30a5",
@@ -15551,7 +16946,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4b7f0cce0e1d4461",
@@ -15578,7 +16973,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6d4c204e12e651b7",
@@ -15604,7 +16999,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a5348fd5eb870b20",
@@ -15630,7 +17025,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:42+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7a48acda0b02f523",
@@ -15656,7 +17051,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:42+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "04efc2d6f5604476",
@@ -15682,7 +17077,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5dd4777b5b143597",
@@ -15708,7 +17103,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "35ac60abd618f7b8",
@@ -15735,7 +17130,33 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "f8e04969e27be3cb",
+      "source_id": "bihar_gad",
+      "source_name": "General Administration Department (GAD), Bihar",
+      "source_group": "bihar_departments",
+      "title": "E-OFFICE MANUAL",
+      "url": "https://state.bihar.gov.in/gad/cache/1/02-Jan-27/SHOW_DOCS/e-OFFICE.pdf",
+      "page_url": "https://state.bihar.gov.in/gad/CitizenHome.html",
+      "published_date": "2025-06-23",
+      "doc_type": "notification",
+      "department": "General Administration Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": null,
+      "file_sha256": "",
+      "text_path": "",
+      "release_asset": "",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:46:51+00:00",
+      "last_seen": "2027-01-01T20:46:51+00:00"
     },
     {
       "doc_id": "e32c977f23964ef4",
@@ -15865,7 +17286,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "bcac1619ff5a8c61",
@@ -15892,7 +17313,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ee4d62e03d40ae25",
@@ -15920,7 +17341,7 @@
         "district:Madhubani"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ed4278ac6f97d9dc",
@@ -15948,7 +17369,7 @@
         "district:Purnea"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ea876e0b419f6371",
@@ -15976,7 +17397,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ea4e9b2154021b20",
@@ -16004,7 +17425,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b59a7fa21ab062f1",
@@ -16032,7 +17453,7 @@
         "district:Vaishali"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8cb0377acb8fa9e7",
@@ -16059,7 +17480,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6bc9b08df2b52f1d",
@@ -16087,7 +17508,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "3ad397f76f7af80c",
@@ -16115,7 +17536,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "34c9118ddbf5c31b",
@@ -16142,7 +17563,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "23bc86c263b79adf",
@@ -16170,7 +17591,7 @@
         "district:Aurangabad"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "f134cfd1d477e085",
@@ -16198,7 +17619,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ef2934fce24a003d",
@@ -16226,7 +17647,7 @@
         "district:Lakhisarai"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "edf2c4b8a19c4d5a",
@@ -16254,7 +17675,7 @@
         "district:Saran"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c91bd8f601407231",
@@ -16282,7 +17703,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "b3a280d5bf3623d1",
@@ -16310,7 +17731,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a4f3ba546ac8a243",
@@ -16338,7 +17759,7 @@
         "district:Muzaffarpur"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a148429f71e085ad",
@@ -16366,7 +17787,7 @@
         "district:West Champaran"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "9e67e034c761ca7a",
@@ -16394,7 +17815,7 @@
         "district:Buxar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "7a9cf8b42c4ceccc",
@@ -16422,7 +17843,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5e17e86c783b9e73",
@@ -16450,7 +17871,7 @@
         "district:Supaul"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5a4fea28a716360e",
@@ -16478,7 +17899,7 @@
         "district:Katihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "4ab1de9dc73bf512",
@@ -16506,7 +17927,7 @@
         "district:Siwan"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "36f5fb076a07c6d1",
@@ -16534,7 +17955,7 @@
         "district:Saharsa"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "0c8f311614a2b606",
@@ -16562,7 +17983,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ae382b054eb18ec9",
@@ -16590,7 +18011,7 @@
         "district:Nalanda"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8412b332939f1e36",
@@ -16618,7 +18039,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "8117938186c30c9f",
@@ -16646,7 +18067,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "603b68ec649ee64b",
@@ -16672,7 +18093,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "2e124d8b48d3f423",
@@ -16699,7 +18120,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "aabedaeb4b70aa00",
@@ -16725,7 +18146,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "121ec8530b32a6c1",
@@ -16751,7 +18172,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6241820d2491a3c6",
@@ -16777,7 +18198,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "376beb092d3da073",
@@ -16803,7 +18224,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "36ca4a6c9c7c5460",
@@ -16829,7 +18250,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ab672a43778d5f53",
@@ -16856,7 +18277,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "87327facb6ae1e55",
@@ -16882,7 +18303,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d4245606c3ce958d",
@@ -16908,7 +18329,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c501f806659f4e86",
@@ -16934,7 +18355,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "5ac281f2fc83c303",
@@ -16960,7 +18381,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "956f28784a11c973",
@@ -16986,7 +18407,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "f660da30d7b1d900",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Press Release",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/prass%20vigipti.pdf",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2024-07-10",
+      "doc_type": "press_release",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 3156023,
+      "file_sha256": "5dc96f6ffdef7bf8d092f63ad0ec68773b131610d997d971b1bfa5758fad3d40",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:37+00:00",
+      "last_seen": "2027-01-01T20:47:37+00:00"
     },
     {
       "doc_id": "f187c3869a1cc642",
@@ -17117,7 +18564,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "c236ced6c9cf0eb1",
@@ -17143,7 +18590,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "a9e68747603aff1a",
@@ -17170,7 +18617,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "d75325ac68f875d9",
@@ -17196,7 +18643,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "721ce74ae4624be5",
@@ -17222,7 +18669,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-31T20:29:15+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "6bb564716cc57c80",
@@ -17248,7 +18695,34 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "04b456dd4e402a43",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding the appointment of the Chairman of the Bihar Police subordinate service commission.",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/DOC-20230410-WA0037.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2023-04-10",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 120702,
+      "file_sha256": "bc8e6b5c175459cff24b9c512b5aaf5a2391b0d3c338d648f70d48bfe87cad68",
+      "text_path": "data/docs_text/bihar_departments/04b456dd4e402a43.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 9,
+      "matched_terms": [
+        "bihar",
+        "bihar police"
+      ],
+      "first_seen": "2027-01-01T20:47:16+00:00",
+      "last_seen": "2027-01-01T20:47:16+00:00"
     },
     {
       "doc_id": "79b19ac0e06b79e6",
@@ -17382,7 +18856,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "5ea659503c57e004",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Bihar Start-up Policy 2022",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/StartUp-Policy-Hindi-2022.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2022-06-29",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 702547,
+      "file_sha256": "29f0ab7bf5375b66ae110084a30cc486a875cf899bd829846032832e7e5265a0",
+      "text_path": "data/docs_text/bihar_departments/5ea659503c57e004.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:47+00:00",
+      "last_seen": "2027-01-01T20:47:47+00:00"
     },
     {
       "doc_id": "c1166f710443bc9c",
@@ -17487,6 +18987,58 @@
       ],
       "first_seen": "2026-12-28T20:25:03+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "0a88e08d1d569719",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Textile & Leather Policy 2022 Hindi",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/Vastra%20&%20Charm%20Niti%202022%20Hindi.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2022-06-08",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 3924273,
+      "file_sha256": "4663c4db82285acfaab75f0a720cdc9e2f90315609b1946d595e8ab2fcc9ed89",
+      "text_path": "data/docs_text/bihar_departments/0a88e08d1d569719.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:48+00:00",
+      "last_seen": "2027-01-01T20:47:48+00:00"
+    },
+    {
+      "doc_id": "32ab760dde9f3461",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Textile & Leather Policy 2022 English",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/Textile%20&%20Leather%20Policy%202022%20English%20(1).pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2022-06-08",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 3968275,
+      "file_sha256": "2f946f25682c5f2cca4c6d3cc2c69a2d0f007acaa67876823e4899664b8a3686",
+      "text_path": "data/docs_text/bihar_departments/32ab760dde9f3461.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:47+00:00",
+      "last_seen": "2027-01-01T20:47:47+00:00"
     },
     {
       "doc_id": "c203bf318ed5a43c",
@@ -17697,6 +19249,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "c162bc8d9db6f46c",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Pending AC/DC Bill District Wise",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/AC-DC.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2021-11-26",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 275220,
+      "file_sha256": "0d5cad2df176fe833d99b5fa64d4a4078c49323bdbd35608306ff51cbda645cc",
+      "text_path": "data/docs_text/bihar_departments/c162bc8d9db6f46c.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:17+00:00",
+      "last_seen": "2027-01-01T20:47:17+00:00"
+    },
+    {
       "doc_id": "50c26367a3d4146d",
       "source_id": "bihar_home",
       "source_name": "Home Department, Bihar",
@@ -17772,7 +19350,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:13+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "0b21928bd0fbd99b",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Bihar Industrial Investment Promotion Policy 2016",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/INDUSTRIAL_POLICY-converted.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2021-07-28",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 111361,
+      "file_sha256": "15def5af14dbd7ae320addbf1590294aac2723d70fc3e454c522d9c4edd04760",
+      "text_path": "data/docs_text/bihar_departments/0b21928bd0fbd99b.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:48+00:00",
+      "last_seen": "2027-01-01T20:47:48+00:00"
     },
     {
       "doc_id": "dc478ce09d0e9bb7",
@@ -17905,6 +19509,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "617ada155fcaf218",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Regarding creation of 2580 floating posts of doctors for contractual employment in the rural areas compulsorily to the newly passed MBBS candidates from the Government Medical Colleges of the State.",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/608(2)_24.05.2021_1.PDF",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2021-05-24",
+      "doc_type": "notification",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 95204,
+      "file_sha256": "6d0b13dd7d11315e28672503a69613eb3173013c7a06748e234addf5c53148cd",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:37+00:00",
+      "last_seen": "2027-01-01T20:47:37+00:00"
+    },
+    {
       "doc_id": "3338e43333b2b194",
       "source_id": "bihar_health",
       "source_name": "Health Department, Bihar",
@@ -17981,6 +19611,32 @@
       ],
       "first_seen": "2026-12-29T20:43:47+00:00",
       "last_seen": "2026-12-30T07:52:07+00:00"
+    },
+    {
+      "doc_id": "fecff5f737c09a96",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Important link for information related to COVID-19",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/LINK.pdf",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2021-05-11",
+      "doc_type": "notification",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 578029,
+      "file_sha256": "43029193c27b279e9a24c82d00b8181feb4847ffa34bc6e484be1363e686bdd6",
+      "text_path": "data/docs_text/bihar_departments/fecff5f737c09a96.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:37+00:00",
+      "last_seen": "2027-01-01T20:47:37+00:00"
     },
     {
       "doc_id": "e5382cc30009e73e",
@@ -18087,6 +19743,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "3155f5626f659d46",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "List of COVID Care Centers / Dedicated COVID Health Centers / Dedicated COVID Hospitals / Private Hospitals for the treatment of COVID-19 patient in the state of Bihar",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/list.pdf",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2021-05-02",
+      "doc_type": "notification",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 1879935,
+      "file_sha256": "02ca549c2de49cdbbc18cc98cdb30356cc75cc86e96038f8d5fa84dee20e650e",
+      "text_path": "data/docs_text/bihar_departments/3155f5626f659d46.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:38+00:00",
+      "last_seen": "2027-01-01T20:47:38+00:00"
+    },
+    {
       "doc_id": "f4c5184d8ca855d3",
       "source_id": "bihar_health",
       "source_name": "Health Department, Bihar",
@@ -18189,6 +19871,32 @@
       ],
       "first_seen": "2026-12-28T20:24:44+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "9f2de67afb528de5",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Precaution against COVID-19",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/COVID.pdf",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2021-04-10",
+      "doc_type": "notification",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 223426,
+      "file_sha256": "21873daba130be4ba812c9148f1cb52ed08b4ea4363f193f77bb4dcc2eda199d",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:38+00:00",
+      "last_seen": "2027-01-01T20:47:38+00:00"
     },
     {
       "doc_id": "982493ff9ca3d693",
@@ -18318,7 +20026,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "e65732d79cbe669f",
+      "source_id": "bihar_home",
+      "source_name": "Home Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "First and Second Addendum to Home department Order 38 Dt. 04.01.2022 to prevent the spread of covid-19",
+      "url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/Order%20no9091.pdf",
+      "page_url": "https://state.bihar.gov.in/home/CitizenHome.html",
+      "published_date": "2020-08-31",
+      "doc_type": "notification",
+      "department": "Home Department",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 1553583,
+      "file_sha256": "23e585e0d93305e92142a1d0801d2c97cc37288a45ded5505bd42f0136982b8a",
+      "text_path": "",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:16+00:00",
+      "last_seen": "2027-01-01T20:47:16+00:00"
     },
     {
       "doc_id": "67ad6a65ee2238df",
@@ -18371,6 +20105,33 @@
       ],
       "first_seen": "2026-12-28T20:24:13+00:00",
       "last_seen": "2026-12-31T07:57:17+00:00"
+    },
+    {
+      "doc_id": "483fdf642fbdc94c",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "ज्ञापांक-883- बिहार औद्योगिक निवेश प्रोत्‍साहन नीति 2016 में संशोधन के संबंध में",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/circular-gov-883-dtd-29-06-20.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2020-06-29",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 904173,
+      "file_sha256": "ed4f916c1006c1de5c81d528861ae648dfb4d84ae44a4a60d9bb147f643badd2",
+      "text_path": "data/docs_text/bihar_departments/483fdf642fbdc94c.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 10,
+      "matched_terms": [
+        "bihar",
+        "बिहार"
+      ],
+      "first_seen": "2027-01-01T20:47:48+00:00",
+      "last_seen": "2027-01-01T20:47:48+00:00"
     },
     {
       "doc_id": "b22fc9f5a6628ce0",
@@ -18504,7 +20265,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "ca94bcc6ac9aa74f",
@@ -18531,7 +20292,7 @@
         "district:Muzaffarpur"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     },
     {
       "doc_id": "946f75fb93bab6a1",
@@ -18557,7 +20318,33 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
+    },
+    {
+      "doc_id": "ec98985a78ddbf7a",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Amendment: Bihar Industrial Investment Promotion Policy, 2016. 20-04-2020.",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/CN-01-20-04-2020.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2020-04-20",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 1733103,
+      "file_sha256": "94dbaafc55109e0d2e5886cdb10f02281d4ad3c1b7bc82bb9ac93ebe21c7554c",
+      "text_path": "data/docs_text/bihar_departments/ec98985a78ddbf7a.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:49+00:00",
+      "last_seen": "2027-01-01T20:47:49+00:00"
     },
     {
       "doc_id": "8a014423da104635",
@@ -18664,6 +20451,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "cca862994108a4e4",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "अंधापन नियंत्रण कार्यक्रम",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/blind-awareness.pdf",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2018-04-09",
+      "doc_type": "notification",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 253294,
+      "file_sha256": "6c975eb72db126e7bd62ff6f30686b86a076bb9fdf91a8d3dbe431298e78cd0e",
+      "text_path": "data/docs_text/bihar_departments/cca862994108a4e4.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:38+00:00",
+      "last_seen": "2027-01-01T20:47:38+00:00"
+    },
+    {
       "doc_id": "fdc3021a0bbb43d1",
       "source_id": "bihar_health",
       "source_name": "Health Department, Bihar",
@@ -18766,6 +20579,32 @@
       ],
       "first_seen": "2026-12-28T20:24:45+00:00",
       "last_seen": "2026-12-29T08:06:57+00:00"
+    },
+    {
+      "doc_id": "72772806bd7a2549",
+      "source_id": "bihar_health",
+      "source_name": "Health Department, Bihar",
+      "source_group": "bihar_departments",
+      "title": "परिवार कल्याण कार्यक्रम",
+      "url": "https://state.bihar.gov.in/health/cache/1/02-Jan-27/SHOW_DOCS/pariwar-kalyan-program.pdf",
+      "page_url": "https://state.bihar.gov.in/health/CitizenHome.html",
+      "published_date": "2018-04-06",
+      "doc_type": "notification",
+      "department": "Health Department",
+      "district": "",
+      "summary": "",
+      "language": "hi",
+      "file_ext": "pdf",
+      "file_size_bytes": 56916,
+      "file_sha256": "08ca158859765c31919a2448665a7303e82e940e8dfb497465db75253f2fe9de",
+      "text_path": "data/docs_text/bihar_departments/72772806bd7a2549.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:38+00:00",
+      "last_seen": "2027-01-01T20:47:38+00:00"
     },
     {
       "doc_id": "026f23b1de0e24e3",
@@ -18872,6 +20711,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "668bed70ecabdde1",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Notification: Bihar Industrial Investment Promotion Rules, 2016. - 28-12-2016.",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/AD-01-28-12-2016.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2016-12-28",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 378464,
+      "file_sha256": "da0e14269e9004b909841780e6e520a1c823f0242a46ed7422dda22b1641e8d4",
+      "text_path": "data/docs_text/bihar_departments/668bed70ecabdde1.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:49+00:00",
+      "last_seen": "2027-01-01T20:47:49+00:00"
+    },
+    {
       "doc_id": "3d23e389f4199f62",
       "source_id": "bihar_industries",
       "source_name": "Department of Industries, Bihar",
@@ -18976,6 +20841,32 @@
       "last_seen": "2026-12-29T08:06:57+00:00"
     },
     {
+      "doc_id": "b9a2efaa886e4ea0",
+      "source_id": "bihar_industries",
+      "source_name": "Department of Industries, Bihar",
+      "source_group": "bihar_departments",
+      "title": "Info: Bihar Industrial Investment Promotion Act, 2016. 02-09-2016.",
+      "url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/AD-01-02-09-2016.pdf",
+      "page_url": "https://state.bihar.gov.in/industries/CitizenHome.html",
+      "published_date": "2016-09-02",
+      "doc_type": "notification",
+      "department": "Department of Industries",
+      "district": "",
+      "summary": "",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 926384,
+      "file_sha256": "5f3d34cb9a582cf3512843df7423d68c50544d753a47a4354d84fb73defe9e53",
+      "text_path": "data/docs_text/bihar_departments/b9a2efaa886e4ea0.md",
+      "release_asset": "docs-2027-01-01-2046",
+      "bihar_score": 5,
+      "matched_terms": [
+        "bihar"
+      ],
+      "first_seen": "2027-01-01T20:47:49+00:00",
+      "last_seen": "2027-01-01T20:47:49+00:00"
+    },
+    {
       "doc_id": "04581ef9c60da2b6",
       "source_id": "bihar_industries",
       "source_name": "Department of Industries, Bihar",
@@ -19077,7 +20968,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T08:05:10+00:00"
+      "last_seen": "2027-01-01T20:51:50+00:00"
     }
   ]
 }

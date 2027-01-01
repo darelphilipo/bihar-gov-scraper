@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:06:26+00:00",
+  "generated_at": "2027-01-01T20:54:57+00:00",
   "flags": [
     {
       "flag_id": "fp_eb132a93c8",
@@ -11,7 +11,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2019/03/2019030216.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -24,7 +24,20 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2019/04/2019040267.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_53f3038f22",
+      "project_id": "53f3038f224bc70f",
+      "district": "Madhepura",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://cdn.s3waas.gov.in/s3138bb0696595b338afbab333c555292a/uploads/2026/12/17987066579158.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -37,7 +50,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986188771337.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -50,7 +63,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986307441803.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -63,7 +76,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986218761894.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -76,7 +89,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986212617507.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -89,7 +102,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -102,7 +115,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s38eefcfdf5990e441f0fb6f3fad709e21/uploads/2019/09/2019092325.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -115,7 +128,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2019/04/2019040293.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -128,7 +141,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2022/03/2022030738.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -141,7 +154,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2022/03/2022030936.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -154,7 +167,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Stay List As Per Registry Office.",
       "evidence_url": "https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2020/03/2020031711.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -167,7 +180,20 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2023/05/2023053046.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fl_6193795deb",
+      "project_id": "6193795debf275b4",
+      "district": "Patna",
+      "flag_type": "repeat_delay",
+      "severity": "medium",
+      "score": 62,
+      "agent_archetype": "pipeline_audit",
+      "summary": "Title signals cancellation, rejection, or hold: Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation and rollout",
+      "evidence_url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/corrigendum-241026_0001.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -180,7 +206,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation and rollout",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/01-Jan-27/SHOW_DOCS/corrigendum-241026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -193,7 +219,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation and rollout",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/31-Dec-26/SHOW_DOCS/corrigendum-241026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -206,7 +232,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation and rollout",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/30-Dec-26/SHOW_DOCS/corrigendum-241026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -219,7 +245,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3f387624df552cea2f369918c5e1e12bc/uploads/2026/12/17975029553528.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -232,7 +258,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Advertisement Cancellation Order against Advt No. 09/2025",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/Advt%20Cancellation%20Order%20against%20Advt%20No.%2009_2025.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -245,7 +271,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://shs.bihar.gov.in/shs/result/1796116137.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -258,7 +284,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://shs.bihar.gov.in/shs/result/1783087267.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -271,7 +297,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/OBJECTION%20INVITATION%20NOTICE-03_2026.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -284,7 +310,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/IMPORTANT%20NOTICE%20OF%20CUTOFF%20MARKS%20FOR%20APPLICANTS%20OF%20ADVT%20NO.%2003_.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -297,7 +323,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Cancellation Notice Regarding : e-tender (NIT) Reference No.: 10/SHSB/IT/2025-26",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/Cancellation%20Tender-10-SHSB-IT-2025-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -310,7 +336,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Cancellation Notice Regarding : e-tender (NIT) Reference No.: 03/SHSB/FA/2026-27",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/Cancellation%20Tender-03.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -323,7 +349,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://shs.bihar.gov.in/shs/result/1783087227.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -336,7 +362,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/List%20of%20Candidates.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -349,7 +375,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -362,7 +388,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -375,7 +401,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -388,7 +414,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -401,7 +427,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -414,7 +440,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -427,7 +453,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -440,7 +466,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11644",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -453,7 +479,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Tender Reference No RFP-02/2026 CORRIGENDUM 01 for RFP for Project Management Consultancy for implementation and rollout",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/29-Dec-26/SHOW_DOCS/corrigendum-241026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -466,7 +492,20 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/cache/4/Office%20Documents/Posting%20of%20IAS%20Officers/INDIAN%20ADMINISTRATIVE%20SERVICE%20(1).pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_5c4f20f7a5",
+      "project_id": "5c4f20f7a5e02450",
+      "district": "Patna",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/IMG_9115.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -479,7 +518,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/01-Jan-27/SHOW_DOCS/IMG_9115.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -492,7 +531,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/31-Dec-26/SHOW_DOCS/IMG_9115.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -505,7 +544,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/30-Dec-26/SHOW_DOCS/IMG_9115.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -518,7 +557,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11643",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -531,7 +570,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11642",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -544,7 +583,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11641",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -557,7 +596,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/29-Dec-26/SHOW_DOCS/IMG_9115.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -570,7 +609,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11639",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -583,7 +622,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11640",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -596,7 +635,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3f387624df552cea2f369918c5e1e12bc/uploads/2026/12/17980130171323.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -609,7 +648,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11636",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -622,7 +661,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11637",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -635,7 +674,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11638",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -648,7 +687,20 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11635",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_426de9613b",
+      "project_id": "426de9613ba2b6a2",
+      "district": "Gaya",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Scanned%20Document%2080.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -661,7 +713,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/01-Jan-27/SHOW_DOCS/Scanned%20Document%2080.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -674,7 +726,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/31-Dec-26/SHOW_DOCS/Scanned%20Document%2080.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -687,7 +739,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/30-Dec-26/SHOW_DOCS/Scanned%20Document%2080.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -700,7 +752,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11634",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -713,7 +765,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11631",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -726,7 +778,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11632",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -739,7 +791,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11633",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -752,7 +804,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/29-Dec-26/SHOW_DOCS/Scanned%20Document%2080.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -765,7 +817,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3138bb0696595b338afbab333c555292a/uploads/2026/12/17981014612979.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -778,7 +830,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s358a2fc6ed39fd083f55d4182bf88826d/uploads/2026/12/17981088701695.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -791,7 +843,20 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11630",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_52d02718a4",
+      "project_id": "52d02718a486c3f5",
+      "district": "Patna",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Letter%20No-1522%20%20Dated-22-12-2026.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -804,7 +869,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/01-Jan-27/SHOW_DOCS/Letter%20No-1522%20%20Dated-22-12-2026.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -817,7 +882,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/31-Dec-26/SHOW_DOCS/Letter%20No-1522%20%20Dated-22-12-2026.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -830,7 +895,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/30-Dec-26/SHOW_DOCS/Letter%20No-1522%20%20Dated-22-12-2026.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -843,7 +908,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11629",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -856,7 +921,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11628",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -869,7 +934,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/29-Dec-26/SHOW_DOCS/Letter%20No-1522%20%20Dated-22-12-2026.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -882,7 +947,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/health/cache/1/30-Dec-26/SHOW_DOCS/press_vigyati%20sec2-2-3.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -895,7 +960,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/health/cache/1/29-Dec-26/SHOW_DOCS/press_vigyati%20sec2-2-3.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -908,7 +973,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cdn.s3waas.gov.in/s3138bb0696595b338afbab333c555292a/uploads/2026/12/17978562431490.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -921,7 +986,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11626",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -934,7 +999,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11625",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -947,7 +1012,20 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11627",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_39ea3dea24",
+      "project_id": "39ea3dea24db75fc",
+      "district": "Patna",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/not-msme-3302-dtd-16-12-26.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -960,7 +1038,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/industries/cache/1/01-Jan-27/SHOW_DOCS/not-msme-3302-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -973,7 +1051,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/industries/cache/1/31-Dec-26/SHOW_DOCS/not-msme-3302-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -986,7 +1064,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/industries/cache/1/30-Dec-26/SHOW_DOCS/not-msme-3302-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -999,7 +1077,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11624",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1012,7 +1090,33 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/industries/cache/1/29-Dec-26/SHOW_DOCS/not-msme-3302-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_95f7d81527",
+      "project_id": "95f7d81527074e36",
+      "district": "Patna",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://state.bihar.gov.in/industries/cache/1/02-Jan-27/SHOW_DOCS/not-msme-3296-dtd-16-12-26.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fp_2f20ccd728",
+      "project_id": "2f20ccd7287fa308",
+      "district": "Gaya",
+      "flag_type": "unparsed_pdf",
+      "severity": "low",
+      "score": 30,
+      "agent_archetype": "ocr_vlm",
+      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
+      "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/02-Jan-27/SHOW_DOCS/Order%20no.%203416%20dated%2016.12.2026_0001.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1025,7 +1129,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/industries/cache/1/01-Jan-27/SHOW_DOCS/not-msme-3296-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1038,7 +1142,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/01-Jan-27/SHOW_DOCS/Order%20no.%203416%20dated%2016.12.2026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1051,7 +1155,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/industries/cache/1/31-Dec-26/SHOW_DOCS/not-msme-3296-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1064,33 +1168,7 @@
       "agent_archetype": "ocr_vlm",
       "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
       "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/31-Dec-26/SHOW_DOCS/Order%20no.%203416%20dated%2016.12.2026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_2fcb8ae4a9",
-      "project_id": "2fcb8ae4a9d6e26d",
-      "district": "Patna",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://state.bihar.gov.in/industries/cache/1/30-Dec-26/SHOW_DOCS/not-msme-3296-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_663e87b6e1",
-      "project_id": "663e87b6e1f6c3c3",
-      "district": "Gaya",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/30-Dec-26/SHOW_DOCS/Order%20no.%203416%20dated%2016.12.2026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1103,72 +1181,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the lists of accepted and rejected applications for the empanelment of support persons under the POCSO Act, 20",
       "evidence_url": "https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2026/12/17974094723744.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_bace16acf6",
-      "project_id": "bace16acf6e5b87a",
-      "district": "Patna",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11622",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_4c03bee80c",
-      "project_id": "4c03bee80ca10e7d",
-      "district": "Patna",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11621",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_0193863ea3",
-      "project_id": "0193863ea3f9defd",
-      "district": "Patna",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11623",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_0d1e9bc57e",
-      "project_id": "0d1e9bc57e8cf9b0",
-      "district": "Patna",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://state.bihar.gov.in/industries/cache/1/29-Dec-26/SHOW_DOCS/not-msme-3296-dtd-16-12-26.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
-      "source_kind": "live_scraped"
-    },
-    {
-      "flag_id": "fp_7974e29f29",
-      "project_id": "7974e29f290c5d0d",
-      "district": "Gaya",
-      "flag_type": "unparsed_pdf",
-      "severity": "low",
-      "score": 30,
-      "agent_archetype": "ocr_vlm",
-      "summary": "PDF linked from official portal awaits OCR/VLM text extraction.",
-      "evidence_url": "https://state.bihar.gov.in/educationbihar/cache/1/29-Dec-26/SHOW_DOCS/Order%20no.%203416%20dated%2016.12.2026_0001.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1181,7 +1194,20 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CANDIDATURE CANCELLATION ORDER NO.6019 DATED 11.12.2026 FOR POST OF AYUSH DOCTOR AGAINST ADVT NO. 05/2025.",
       "evidence_url": "https://shs.bihar.gov.in/shs/notice_board/CANCELLATION%20ORDER%20NO%206019%20DATED%2011.12.2026%20FOR%20AYUSH%20DOCTOR%20(ADVT%20NO.%2005_2025).pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fl_571c9eea90",
+      "project_id": "571c9eea9031df8c",
+      "district": "Patna",
+      "flag_type": "repeat_delay",
+      "severity": "medium",
+      "score": 62,
+      "agent_archetype": "pipeline_audit",
+      "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 02 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
+      "evidence_url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/EOI%20Corrigendum-02.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1194,7 +1220,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 02 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/01-Jan-27/SHOW_DOCS/EOI%20Corrigendum-02.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1207,7 +1233,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 02 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/31-Dec-26/SHOW_DOCS/EOI%20Corrigendum-02.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1220,7 +1246,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 02 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/30-Dec-26/SHOW_DOCS/EOI%20Corrigendum-02.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1233,7 +1259,20 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 02 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/29-Dec-26/SHOW_DOCS/EOI%20Corrigendum-02.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fl_658220696e",
+      "project_id": "658220696e6d227c",
+      "district": "Patna",
+      "flag_type": "repeat_delay",
+      "severity": "medium",
+      "score": 62,
+      "agent_archetype": "pipeline_audit",
+      "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 01 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
+      "evidence_url": "https://state.bihar.gov.in/finance/cache/1/02-Jan-27/SHOW_DOCS/EOI%20Corrigendum-01.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1246,7 +1285,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 01 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/01-Jan-27/SHOW_DOCS/EOI%20Corrigendum-01.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1259,7 +1298,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 01 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/31-Dec-26/SHOW_DOCS/EOI%20Corrigendum-01.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1272,7 +1311,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 01 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/30-Dec-26/SHOW_DOCS/EOI%20Corrigendum-01.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1285,7 +1324,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CORRIGENDUM - 01 for Request for Expression of Interest (EOI) for Empanelment of Service Provider(s) Financial Instituti",
       "evidence_url": "https://state.bihar.gov.in/finance/cache/1/29-Dec-26/SHOW_DOCS/EOI%20Corrigendum-01.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1298,7 +1337,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Notice regarding the stay on the recruitment process for Technical Assistants under the Panchayati Raj Department",
       "evidence_url": "https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/12/17964685218147.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1311,7 +1350,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Order cancelling an appointment in the Child Development Project",
       "evidence_url": "https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2026/12/17961274262098.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1324,7 +1363,33 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: List of applicants (whose applications were either accepted or rejected) for various positions at the Special Adoption H",
       "evidence_url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/10/17921447624152.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fl_6b1a23fc1a",
+      "project_id": "6b1a23fc1a7ffa9f",
+      "district": "Patna",
+      "flag_type": "repeat_delay",
+      "severity": "medium",
+      "score": 62,
+      "agent_archetype": "pipeline_audit",
+      "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 20 applicants who applied for engagement as General Doctors on a contra",
+      "evidence_url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/3.General%20Doctors%20Candidature%20cancelled.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
+      "source_kind": "live_scraped"
+    },
+    {
+      "flag_id": "fl_58d165976c",
+      "project_id": "58d165976cbb29bf",
+      "district": "Patna",
+      "flag_type": "repeat_delay",
+      "severity": "medium",
+      "score": 62,
+      "agent_archetype": "pipeline_audit",
+      "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 03 applicants who applied for engagement as Specialist Doctors on a con",
+      "evidence_url": "https://state.bihar.gov.in/home/cache/1/02-Jan-27/SHOW_DOCS/4.Specialist%20Doctors%20Candidature%20Cancelled.pdf",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1337,7 +1402,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 20 applicants who applied for engagement as General Doctors on a contra",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/01-Jan-27/SHOW_DOCS/3.General%20Doctors%20Candidature%20cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1350,7 +1415,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 03 applicants who applied for engagement as Specialist Doctors on a con",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/01-Jan-27/SHOW_DOCS/4.Specialist%20Doctors%20Candidature%20Cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1363,7 +1428,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 20 applicants who applied for engagement as General Doctors on a contra",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/31-Dec-26/SHOW_DOCS/3.General%20Doctors%20Candidature%20cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1376,7 +1441,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 03 applicants who applied for engagement as Specialist Doctors on a con",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/31-Dec-26/SHOW_DOCS/4.Specialist%20Doctors%20Candidature%20Cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1389,7 +1454,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 03 applicants who applied for engagement as Specialist Doctors on a con",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/30-Dec-26/SHOW_DOCS/4.Specialist%20Doctors%20Candidature%20Cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1402,7 +1467,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 20 applicants who applied for engagement as General Doctors on a contra",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/30-Dec-26/SHOW_DOCS/3.General%20Doctors%20Candidature%20cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1415,7 +1480,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 03 applicants who applied for engagement as Specialist Doctors on a con",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/29-Dec-26/SHOW_DOCS/4.Specialist%20Doctors%20Candidature%20Cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1428,7 +1493,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding the cancellation of the candidature of 20 applicants who applied for engagement as General Doctors on a contra",
       "evidence_url": "https://state.bihar.gov.in/home/cache/1/29-Dec-26/SHOW_DOCS/3.General%20Doctors%20Candidature%20cancelled.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1441,7 +1506,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Regarding cancellation of advertisement no.02/2024 published for permanent appointment to 01 vacant post of Protocol Off",
       "evidence_url": "https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2026/10/202610051567099070.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1454,7 +1519,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Corrigendum regarding mutual transfer of Dr. Nand Kishore Prasad and Dr. Achyuta Nand Singh.",
       "evidence_url": "https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2026/10/202610051803263108.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1467,7 +1532,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Notification regarding Cancellation of Notification No. 2233 dated 26.09.2026 concerning the Mutual Transfer of Dr. Vika",
       "evidence_url": "https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2026/11/20261102286044093.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1480,7 +1545,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: Mining Section – Corrigendum",
       "evidence_url": "https://cdn.s3waas.gov.in/s39c838d2e45b2ad1094d42f4ef36764f6/uploads/2026/09/17894642495323.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1493,7 +1558,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: TA Rejected Merit List – DPRO Sheikhpura 09-07-2026",
       "evidence_url": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/07/17835865814945.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1506,7 +1571,7 @@
       "agent_archetype": "pipeline_audit",
       "summary": "Title signals cancellation, rejection, or hold: CANDIDATURE CANCELLATION ORDER NO.965 DATED 21.05.2026 FOR POST OF CHO AGAINST ADVT NO. 02/2025",
       "evidence_url": "https://shs.bihar.gov.in/shs/result/1779521221.pdf",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "live_scraped"
     },
     {
@@ -1519,7 +1584,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for Danapur-Bihta Elevated Approach Viaduct (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1532,7 +1597,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for NH-31 Four-Lane Expansion & Drainage Culverts (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1545,7 +1610,7 @@
       "agent_archetype": "satellite_verifier",
       "summary": "[DEMO] Sentinel-2 change detection suggests incomplete deck/earthwork despite 42% reported status.",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1558,7 +1623,7 @@
       "agent_archetype": "satellite_verifier",
       "summary": "[DEMO] Sentinel-2 change detection suggests incomplete deck/earthwork despite 31% reported status.",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1571,7 +1636,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for Sasaram Rural Water Supply Grid (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1584,7 +1649,7 @@
       "agent_archetype": "satellite_verifier",
       "summary": "[DEMO] Sentinel-2 change detection suggests incomplete deck/earthwork despite 22% reported status.",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1597,7 +1662,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for Motihari High School Sanitation & Labs (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1610,7 +1675,7 @@
       "agent_archetype": "satellite_verifier",
       "summary": "[DEMO] Sentinel-2 change detection suggests incomplete deck/earthwork despite 28% reported status.",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1623,7 +1688,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for Kamla Balan Canal Desilting & Culverts (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1636,7 +1701,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for Bairgania Flood Drainage & School Shelter (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1649,7 +1714,7 @@
       "agent_archetype": "anomaly_auditor",
       "summary": "[DEMO] Revised estimate exceeds original sanction window for Son River Feeder Canal & Rural Bridge (Demo).",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     },
     {
@@ -1662,7 +1727,7 @@
       "agent_archetype": "satellite_verifier",
       "summary": "[DEMO] Sentinel-2 change detection suggests incomplete deck/earthwork despite 19% reported status.",
       "evidence_url": "https://github.com/darelphilipo/bihar-gov-scraper/blob/main/AGENTS.md",
-      "created_at": "2027-01-01T08:06:26+00:00",
+      "created_at": "2027-01-01T20:54:57+00:00",
       "source_kind": "sample_demo"
     }
   ]

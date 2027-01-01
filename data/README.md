@@ -1,17 +1,17 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2027-01-01T08:06:25+00:00`
-- **Total unique Bihar documents:** **725**
-- **New documents in last run:** **10**
+- **Last updated (UTC):** `2027-01-01T20:54:57+00:00`
+- **Total unique Bihar documents:** **797**
+- **New documents in last run:** **72**
 - **PDFs downloaded in last run:** **30**
 
 ## Counts by Source Group
 
 | Group | Documents |
 | --- | ---: |
-| `bihar_apex` | 153 |
-| `bihar_departments` | 327 |
-| `bihar_districts` | 240 |
+| `bihar_apex` | 154 |
+| `bihar_departments` | 388 |
+| `bihar_districts` | 250 |
 | `central_gov` | 5 |
 
 ## Source Health (Last Run)
@@ -34,16 +34,16 @@
 | State Health Society, Bihar (SHSB) | `bihar_apex` | OK | 40 / 40 | (SSL chain fallback) |
 | Bihar e-Gazette (Finance Dept / Secretariat Press) | `bihar_apex` | OK | 0 / 0 |  |
 | Bihar Police Portal | `bihar_apex` | OK | 0 / 0 |  |
-| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 7 |  |
+| Press Information Bureau (PIB) India - English | `central_gov` | OK | 0 / 15 |  |
 | Press Information Bureau (PIB) India - Hindi | `central_gov` | OK | 0 / 15 |  |
-| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | FAIL | 0 / 0 | HTTP 404 |
-| Reserve Bank of India (RBI) Notifications RSS | `central_gov` | FAIL | 0 / 0 | HTTP 404 |
+| Reserve Bank of India (RBI) Press Releases RSS | `central_gov` | OK | 0 / 0 |  |
+| Reserve Bank of India (RBI) Notifications RSS | `central_gov` | OK | 0 / 0 |  |
 | Araria District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Araria District (Tenders) | `bihar_districts` | OK | 6 / 6 |  |
 | Araria District (Recruitment) | `bihar_districts` | OK | 4 / 4 |  |
 | Arwal District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Arwal District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
-| Arwal District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
+| Arwal District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
+| Arwal District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Aurangabad District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Aurangabad District (Tenders) | `bihar_districts` | OK | 4 / 4 |  |
 | Aurangabad District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
@@ -54,7 +54,7 @@
 | Begusarai District (Tenders) | `bihar_districts` | OK | 10 / 10 |  |
 | Begusarai District (Recruitment) | `bihar_districts` | OK | 10 / 10 |  |
 | Bhagalpur District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Bhagalpur District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
+| Bhagalpur District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
 | Bhagalpur District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Bhojpur District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Bhojpur District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
@@ -96,10 +96,10 @@
 | Lakhisarai District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Lakhisarai District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
 | Madhepura District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Madhepura District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
+| Madhepura District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Madhepura District (Recruitment) | `bihar_districts` | OK | 3 / 3 |  |
 | Madhubani District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Madhubani District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
+| Madhubani District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Madhubani District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Munger District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Munger District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
@@ -144,14 +144,14 @@
 | Sitamarhi District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
 | Sitamarhi District (Recruitment) | `bihar_districts` | OK | 10 / 10 |  |
 | Siwan District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Siwan District (Tenders) | `bihar_districts` | OK | 0 / 0 |  |
+| Siwan District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Siwan District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Supaul District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Supaul District (Tenders) | `bihar_districts` | OK | 3 / 3 |  |
+| Supaul District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Supaul District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
 | Vaishali District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Vaishali District (Tenders) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
-| Vaishali District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
+| Vaishali District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 
 ## Latest 20 Documents
 
@@ -162,6 +162,11 @@
 | 2027-01-31 | Chief Minister Secretariat Press Releases | [पूर्व मुख्यमंत्री स्व० कृष्ण बल्लभ सहाय जी की जयंती पर उन्हें नमन किया गया](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11649) | `press_release` | Gaya |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2027-01-01 | Siwan District (Tenders) | [Notice Inviting Quotations.](https://cdn.s3waas.gov.in/s30d0fd7c6e093f7b804fa0150b875b868/uploads/2027/01/17987957797226.pdf) | `tender` | Siwan |
+| 2027-01-01 | Madhubani District (Tenders) | [Tender for CCTV](https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2027/01/17988001292590.pdf) | `tender` | Madhubani |
+| 2027-01-01 | Bhagalpur District (Tenders) | [Ganga Pump Canal Division, Kahalgaon (Bhagalpur): Re-auction Notice No. 08/2026-27](https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2027/01/17987989535839.pdf) | `tender` | Bhagalpur |
+| 2027-01-01 | Bhagalpur District (Tenders) | [Ganga Pump Canal Division, Kahalgaon (Bhagalpur): Notice for Very Short-Term Auction No. 09/2026-27](https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2027/01/17987999487428.pdf) | `tender` | Bhagalpur |
+| 2027-01-01 | Chief Minister Secretariat Press Releases | [वर्ष 2027 में बिहार को दोगुनी गति से विकास के पथ पर आगे बढ़ाने का लक्ष्य - सम्राट](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11652) | `press_release` | - |
 | 2027-01-01 | Saran District (Recruitment) | [Regarding interviews and practical tests for the recruitment of Class IV staff at KGBV.](https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2027/01/17987788764228.pdf) | `notification` | Saran |
 | 2027-01-01 | Saran District (Tenders) | [Tender Notice for the supply of manpower/staff for the District Hub for Empowerment of Women, Saran, One Stop ](https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2027/01/17987906346884.pdf) | `tender` | Saran |
 | 2027-01-01 | Lakhisarai District (Recruitment) | [Training Schedule](https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2019/03/2019030216.pdf) | `notice` | Lakhisarai |
@@ -172,8 +177,3 @@
 | 2026-12-31 | East Champaran District (Public Notice) | [DSR Info & Public Relation Dpt (1)](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987187833119.pdf) | `notice` | East Champaran |
 | 2026-12-31 | East Champaran District (Public Notice) | [DSR East Champaran](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987181979166.pdf) | `notice` | East Champaran |
 | 2026-12-31 | Press Information Bureau (PIB) India - Hindi | [केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का...](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357830) | `press_release` | Saran |
-| 2026-12-31 | Rohtas District (Tenders) | [Mines & Geology](https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/12/17986982014682.pdf) | `tender` | Rohtas |
-| 2026-12-30 | Araria District (Tenders) | [Notice Inviting Tenders for Bookshelves under the Chief Minister’s Area Development Scheme – District Planning](https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17987032083399.pdf) | `tender` | Araria |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [Decision of District Selection Committee Against Claim/Objection PDS-2026 (Block – Runnisaidpur,Bathnaha,Sonba](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986293074181.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [L1375Dt30-12-2026: General Notice, District Supply Office Sitamarhi.](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986188771337.pdf) | `notification` | Sitamarhi |
-| 2026-12-30 | Sitamarhi District (Recruitment) | [PDS Appointment-2026, Final Merit List Sitamarhi Sadar Subdivison (Block –Bathnaha, Sonbarsa, Parihar)](https://cdn.s3waas.gov.in/s3140f6969d5213fd0ece03148e62e461e/uploads/2026/12/17986280498240.pdf) | `notification` | Sitamarhi |

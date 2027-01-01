@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T08:06:26+00:00",
+  "generated_at": "2027-01-01T20:54:57+00:00",
   "run_meta": {
-    "started_at": "2027-01-01T08:00:40+00:00",
-    "finished_at": "2027-01-01T08:06:25+00:00",
+    "started_at": "2027-01-01T20:46:35+00:00",
+    "finished_at": "2027-01-01T20:54:57+00:00",
     "group": "all",
     "sources_attempted": 134,
-    "sources_ok": 96,
+    "sources_ok": 98,
     "sources_skipped": 36,
-    "sources_failed": 2,
-    "new_documents": 10,
-    "total_documents": 725,
+    "sources_failed": 0,
+    "new_documents": 72,
+    "total_documents": 797,
     "pdfs_downloaded": 30,
-    "release_tag": "docs-2027-01-01-0800"
+    "release_tag": "docs-2027-01-01-2046"
   },
   "sources": [
     {
@@ -229,7 +229,7 @@
       "url": "https://www.pib.gov.in/indexd.aspx?reg=3&lang=1",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 7,
+      "items_found": 15,
       "items_kept": 0,
       "status": "ok",
       "skipped_reason": "",
@@ -253,26 +253,26 @@
       "source_name": "Reserve Bank of India (RBI) Press Releases RSS",
       "source_group": "central_gov",
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
-      "http_status": 404,
+      "http_status": 200,
       "ssl_insecure_fallback": false,
       "items_found": 0,
       "items_kept": 0,
-      "status": "failed",
+      "status": "ok",
       "skipped_reason": "",
-      "error": "HTTP 404"
+      "error": ""
     },
     {
       "source_id": "rbi_notifications",
       "source_name": "Reserve Bank of India (RBI) Notifications RSS",
       "source_group": "central_gov",
       "url": "https://www.rbi.org.in/notifications_rss.xml",
-      "http_status": 404,
+      "http_status": 200,
       "ssl_insecure_fallback": false,
       "items_found": 0,
       "items_kept": 0,
-      "status": "failed",
+      "status": "ok",
       "skipped_reason": "",
-      "error": "HTTP 404"
+      "error": ""
     },
     {
       "source_id": "dist_araria_public_notice",
@@ -333,8 +333,8 @@
       "url": "https://arwal.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -346,8 +346,8 @@
       "url": "https://arwal.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 3,
-      "items_kept": 3,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -489,8 +489,8 @@
       "url": "https://bhagalpur.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 1,
-      "items_kept": 1,
+      "items_found": 3,
+      "items_kept": 3,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1035,8 +1035,8 @@
       "url": "https://madhepura.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 1,
-      "items_kept": 1,
+      "items_found": 2,
+      "items_kept": 2,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1074,8 +1074,8 @@
       "url": "https://madhubani.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 1,
-      "items_kept": 1,
+      "items_found": 2,
+      "items_kept": 2,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1659,8 +1659,8 @@
       "url": "https://siwan.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 0,
-      "items_kept": 0,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1698,8 +1698,8 @@
       "url": "https://supaul.nic.in/notice_category/tenders/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 3,
-      "items_kept": 3,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1750,8 +1750,8 @@
       "url": "https://vaishali.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 2,
-      "items_kept": 2,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""

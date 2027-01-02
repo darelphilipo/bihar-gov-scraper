@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T20:54:57+00:00",
+  "generated_at": "2027-01-02T07:46:05+00:00",
   "total_districts": 38,
   "districts_with_live_data": 37,
-  "live_scraped_documents": 797,
+  "live_scraped_documents": 799,
   "sample_demo_projects": 26,
-  "total_map_pins": 823,
+  "total_map_pins": 825,
   "total_flags": 133,
-  "avg_digitization_pct": 63.7,
+  "avg_digitization_pct": 63.8,
   "total_demo_budget_crore": 12396.0
 }

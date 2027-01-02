@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T20:54:57+00:00",
+  "generated_at": "2027-01-02T07:46:05+00:00",
   "run_meta": {
-    "started_at": "2027-01-01T20:46:35+00:00",
-    "finished_at": "2027-01-01T20:54:57+00:00",
+    "started_at": "2027-01-02T07:39:19+00:00",
+    "finished_at": "2027-01-02T07:46:05+00:00",
     "group": "all",
     "sources_attempted": 134,
     "sources_ok": 98,
     "sources_skipped": 36,
     "sources_failed": 0,
-    "new_documents": 72,
-    "total_documents": 797,
+    "new_documents": 2,
+    "total_documents": 799,
     "pdfs_downloaded": 30,
-    "release_tag": "docs-2027-01-01-2046"
+    "release_tag": "docs-2027-01-02-0739"
   },
   "sources": [
     {
@@ -814,8 +814,8 @@
       "url": "https://jehanabad.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 0,
-      "items_kept": 0,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""
@@ -1282,8 +1282,8 @@
       "url": "https://nawada.nic.in/notice_category/recruitment/",
       "http_status": 200,
       "ssl_insecure_fallback": false,
-      "items_found": 0,
-      "items_kept": 0,
+      "items_found": 1,
+      "items_kept": 1,
       "status": "ok",
       "skipped_reason": "",
       "error": ""

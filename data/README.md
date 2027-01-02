@@ -1,8 +1,8 @@
 # Bihar Government Scraped Index
 
-- **Last updated (UTC):** `2027-01-01T20:54:57+00:00`
-- **Total unique Bihar documents:** **797**
-- **New documents in last run:** **72**
+- **Last updated (UTC):** `2027-01-02T07:46:05+00:00`
+- **Total unique Bihar documents:** **799**
+- **New documents in last run:** **2**
 - **PDFs downloaded in last run:** **30**
 
 ## Counts by Source Group
@@ -11,7 +11,7 @@
 | --- | ---: |
 | `bihar_apex` | 154 |
 | `bihar_departments` | 388 |
-| `bihar_districts` | 250 |
+| `bihar_districts` | 252 |
 | `central_gov` | 5 |
 
 ## Source Health (Last Run)
@@ -79,7 +79,7 @@
 | Jamui District (Recruitment) | `bihar_districts` | OK | 8 / 8 |  |
 | Jehanabad District (Public Notice) | `bihar_districts` | OK | 2 / 2 |  |
 | Jehanabad District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
-| Jehanabad District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
+| Jehanabad District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Kaimur District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Kaimur District (Tenders) | `bihar_districts` | OK | 1 / 1 |  |
 | Kaimur District (Recruitment) | `bihar_districts` | OK | 7 / 7 |  |
@@ -115,7 +115,7 @@
 | Nalanda District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Nawada District (Public Notice) | `bihar_districts` | SKIP | 0 / 0 | HTTP 404 |
 | Nawada District (Tenders) | `bihar_districts` | OK | 5 / 5 |  |
-| Nawada District (Recruitment) | `bihar_districts` | OK | 0 / 0 |  |
+| Nawada District (Recruitment) | `bihar_districts` | OK | 1 / 1 |  |
 | Patna District (Public Notice) | `bihar_districts` | OK | 2 / 2 |  |
 | Patna District (Tenders) | `bihar_districts` | OK | 2 / 2 |  |
 | Patna District (Recruitment) | `bihar_districts` | OK | 2 / 2 |  |
@@ -162,6 +162,8 @@
 | 2027-01-31 | Chief Minister Secretariat Press Releases | [पूर्व मुख्यमंत्री स्व० कृष्ण बल्लभ सहाय जी की जयंती पर उन्हें नमन किया गया](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11649) | `press_release` | Gaya |
 | 2027-01-04 | Nawada District (Tenders) | [Excise and Prohibition Office, Nawada – Notice regarding Public Auction (Nilami) of Vehicles on Dated 04/01/20](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2026/12/17973207397115.pdf) | `tender` | Nawada |
 | 2027-01-04 | Jamui District (Tenders) | [Office of the jail superintendent,Jamui](https://cdn.s3waas.gov.in/s337bc2f75bf1bcfe8450a1a41c200364c/uploads/2026/12/17978444573705.pdf) | `tender` | Jamui |
+| 2027-01-02 | Nawada District (Recruitment) | [S.D.O. Office, Rajauli (Nawada) – Notice regarding application for recruitment to the vacant posts of Vikas Mi](https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2027/01/17988746358587.pdf) | `notification` | Nawada |
+| 2027-01-01 | Jehanabad District (Public Notice) | [District Child Protection Office, Collectorate, Jehanabad – Public Notice. Reference No. 05, Dated: 01/01/2027](https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2027/01/17988755084476.pdf) | `notice` | Jehanabad |
 | 2027-01-01 | Siwan District (Tenders) | [Notice Inviting Quotations.](https://cdn.s3waas.gov.in/s30d0fd7c6e093f7b804fa0150b875b868/uploads/2027/01/17987957797226.pdf) | `tender` | Siwan |
 | 2027-01-01 | Madhubani District (Tenders) | [Tender for CCTV](https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2027/01/17988001292590.pdf) | `tender` | Madhubani |
 | 2027-01-01 | Bhagalpur District (Tenders) | [Ganga Pump Canal Division, Kahalgaon (Bhagalpur): Re-auction Notice No. 08/2026-27](https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2027/01/17987989535839.pdf) | `tender` | Bhagalpur |
@@ -175,5 +177,3 @@
 | 2026-12-31 | Governor of Bihar (Lok Bhavan) Press Releases | [Hon’ble Governor paid homage to former Chief Minister Late Krishna Ballabh Sahay on his birth anniversary.](https://cdnbbsr.s3waas.gov.in/s324917db15c4e37e421866448c9ab23d8/uploads/2027/01/202701011723497819.pdf) | `press_release` | - |
 | 2026-12-31 | East Champaran District (Public Notice) | [Public notic DSR](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987191353067.pdf) | `notice` | East Champaran |
 | 2026-12-31 | East Champaran District (Public Notice) | [DSR Info & Public Relation Dpt (1)](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987187833119.pdf) | `notice` | East Champaran |
-| 2026-12-31 | East Champaran District (Public Notice) | [DSR East Champaran](https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17987181979166.pdf) | `notice` | East Champaran |
-| 2026-12-31 | Press Information Bureau (PIB) India - Hindi | [केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का...](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357830) | `press_release` | Saran |

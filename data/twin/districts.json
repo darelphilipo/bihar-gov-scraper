@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:54:57+00:00",
+  "generated_at": "2027-01-02T07:46:05+00:00",
   "districts": [
     {
       "district": "Araria",
@@ -256,13 +256,13 @@
         85.01656,
         25.15562
       ],
-      "doc_count": 5,
-      "project_count": 5,
+      "doc_count": 6,
+      "project_count": 6,
       "tender_count": 1,
-      "parsed_text_count": 5,
-      "fog_density": 0.34,
-      "digitization_pct": 66.2,
-      "utilization_pct": 18.0,
+      "parsed_text_count": 6,
+      "fog_density": 0.31,
+      "digitization_pct": 68.5,
+      "utilization_pct": 16.7,
       "budget_allocated_crore": 0.0,
       "anomaly_count": 0,
       "portal_url": "https://jehanabad.nic.in"
@@ -465,13 +465,13 @@
         85.58914,
         24.8101
       ],
-      "doc_count": 7,
-      "project_count": 7,
+      "doc_count": 8,
+      "project_count": 8,
       "tender_count": 6,
-      "parsed_text_count": 7,
-      "fog_density": 0.29,
-      "digitization_pct": 70.8,
-      "utilization_pct": 44.3,
+      "parsed_text_count": 8,
+      "fog_density": 0.27,
+      "digitization_pct": 73.0,
+      "utilization_pct": 40.0,
       "budget_allocated_crore": 0.0,
       "anomaly_count": 0,
       "portal_url": "https://nawada.nic.in"
@@ -487,9 +487,9 @@
       "doc_count": 494,
       "project_count": 496,
       "tender_count": 35,
-      "parsed_text_count": 196,
+      "parsed_text_count": 197,
       "fog_density": 0.33,
-      "digitization_pct": 66.8,
+      "digitization_pct": 66.9,
       "utilization_pct": 22.0,
       "budget_allocated_crore": 5129.0,
       "anomaly_count": 34,

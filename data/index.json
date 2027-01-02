@@ -1,36 +1,36 @@
 {
-  "generated_at": "2027-01-01T20:54:57+00:00",
-  "total_documents": 797,
+  "generated_at": "2027-01-02T07:46:05+00:00",
+  "total_documents": 799,
   "counts_by_group": {
     "bihar_apex": 154,
     "bihar_departments": 388,
-    "bihar_districts": 250,
+    "bihar_districts": 252,
     "central_gov": 5
   },
   "counts_by_type": {
     "gazette": 3,
-    "notice": 22,
-    "notification": 505,
+    "notice": 23,
+    "notification": 506,
     "press_release": 97,
     "tender": 170
   },
   "counts_by_language": {
     "bilingual": 28,
-    "en": 607,
+    "en": 609,
     "hi": 162
   },
   "run_meta": {
-    "started_at": "2027-01-01T20:46:35+00:00",
-    "finished_at": "2027-01-01T20:54:57+00:00",
+    "started_at": "2027-01-02T07:39:19+00:00",
+    "finished_at": "2027-01-02T07:46:05+00:00",
     "group": "all",
     "sources_attempted": 134,
     "sources_ok": 98,
     "sources_skipped": 36,
     "sources_failed": 0,
-    "new_documents": 72,
-    "total_documents": 797,
+    "new_documents": 2,
+    "total_documents": 799,
     "pdfs_downloaded": 30,
-    "release_tag": "docs-2027-01-01-2046"
+    "release_tag": "docs-2027-01-02-0739"
   },
   "documents": [
     {
@@ -57,7 +57,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T08:02:17+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "779c885f9b900336",
@@ -83,7 +83,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T08:02:17+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "56a4591ecbe36d44",
@@ -110,7 +110,7 @@
         "district:Gaya"
       ],
       "first_seen": "2027-01-01T08:02:17+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "718f3033f7885800",
@@ -137,7 +137,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5689c3db1f28550b",
@@ -163,7 +163,59 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:11+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
+    },
+    {
+      "doc_id": "c8d8dc591d07f4fb",
+      "source_id": "dist_nawada_recruitment",
+      "source_name": "Nawada District (Recruitment)",
+      "source_group": "bihar_districts",
+      "title": "S.D.O. Office, Rajauli (Nawada) – Notice regarding application for recruitment to the vacant posts of Vikas Mitra in Baksauti Panchayat and Nagar Panchayat Rajauli (Wards 12, 14, 16) under Rajauli Sub-division",
+      "url": "https://cdn.s3waas.gov.in/s3a4f23670e1833f3fdb077ca70bbd5d66/uploads/2027/01/17988746358587.pdf",
+      "page_url": "https://nawada.nic.in/notice_category/recruitment/",
+      "published_date": "2027-01-02",
+      "doc_type": "notification",
+      "department": "District Administration, Nawada",
+      "district": "Nawada",
+      "summary": "Notice regarding application for recruitment to the vacant posts of Vikas Mitra in Baksauti Panchayat and Nagar Panchayat Rajauli (Wards 12, 14, 16) under Rajauli Sub-division. | 02/01/2027 | 20/01/2027 | View (413 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 423058,
+      "file_sha256": "362f05e19b327835672dbd3f99f8a056bd629fb8245b3c799dcb50b0eb00ab23",
+      "text_path": "data/docs_text/bihar_districts/c8d8dc591d07f4fb.md",
+      "release_asset": "docs-2027-01-02-0739",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Nawada"
+      ],
+      "first_seen": "2027-01-02T07:43:19+00:00",
+      "last_seen": "2027-01-02T07:43:19+00:00"
+    },
+    {
+      "doc_id": "c739d898cc69c645",
+      "source_id": "dist_jehanabad_public_notice",
+      "source_name": "Jehanabad District (Public Notice)",
+      "source_group": "bihar_districts",
+      "title": "District Child Protection Office, Collectorate, Jehanabad – Public Notice. Reference No. 05, Dated: 01/01/2027",
+      "url": "https://cdn.s3waas.gov.in/s34e4b5fbbbb602b6d35bea8460aa8f8e5/uploads/2027/01/17988755084476.pdf",
+      "page_url": "https://jehanabad.nic.in/en/notice_category/public-notice/",
+      "published_date": "2027-01-01",
+      "doc_type": "notice",
+      "department": "District Administration, Jehanabad",
+      "district": "Jehanabad",
+      "summary": "Information regarding the contribution of ‘Support Persons’ selected following an interview process under Section 39 of the POCSO Act, 2012. | 02/01/2027 | 31/01/2027 | View (328 KB)",
+      "language": "en",
+      "file_ext": "pdf",
+      "file_size_bytes": 335990,
+      "file_sha256": "1de56594c9175b3cd6e594835c2172c72e49af248680ade24c615d61fa0d08e7",
+      "text_path": "data/docs_text/bihar_districts/c739d898cc69c645.md",
+      "release_asset": "docs-2027-01-02-0739",
+      "bihar_score": 5,
+      "matched_terms": [
+        "district:Jehanabad"
+      ],
+      "first_seen": "2027-01-02T07:42:22+00:00",
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2d691375ecf0f200",
@@ -189,7 +241,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T20:51:37+00:00",
-      "last_seen": "2027-01-01T20:51:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6d62277a359e332b",
@@ -215,7 +267,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T20:50:37+00:00",
-      "last_seen": "2027-01-01T20:50:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f74e47ba83c348ca",
@@ -241,7 +293,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2027-01-01T20:49:37+00:00",
-      "last_seen": "2027-01-01T20:49:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2fe02d6f9fee9de2",
@@ -267,7 +319,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2027-01-01T20:49:37+00:00",
-      "last_seen": "2027-01-01T20:49:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2e6571d436cba5fa",
@@ -294,7 +346,7 @@
         "बिहार"
       ],
       "first_seen": "2027-01-01T20:48:12+00:00",
-      "last_seen": "2027-01-01T20:48:12+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5b8c680b616bdaec",
@@ -320,7 +372,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:04:46+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "bf0c689dd908a961",
@@ -346,7 +398,7 @@
         "district:Saran"
       ],
       "first_seen": "2027-01-01T08:04:45+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "eb132a93c80402f4",
@@ -372,7 +424,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:03:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "55afa76ccb0b30de",
@@ -398,7 +450,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:03:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fb6eadad1282bbcd",
@@ -424,7 +476,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:02:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "66b4d267fb3256e8",
@@ -450,7 +502,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:02:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "aee2930ca745efd1",
@@ -476,7 +528,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-31T20:31:29+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a6b5a7deb8480b23",
@@ -502,7 +554,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-31T20:31:29+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9ec8719413ca0b5c",
@@ -528,7 +580,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-31T20:31:29+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "85c19f2007140c17",
@@ -580,7 +632,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-31T07:56:13+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "53f3038f224bc70f",
@@ -606,7 +658,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2027-01-01T20:50:34+00:00",
-      "last_seen": "2027-01-01T20:50:34+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "80630970096250d1",
@@ -632,7 +684,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-31T07:52:52+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fb8bd3be0158ca32",
@@ -658,7 +710,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f13750ffe5ae0da8",
@@ -684,7 +736,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b47482b6ead667d9",
@@ -710,7 +762,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8c943b1370f5bd68",
@@ -736,7 +788,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "769cff3ed2c31007",
@@ -762,7 +814,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "71f797dab209a094",
@@ -788,7 +840,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6dcc88ef6ca538b9",
@@ -814,7 +866,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "48764d7a8e7db1c7",
@@ -840,7 +892,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1638545746355ced",
@@ -866,7 +918,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-30T20:14:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0ec685385b09adce",
@@ -892,7 +944,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-30T20:13:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "eda7b066586dc49c",
@@ -918,7 +970,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-30T20:12:56+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "67f07fcc064db95c",
@@ -944,7 +996,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-30T20:12:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e82b8ec54277d2e4",
@@ -972,7 +1024,7 @@
         "district:Vaishali"
       ],
       "first_seen": "2026-12-30T20:12:08+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c1dccf40b3b7fb82",
@@ -998,7 +1050,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-30T20:12:08+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7f2dfdb23220ba91",
@@ -1025,7 +1077,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-30T20:12:08+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c68d85303ab55b40",
@@ -1078,7 +1130,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-30T07:49:04+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d6fbcad07a8a2bd5",
@@ -1157,7 +1209,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2027-01-01T08:03:19+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "872283857f2be797",
@@ -1183,7 +1235,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-30T20:12:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2fb87a87a635e761",
@@ -1235,7 +1287,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-29T20:45:32+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3f6a0842bd45df31",
@@ -1288,7 +1340,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-29T20:44:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c6d1514fbaf7fb8a",
@@ -1314,7 +1366,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fdd7e690362ce737",
@@ -1340,7 +1392,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c4a628e33481207d",
@@ -1367,7 +1419,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8db4118813da8ea8",
@@ -1394,7 +1446,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "825cbf9b466c1cb6",
@@ -1420,7 +1472,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7d7247e257bbd210",
@@ -1446,7 +1498,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5d5eb9d94d40d127",
@@ -1472,7 +1524,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4251e8f2c5e6bd4b",
@@ -1498,7 +1550,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "154a357a45c0ae1a",
@@ -1524,7 +1576,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1350e84566be9391",
@@ -1550,7 +1602,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6193795debf275b4",
@@ -1576,7 +1628,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:02+00:00",
-      "last_seen": "2027-01-01T20:47:02+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "15b572fd458ee923",
@@ -1706,7 +1758,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "99efad79b515b044",
@@ -1758,7 +1810,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:07+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6b90ccd6025b64ba",
@@ -1810,7 +1862,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "db6038f82e80c866",
@@ -1836,7 +1888,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b8c975921959c23a",
@@ -1862,7 +1914,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b3b253c9fd16afb2",
@@ -1888,7 +1940,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a171afb37dfe6c7d",
@@ -1914,7 +1966,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "86ef84d43fc2b3fb",
@@ -1940,7 +1992,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "80006fba3b623167",
@@ -1966,7 +2018,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "655d292d716b554f",
@@ -1992,7 +2044,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "596b13cf1c33e7b3",
@@ -2018,7 +2070,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "544de066fe800925",
@@ -2044,7 +2096,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "295a055ad88f1166",
@@ -2070,7 +2122,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1cbc8b6064e300d8",
@@ -2096,7 +2148,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "16c29d35b8b4d4a2",
@@ -2122,7 +2174,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0e8e2e7f1ad5e953",
@@ -2148,7 +2200,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "de485a58b09a5399",
@@ -2176,7 +2228,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "dd8263bff972a1b5",
@@ -2203,7 +2255,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "cfca09f27dfdb2e9",
@@ -2230,7 +2282,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a6249285ccf558df",
@@ -2257,7 +2309,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9b889c85968d4779",
@@ -2284,7 +2336,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "632f1b6cde91e1b7",
@@ -2311,7 +2363,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2838cdb322a0008f",
@@ -2338,7 +2390,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0f96ca8f10891cc7",
@@ -2365,7 +2417,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c509ca032a44a88f",
@@ -2391,7 +2443,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "82a1af436c64c9a9",
@@ -2443,7 +2495,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5c4f20f7a5e02450",
@@ -2469,7 +2521,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:26+00:00",
-      "last_seen": "2027-01-01T20:47:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "883b9b9de42ac564",
@@ -2573,7 +2625,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ff7553b414691fdd",
@@ -2599,7 +2651,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e3697bb26920efb2",
@@ -2626,7 +2678,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b1ccb91e05dee8f4",
@@ -2652,7 +2704,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e8491e03642b147b",
@@ -2704,7 +2756,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-30T20:12:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9f28f99965ea7fd6",
@@ -2730,7 +2782,7 @@
         "district:Bhojpur"
       ],
       "first_seen": "2026-12-29T08:04:48+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fbe21624716c7c77",
@@ -2756,7 +2808,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e59adec128aa70aa",
@@ -2809,7 +2861,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0227d744a2ebb770",
@@ -2836,7 +2888,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a6928dd4c18912e3",
@@ -2862,7 +2914,7 @@
         "district:Gopalganj"
       ],
       "first_seen": "2026-12-29T08:05:07+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fd4195edf8bf95fe",
@@ -2889,7 +2941,7 @@
         "district:Bhojpur"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "50c9817834d1be86",
@@ -2915,7 +2967,7 @@
         "bihari"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "efe80bb71dca7c49",
@@ -2941,7 +2993,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "74167e5c93e12ac4",
@@ -2967,7 +3019,7 @@
         "district:Bhojpur"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e6a44d24e4fb8a2d",
@@ -2994,7 +3046,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "552202edd7a108e3",
@@ -3022,7 +3074,7 @@
         "बिहारी"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "409b1efb2b6bc83f",
@@ -3049,7 +3101,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1ddef174fc3f3ff8",
@@ -3078,7 +3130,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "426de9613ba2b6a2",
@@ -3105,7 +3157,7 @@
         "district:Gaya"
       ],
       "first_seen": "2027-01-01T20:47:26+00:00",
-      "last_seen": "2027-01-01T20:47:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c19949f923ec498b",
@@ -3212,7 +3264,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:32+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d6b731e3d0941ced",
@@ -3238,7 +3290,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:09+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "17fa0e8e326d302f",
@@ -3264,7 +3316,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "87634cb8a243155b",
@@ -3290,7 +3342,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9f093083688414ad",
@@ -3316,7 +3368,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:37+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4e78fa6e3bb1812a",
@@ -3342,7 +3394,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6a506d8d7080a433",
@@ -3368,7 +3420,7 @@
         "district:Gopalganj"
       ],
       "first_seen": "2026-12-29T08:05:07+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0685032a7cf49996",
@@ -3394,7 +3446,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0c737542cdf46365",
@@ -3420,7 +3472,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b0b758cc7bbd3bca",
@@ -3446,7 +3498,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "618b90fb186d160b",
@@ -3472,7 +3524,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "59f7949f8d01a9de",
@@ -3498,7 +3550,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d31bc2bb93ab40ee",
@@ -3524,7 +3576,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a3d78ac69005cf7c",
@@ -3550,7 +3602,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "71aad6f30e96a356",
@@ -3576,7 +3628,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "48ef488a8aa7d8b1",
@@ -3602,7 +3654,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "23868d1d9e63c42f",
@@ -3681,7 +3733,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:09+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "dc2b9f73000b4619",
@@ -3707,7 +3759,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9fa2100f07cb9fac",
@@ -3733,7 +3785,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:46+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f775b7ccc8fe83bb",
@@ -3759,7 +3811,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:45+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "54372d44116c3cf3",
@@ -3785,7 +3837,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2026-12-29T08:05:42+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "93b063084bfaa6d1",
@@ -3811,7 +3863,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6d4e87b2bfe7b5d3",
@@ -3837,7 +3889,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "339b1d31d45cb1d1",
@@ -3863,7 +3915,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c9586d2ac77ffdee",
@@ -3889,7 +3941,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:29:55+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ce9f18bf0ff23523",
@@ -3915,7 +3967,7 @@
         "district:Arwal"
       ],
       "first_seen": "2026-12-28T20:29:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "21dbbebe063c49bc",
@@ -3942,7 +3994,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5696f23cc71db35a",
@@ -3968,7 +4020,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "07cbe7a8cbdebc6a",
@@ -3994,7 +4046,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "52d02718a486c3f5",
@@ -4021,7 +4073,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:26+00:00",
-      "last_seen": "2027-01-01T20:47:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "148987a516e1fabe",
@@ -4128,7 +4180,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:02+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a0b4021e0cd807c2",
@@ -4154,7 +4206,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:29+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "840a8507f41542ba",
@@ -4180,7 +4232,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-29T08:05:14+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4d66bf11ccb8fc8f",
@@ -4206,7 +4258,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-29T08:05:14+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "bc6ab1db872dfe04",
@@ -4232,7 +4284,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1d200c09049f3b96",
@@ -4258,7 +4310,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1b2208d97374a65d",
@@ -4284,7 +4336,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5094496a783fb66c",
@@ -4363,7 +4415,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f09b6573320c9fab",
@@ -4389,7 +4441,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "15b331be9b51a708",
@@ -4415,7 +4467,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:11+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3432c2e66d394063",
@@ -4441,7 +4493,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-29T08:04:56+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2dfa68bbccc16226",
@@ -4493,7 +4545,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8ff7f133047d0880",
@@ -4519,7 +4571,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:28+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "05a916a6de5c3a31",
@@ -4545,7 +4597,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "eaceed29137a9de7",
@@ -4572,7 +4624,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8c683addeb54ee5d",
@@ -4598,7 +4650,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-29T08:04:45+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0eb5021192c909cd",
@@ -4624,7 +4676,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-29T08:06:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ad5b62fc97c44b0e",
@@ -4676,7 +4728,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f32ce249d1384d3e",
@@ -4728,7 +4780,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ad47a27ede37ae43",
@@ -4754,7 +4806,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c49fe59f1380fab5",
@@ -4780,7 +4832,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b350e1e25990f2ce",
@@ -4806,7 +4858,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:41+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e672a3baea930610",
@@ -4832,7 +4884,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:37+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8305d104ff2e8ff1",
@@ -4859,7 +4911,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:29+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a82c6ffbd2ec24e6",
@@ -4885,7 +4937,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a721969fdf26a1eb",
@@ -4911,7 +4963,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "90f9ebed9e3bc399",
@@ -4938,7 +4990,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "802319f2d9de2439",
@@ -4964,7 +5016,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f82daa67b4ce0442",
@@ -4990,7 +5042,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "89780e617ffa98e8",
@@ -5017,7 +5069,7 @@
         "district:Banka"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "81b9725708c3dda4",
@@ -5046,7 +5098,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1af26446e14ee9ad",
@@ -5073,7 +5125,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "39ea3dea24db75fc",
@@ -5099,7 +5151,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:47+00:00",
-      "last_seen": "2027-01-01T20:47:47+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7d8ce20ae8a42615",
@@ -5230,7 +5282,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:10+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7611a3708584a573",
@@ -5257,7 +5309,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f3e3b88c465fa399",
@@ -5283,7 +5335,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:00+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "78e185d522a07c88",
@@ -5335,7 +5387,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "757026dbe6fbe98d",
@@ -5362,7 +5414,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "60a53aaf42cbb2c1",
@@ -5414,7 +5466,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:47+00:00",
-      "last_seen": "2027-01-01T20:47:47+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2f20ccd7287fa308",
@@ -5442,7 +5494,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:27+00:00",
-      "last_seen": "2027-01-01T20:47:27+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "157a4312c55368d5",
@@ -5656,7 +5708,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:06:11+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "68ba6a3fce36888a",
@@ -5685,7 +5737,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "42f97a634861531e",
@@ -5711,7 +5763,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d6fe776b33aea61a",
@@ -5737,7 +5789,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2fa47a91f965b05a",
@@ -5763,7 +5815,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a499ba53fa66ec92",
@@ -5790,7 +5842,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "871e290d571385d1",
@@ -5816,7 +5868,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8231f48c1002c091",
@@ -5842,7 +5894,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "bace16acf6e5b87a",
@@ -5868,7 +5920,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4c03bee80ca10e7d",
@@ -5895,7 +5947,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0193863ea3f9defd",
@@ -5922,7 +5974,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0d1e9bc57e8cf9b0",
@@ -6002,7 +6054,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:58+00:00",
-      "last_seen": "2027-01-01T20:47:58+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2accb75a1ccf0e9e",
@@ -6106,7 +6158,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9e298f61af78c55d",
@@ -6132,7 +6184,7 @@
         "district:Purnea"
       ],
       "first_seen": "2026-12-29T08:06:15+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "72ee5ac4651ae14e",
@@ -6158,7 +6210,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ca85f8849a628dc1",
@@ -6184,7 +6236,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b497b6761d263a30",
@@ -6210,7 +6262,7 @@
         "district:Banka"
       ],
       "first_seen": "2026-12-29T08:04:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2ac67bf67f4e0f11",
@@ -6288,7 +6340,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6801869050da30f7",
@@ -6314,7 +6366,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e1f33f5dab310e35",
@@ -6341,7 +6393,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d796e931a3c5dc83",
@@ -6368,7 +6420,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ba5f20331a83d923",
@@ -6394,7 +6446,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "96ba5854e053925c",
@@ -6421,7 +6473,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4eff80b80573f437",
@@ -6448,7 +6500,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2640ad6a15359f36",
@@ -6474,7 +6526,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4e6338cf9d2bf567",
@@ -6526,7 +6578,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:57+00:00",
-      "last_seen": "2027-01-01T20:47:57+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "70e5a48fe94b515d",
@@ -6630,7 +6682,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0ceebf86665e7228",
@@ -6682,7 +6734,7 @@
         "district:Saharsa"
       ],
       "first_seen": "2026-12-29T08:06:22+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4cca9ea2aaf5531d",
@@ -6708,7 +6760,7 @@
         "mithila"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c2fc7a3eb987db9a",
@@ -6734,7 +6786,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b4adaa329190eefb",
@@ -6760,7 +6812,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:47+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "230d3aa02dff335d",
@@ -6839,7 +6891,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "62f865b3be2f9289",
@@ -6865,7 +6917,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2cdc2219b539238e",
@@ -6891,7 +6943,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "dc3245313b8373b2",
@@ -6943,7 +6995,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a50b68245ce7d970",
@@ -7129,7 +7181,7 @@
         "district:Gopalganj"
       ],
       "first_seen": "2026-12-29T08:05:07+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "67ec8805572aa06a",
@@ -7181,7 +7233,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "15fb880cd7fc02b3",
@@ -7207,7 +7259,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c456cbcf91a458f4",
@@ -7260,7 +7312,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:59+00:00",
-      "last_seen": "2027-01-01T20:47:59+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c42cc4b282f85008",
@@ -7286,7 +7338,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:58+00:00",
-      "last_seen": "2027-01-01T20:47:58+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "38dcdc7c936d2ac2",
@@ -7312,7 +7364,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:58+00:00",
-      "last_seen": "2027-01-01T20:47:58+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "571c9eea9031df8c",
@@ -7338,7 +7390,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:02+00:00",
-      "last_seen": "2027-01-01T20:47:02+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5762b6f652b13223",
@@ -7730,7 +7782,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:28+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2775bac704cf4f5c",
@@ -7756,7 +7808,7 @@
         "district:Katihar"
       ],
       "first_seen": "2026-12-29T08:05:25+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8fc6e5623a815fdb",
@@ -7782,7 +7834,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5e330e7d445d9b78",
@@ -7939,7 +7991,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:58+00:00",
-      "last_seen": "2027-01-01T20:47:58+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a0af0a26fa72603e",
@@ -8252,7 +8304,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "85b7807ad248a5e0",
@@ -8278,7 +8330,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "eb54d53a12111709",
@@ -8410,7 +8462,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:27+00:00",
-      "last_seen": "2027-01-01T20:47:27+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "658220696e6d227c",
@@ -8436,7 +8488,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:02+00:00",
-      "last_seen": "2027-01-01T20:47:02+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "380677c458c30b24",
@@ -8618,7 +8670,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d417b2df72738da5",
@@ -8644,7 +8696,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "33b22c78fd5822d8",
@@ -8670,7 +8722,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "09df2a92395b7089",
@@ -8696,7 +8748,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2f0a948a2c4ce3a4",
@@ -8722,7 +8774,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-29T08:06:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "902091b1497d810c",
@@ -8748,7 +8800,7 @@
         "district:Saharsa"
       ],
       "first_seen": "2026-12-29T08:06:23+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5ad4b28d112ebd86",
@@ -8800,7 +8852,7 @@
         "district:Katihar"
       ],
       "first_seen": "2026-12-29T08:05:25+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f56cda35d5ddc6d7",
@@ -8826,7 +8878,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8e1ccbdb8be9fbeb",
@@ -8852,7 +8904,7 @@
         "district:Bhagalpur"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d2541aa97557fb5b",
@@ -8930,7 +8982,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:44+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1f1ba91afffb1860",
@@ -8983,7 +9035,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6a4f4f7b14aca794",
@@ -9009,7 +9061,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2a6448cdbaa3476b",
@@ -9087,7 +9139,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:25+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "bbec68957030fd1e",
@@ -9113,7 +9165,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-29T08:05:00+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5377d2e6b0558f85",
@@ -9139,7 +9191,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "38b561b62b0b30f4",
@@ -9165,7 +9217,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e2c782a2bba05895",
@@ -9217,7 +9269,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:26:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "455c5c16f3127e17",
@@ -9243,7 +9295,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-29T08:06:43+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "28613d1e1eedf150",
@@ -9269,7 +9321,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "27c293c7adf92125",
@@ -9321,7 +9373,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e301a5508b865e66",
@@ -9347,7 +9399,7 @@
         "district:Muzaffarpur"
       ],
       "first_seen": "2026-12-29T08:05:56+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ba4ee86cbae66fc3",
@@ -9373,7 +9425,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-29T08:06:06+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c13205f12e1bc88d",
@@ -9399,7 +9451,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "94af1e20ffcb2402",
@@ -9425,7 +9477,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-29T08:05:30+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e55116eee274e73a",
@@ -9451,7 +9503,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:11+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "eeabcc3fe2a267a0",
@@ -9477,7 +9529,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5e17475ae6e896d4",
@@ -9503,7 +9555,7 @@
         "district:Vaishali"
       ],
       "first_seen": "2026-12-29T08:06:57+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "145c4a505925d6c0",
@@ -9529,7 +9581,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "60d06e9ffc926b54",
@@ -9555,7 +9607,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "577fc66f102e933a",
@@ -9634,7 +9686,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-29T08:06:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1f3e90c9d670729f",
@@ -9790,7 +9842,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:27+00:00",
-      "last_seen": "2027-01-01T20:47:27+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2959adf84a10b73c",
@@ -9920,7 +9972,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b10417389358660d",
@@ -9998,7 +10050,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1f4add21ca10ad4e",
@@ -10128,7 +10180,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e10f3b06e2df16c9",
@@ -10154,7 +10206,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ce2ca8f2cb557c33",
@@ -10180,7 +10232,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "cce69f8053e87893",
@@ -10206,7 +10258,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c279f277ca0e4940",
@@ -10232,7 +10284,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a49751b7e449b605",
@@ -10258,7 +10310,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a19ec34a3b392ea3",
@@ -10284,7 +10336,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8ba57df9dcc3e4c0",
@@ -10310,7 +10362,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "73207bcb5ddc81c5",
@@ -10336,7 +10388,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "658d9fc0f20ef203",
@@ -10362,7 +10414,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "43e6abd03c7fe79a",
@@ -10388,7 +10440,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "356016f838a9f442",
@@ -10414,7 +10466,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4ffd4e2019b02a36",
@@ -10440,7 +10492,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7db2d52111f5fcf9",
@@ -10466,7 +10518,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9d72f7337ca2eb0b",
@@ -10518,7 +10570,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "45e69834f6b60606",
@@ -10544,7 +10596,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:20+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "43608eb9f494bd19",
@@ -10622,7 +10674,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "10b1185c3a8c898d",
@@ -10649,7 +10701,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:28:18+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7b5655d4832da8c4",
@@ -10702,7 +10754,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8877f5c6e1d4809e",
@@ -10754,7 +10806,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:32+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0ecc58a973531af8",
@@ -10806,7 +10858,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:32+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "df9cd9091facae37",
@@ -10832,7 +10884,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:46:48+00:00",
-      "last_seen": "2027-01-01T20:46:48+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e93459ccd7f3b8c3",
@@ -10988,7 +11040,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:48+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "05b0ff2c33d91b33",
@@ -11014,7 +11066,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b4e4656b2182b0b7",
@@ -11249,7 +11301,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "11d7bf4d1c7e4a13",
@@ -11275,7 +11327,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:02+00:00",
-      "last_seen": "2027-01-01T20:47:02+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4aa70ad6b61024a1",
@@ -11379,7 +11431,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f524fc48aa45dde0",
@@ -11457,7 +11509,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8f0c8e6ebce8fc9c",
@@ -11483,7 +11535,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3a6d4b987e95256d",
@@ -11509,7 +11561,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "95602b297e82340a",
@@ -11561,7 +11613,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-29T08:05:12+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6b2c3969b6f5c539",
@@ -11587,7 +11639,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:46:49+00:00",
-      "last_seen": "2027-01-01T20:46:49+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "43e5f9287df80b0e",
@@ -11717,7 +11769,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8f899d35da127033",
@@ -11743,7 +11795,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "661d923f787735ec",
@@ -11769,7 +11821,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e9f364332af4de08",
@@ -11795,7 +11847,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:28+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a1d567624950eb81",
@@ -11873,7 +11925,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ea8b6643cc89cacb",
@@ -11925,7 +11977,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ded60efb90c263b0",
@@ -11951,7 +12003,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:14+00:00",
-      "last_seen": "2027-01-01T20:47:14+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6b1a23fc1a7ffa9f",
@@ -11977,7 +12029,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:14+00:00",
-      "last_seen": "2027-01-01T20:47:14+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "58d165976cbb29bf",
@@ -12003,7 +12055,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:14+00:00",
-      "last_seen": "2027-01-01T20:47:14+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c3f39fbc53dfb69d",
@@ -12029,7 +12081,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:13+00:00",
-      "last_seen": "2027-01-01T20:47:13+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8a87529ecb410cd6",
@@ -12462,17 +12514,17 @@
       "summary": "05/10/2026 | Accessible Version : View (167 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 171378,
+      "file_sha256": "9284671d4c6c7997814424190644c862be92e5134b282f577ba67fff57f8d300",
       "text_path": "data/docs_text/bihar_apex/05ef79eb88b4feba.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 8,
       "matched_terms": [
         "bihar",
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4fa76cd74217ed54",
@@ -12498,7 +12550,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:13+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ad97c665a8dc05f4",
@@ -12515,16 +12567,16 @@
       "summary": "02/10/2026 | Accessible Version : View (6 MB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 6484381,
+      "file_sha256": "dc494e87d50ba3818d973dc33dc394a139f2687e6fe76b4802e6601d8c89802f",
       "text_path": "data/docs_text/bihar_apex/ad97c665a8dc05f4.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8837d2f72042aaa4",
@@ -12541,16 +12593,16 @@
       "summary": "02/10/2026 | Accessible Version : View (146 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 149372,
+      "file_sha256": "c818ddadc87c22e10cd386d6095d76c771653056f2a7c9ccb6dba6569c7db8ec",
       "text_path": "data/docs_text/bihar_apex/8837d2f72042aaa4.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "722449932b4d25c9",
@@ -12567,16 +12619,16 @@
       "summary": "02/10/2026 | Accessible Version : View (2 MB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1735820,
+      "file_sha256": "c477680736be2521e00b6601345b2ed4835ab61b3cae53ea4400b94246ea3328",
       "text_path": "data/docs_text/bihar_apex/722449932b4d25c9.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "19a498184ad97593",
@@ -12593,16 +12645,16 @@
       "summary": "02/10/2026 | Accessible Version : View (62 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 63911,
+      "file_sha256": "3047b667caba8e93ed2d6228d7ea6f8bd05033c93019c13c3bb0b06639695317",
       "text_path": "data/docs_text/bihar_apex/19a498184ad97593.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fea9748fea72abee",
@@ -12628,7 +12680,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "bd630362df2a0ac6",
@@ -12654,7 +12706,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "945ab8388d8537a1",
@@ -12680,7 +12732,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6b0acece00b45f99",
@@ -12706,7 +12758,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1571d4c69dd9166c",
@@ -12732,7 +12784,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9977c1329e528773",
@@ -12749,16 +12801,16 @@
       "summary": "01/10/2026 | Accessible Version : View (650 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 665096,
+      "file_sha256": "6b6150aaeaa2bbf44d16ef7d0eec6f83ab41965ea33fbdfa61e61583de55f95f",
       "text_path": "data/docs_text/bihar_apex/9977c1329e528773.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "94e14ac5c0dd0f54",
@@ -12775,16 +12827,16 @@
       "summary": "01/10/2026 | Accessible Version : View (1 MB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1376861,
+      "file_sha256": "46b989227bd50b15208a362a8d841a72ed79653dc581a5a808174a6b8f0a46ed",
       "text_path": "data/docs_text/bihar_apex/94e14ac5c0dd0f54.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7704eb645f0d4f17",
@@ -12801,16 +12853,16 @@
       "summary": "01/10/2026 | Accessible Version : View (550 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 563253,
+      "file_sha256": "1722b233bdf5561467a80ec92e2e3e94fc8c01e4af0d7a7a35d0b649a32a1cad",
       "text_path": "data/docs_text/bihar_apex/7704eb645f0d4f17.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2daa8d2eb5e9a7d6",
@@ -12827,16 +12879,16 @@
       "summary": "01/10/2026 | Accessible Version : View (1 MB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1371224,
+      "file_sha256": "8672b4c572fc996727c423a4fee5ad4c23aeab78b5c1aec58bdf26fbc1a97f4d",
       "text_path": "data/docs_text/bihar_apex/2daa8d2eb5e9a7d6.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c423acfdb530a430",
@@ -12862,7 +12914,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:32+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "789d09d90dd30be0",
@@ -12888,7 +12940,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "639d4e362a066fb2",
@@ -12914,7 +12966,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f85b8af4927e1bd9",
@@ -12931,16 +12983,16 @@
       "summary": "26/09/2026 | Accessible Version : View (66 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 67966,
+      "file_sha256": "e6bc72c182dd7afe4b65d2ae9693af2377b8a2d341e380253da0b8018ebd0d1d",
       "text_path": "data/docs_text/bihar_apex/f85b8af4927e1bd9.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "99e1077453f1130d",
@@ -12957,16 +13009,16 @@
       "summary": "26/09/2026 | Accessible Version : View (64 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 65106,
+      "file_sha256": "de030711f150379b20eae21248772ef3e1dba6b88afc8b7da8c579d5569b88bb",
       "text_path": "data/docs_text/bihar_apex/99e1077453f1130d.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "87b9502f0db74aa0",
@@ -12983,16 +13035,16 @@
       "summary": "26/09/2026 | Accessible Version : View (72 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 73250,
+      "file_sha256": "8c46a0025f45d2dc351c799b0eb2efd6f560a8734437a7bf3ce71699290d3a28",
       "text_path": "data/docs_text/bihar_apex/87b9502f0db74aa0.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5235665df5640c50",
@@ -13009,16 +13061,16 @@
       "summary": "26/09/2026 | Accessible Version : View (72 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 73394,
+      "file_sha256": "c26265673ed9273f478c5b8f51e73f0006abdb80b120fc959e50c7f176f7d398",
       "text_path": "data/docs_text/bihar_apex/5235665df5640c50.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "469f717f7afe45be",
@@ -13035,16 +13087,16 @@
       "summary": "26/09/2026 | Accessible Version : View (68 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 69846,
+      "file_sha256": "86bc1c3f0c071a73104839091a22b3c48f0263835e760395c581cc9ddc61349f",
       "text_path": "data/docs_text/bihar_apex/469f717f7afe45be.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "39e6a5e37e5e8bfc",
@@ -13061,16 +13113,16 @@
       "summary": "29/10/2026 | Accessible Version : View (371 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 379492,
+      "file_sha256": "3902046f4c17379f9f75d90b5945cecd6249523d2ac56bd4b0910440791168cc",
       "text_path": "data/docs_text/bihar_apex/39e6a5e37e5e8bfc.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "19831be544b182e5",
@@ -13087,16 +13139,16 @@
       "summary": "26/09/2026 | Accessible Version : View (69 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 70238,
+      "file_sha256": "134b59efbc4f205d04e1e4eca8c1ab6b01ae432ddfc48718d53e85327dea0002",
       "text_path": "data/docs_text/bihar_apex/19831be544b182e5.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9727b0cf4002ebce",
@@ -13122,7 +13174,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:32+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "78fa4fd794cbd60d",
@@ -13148,7 +13200,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2e0d6ad73126440b",
@@ -13200,7 +13252,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:40+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3060deb53432d761",
@@ -13217,16 +13269,16 @@
       "summary": "21/09/2026 | Accessible Version : View (75 KB)",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 76679,
+      "file_sha256": "ceeb0e550869f6040cffb9263c7955516922dd071faaaa0c514cb0c7807132dd",
       "text_path": "data/docs_text/bihar_apex/3060deb53432d761.md",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-28T20:25:49+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ea089913385359aa",
@@ -13252,7 +13304,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1fe45cae012c0088",
@@ -13278,7 +13330,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:15+00:00",
-      "last_seen": "2027-01-01T20:47:15+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "588b3362e9ea753d",
@@ -13373,16 +13425,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1053213,
+      "file_sha256": "4be85e8c80a7cf2009969be1fe0f4c2d5cd7db4b9d81bd46782ff90931aff037",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "503df93e270e97ef",
@@ -13399,16 +13451,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1927352,
+      "file_sha256": "89331d15933c5ed5ec31635ef451dc6a15851c1928aa57a3b77327831522742c",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d3e5f8ff41ddcb38",
@@ -13460,7 +13512,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "28b8ea9bbbe85232",
@@ -13488,7 +13540,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:59+00:00",
-      "last_seen": "2027-01-01T20:47:59+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5b3d1b66ecadb9d7",
@@ -13626,7 +13678,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:03+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d2d11cf222c671aa",
@@ -13652,7 +13704,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:15+00:00",
-      "last_seen": "2027-01-01T20:47:15+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8f9c94491de37421",
@@ -13782,7 +13834,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "977cfd211f2fcb38",
@@ -13808,7 +13860,7 @@
         "district:Begusarai"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2545f27b947ce86e",
@@ -13834,7 +13886,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "684b239fe38bf0a4",
@@ -13861,7 +13913,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:59+00:00",
-      "last_seen": "2027-01-01T20:47:59+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "abe7b22bdf37a8aa",
@@ -13995,7 +14047,7 @@
         "district:East Champaran"
       ],
       "first_seen": "2026-12-29T08:04:58+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e7b41ab09f4994b4",
@@ -14021,7 +14073,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5cb8fc65ca489101",
@@ -14047,7 +14099,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "601a3c1918fd6d1d",
@@ -14073,7 +14125,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c01b747b50daa21f",
@@ -14099,7 +14151,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:03+00:00",
-      "last_seen": "2027-01-01T20:47:03+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9003e8e2923bc5c4",
@@ -14230,7 +14282,7 @@
         "bpsc"
       ],
       "first_seen": "2027-01-01T20:48:00+00:00",
-      "last_seen": "2027-01-01T20:48:00+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7d369c2595c610ff",
@@ -14310,7 +14362,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-29T08:06:27+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b6495cec55a45da3",
@@ -14336,7 +14388,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:48:00+00:00",
-      "last_seen": "2027-01-01T20:48:00+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "909e0b442764837f",
@@ -14414,7 +14466,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8edfe5b3913136e5",
@@ -14440,7 +14492,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8ea9aefc61256998",
@@ -14457,16 +14509,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
-      "text_path": "",
-      "release_asset": "",
+      "file_size_bytes": 645933,
+      "file_sha256": "92f631f95b1c840237d87171f11a34ec10938f5fbdc60cdf7d7320800e3e7340",
+      "text_path": "data/docs_text/bihar_apex/8ea9aefc61256998.md",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c129a6aaf4f075fe",
@@ -14492,7 +14544,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:04+00:00",
-      "last_seen": "2027-01-01T20:47:04+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5c64c95bad6fcd5c",
@@ -14518,7 +14570,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:03+00:00",
-      "last_seen": "2027-01-01T20:47:03+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6c441a591da47065",
@@ -14752,7 +14804,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "1f9625f7574419ce",
@@ -14778,7 +14830,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5fdedf5a58021321",
@@ -14804,7 +14856,7 @@
         "district:Begusarai"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "02d804e7d5e4739e",
@@ -14830,7 +14882,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c15506fe75b9d154",
@@ -14856,7 +14908,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-29T08:06:36+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9dc0a7fa95cede9e",
@@ -14882,7 +14934,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2027-01-01T20:51:26+00:00",
-      "last_seen": "2027-01-01T20:51:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "50eba08f16dd7f0c",
@@ -14908,7 +14960,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2027-01-01T20:51:26+00:00",
-      "last_seen": "2027-01-01T20:51:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2af5645f8564752b",
@@ -14934,7 +14986,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "843fe816de9d0f0d",
@@ -14960,7 +15012,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2027-01-01T20:51:26+00:00",
-      "last_seen": "2027-01-01T20:51:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8a74ba95f2083416",
@@ -14986,7 +15038,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2c115c84c26aa33e",
@@ -15012,7 +15064,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e4a72d47166cb70f",
@@ -15064,7 +15116,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:04:39+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f9796cd18d0c4f87",
@@ -15081,16 +15133,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 938211,
+      "file_sha256": "0c452b1903c881d69f1eba1814c24496bae62a11bb732c9df003a9f6c6eb11b9",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f7ba528cf5068006",
@@ -15107,16 +15159,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1871316,
+      "file_sha256": "5c6c4f863f2e6a47739ac0b696dc6e8892ed8eb4d21a56f01067aceffb8c8b81",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3631a0c5d013eb84",
@@ -15142,7 +15194,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2027-01-01T20:51:26+00:00",
-      "last_seen": "2027-01-01T20:51:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9aae11b26a628594",
@@ -15169,7 +15221,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2027-01-01T20:51:26+00:00",
-      "last_seen": "2027-01-01T20:51:26+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "cd0efa189fbe6388",
@@ -15186,16 +15238,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 4472196,
+      "file_sha256": "1a518a1410e94404100041719024b916347265f29bf8784e861cdf7f2e93372e",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "45ea9e89821db6a0",
@@ -15212,16 +15264,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 3951293,
+      "file_sha256": "66fb28901888668912375d4ba93bdd40548db9ead7912fab7bc16175bfadaa7c",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e6de6c5dfe7184f2",
@@ -15238,16 +15290,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1078019,
+      "file_sha256": "463f1e78e1a8bb71cb8fba6eeda76abaff53b370d11925c844da053e527423f6",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "cb1759d740f7dbcb",
@@ -15264,16 +15316,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1093858,
+      "file_sha256": "1af4eff979d6933f6bb0a2f445200ad6b8129552f109b8612962f788ff152b5c",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a7551141b61f64e9",
@@ -15290,16 +15342,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1210443,
+      "file_sha256": "6efb74c92770f8691229902fd52e478a3a82d97f6475eda0cd84c3231f23ae64",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7009e42a994681eb",
@@ -15316,16 +15368,16 @@
       "summary": "",
       "language": "en",
       "file_ext": "pdf",
-      "file_size_bytes": null,
-      "file_sha256": "",
+      "file_size_bytes": 1122539,
+      "file_sha256": "aa45a934f3d449331e0c9d11c7efe70c3eaf00764f3b7614f9f3e10012b11938",
       "text_path": "",
-      "release_asset": "",
+      "release_asset": "docs-2027-01-02-0739",
       "bihar_score": 5,
       "matched_terms": [
         "bihar"
       ],
       "first_seen": "2026-12-28T20:26:35+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d4d375136832daf9",
@@ -15351,7 +15403,7 @@
         "district:Munger"
       ],
       "first_seen": "2026-12-29T08:05:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "42281741bd06e405",
@@ -15379,7 +15431,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:28+00:00",
-      "last_seen": "2027-01-01T20:47:28+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "01ae9cf0dcee03dc",
@@ -15517,7 +15569,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:28+00:00",
-      "last_seen": "2027-01-01T20:47:28+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "131dc70ff427676c",
@@ -15649,7 +15701,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:28+00:00",
-      "last_seen": "2027-01-01T20:47:28+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0b56190c47ace3af",
@@ -15787,7 +15839,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b0797493dbd157d3",
@@ -15813,7 +15865,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "03f894873fe8bec3",
@@ -15839,7 +15891,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:22+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b6f1da12cfb995e2",
@@ -15865,7 +15917,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:04+00:00",
-      "last_seen": "2027-01-01T20:47:04+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c47d0175011a4075",
@@ -15995,7 +16047,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2bdb0f8548eb24f0",
@@ -16021,7 +16073,7 @@
         "district:Kaimur"
       ],
       "first_seen": "2026-12-29T08:05:21+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4180363822a0cddb",
@@ -16047,7 +16099,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:29+00:00",
-      "last_seen": "2027-01-01T20:47:29+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "08f2986700f659b2",
@@ -16177,7 +16229,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:04+00:00",
-      "last_seen": "2027-01-01T20:47:04+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "af35c0ebca28b051",
@@ -16308,7 +16360,7 @@
         "बिहार"
       ],
       "first_seen": "2027-01-01T20:47:05+00:00",
-      "last_seen": "2027-01-01T20:47:05+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5f2a29056a7e9a58",
@@ -16390,7 +16442,7 @@
         "district:Patna"
       ],
       "first_seen": "2027-01-01T20:47:16+00:00",
-      "last_seen": "2027-01-01T20:47:16+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2d3c6747ccd43b3f",
@@ -16528,7 +16580,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "41d01c3ee2b617bd",
@@ -16554,7 +16606,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:46:50+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b6d13a63f391eb51",
@@ -16684,7 +16736,7 @@
         "district:Buxar"
       ],
       "first_seen": "2026-12-29T08:04:52+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f6c7903d925890a3",
@@ -16710,7 +16762,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4c406888bfcd1377",
@@ -16736,7 +16788,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c8f2dae427441a7b",
@@ -16763,7 +16815,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a8f8b7af02dd8181",
@@ -16790,7 +16842,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7389f88f6683496a",
@@ -16816,7 +16868,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3a207f718f9ee31a",
@@ -16842,7 +16894,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "14eead7b72a9efa7",
@@ -16868,7 +16920,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ef83b2c2b30afbeb",
@@ -16894,7 +16946,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "dd72edf2766a30bb",
@@ -16920,7 +16972,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "23dad1d0037c30a5",
@@ -16946,7 +16998,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4b7f0cce0e1d4461",
@@ -16973,7 +17025,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6d4c204e12e651b7",
@@ -16999,7 +17051,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a5348fd5eb870b20",
@@ -17025,7 +17077,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:42+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7a48acda0b02f523",
@@ -17051,7 +17103,7 @@
         "bihar-native-portal"
       ],
       "first_seen": "2026-12-29T08:05:42+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "04efc2d6f5604476",
@@ -17077,7 +17129,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5dd4777b5b143597",
@@ -17103,7 +17155,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "35ac60abd618f7b8",
@@ -17130,7 +17182,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f8e04969e27be3cb",
@@ -17156,7 +17208,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:46:51+00:00",
-      "last_seen": "2027-01-01T20:46:51+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e32c977f23964ef4",
@@ -17286,7 +17338,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "bcac1619ff5a8c61",
@@ -17313,7 +17365,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ee4d62e03d40ae25",
@@ -17341,7 +17393,7 @@
         "district:Madhubani"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ed4278ac6f97d9dc",
@@ -17369,7 +17421,7 @@
         "district:Purnea"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ea876e0b419f6371",
@@ -17397,7 +17449,7 @@
         "district:Patna"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ea4e9b2154021b20",
@@ -17425,7 +17477,7 @@
         "district:Madhepura"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b59a7fa21ab062f1",
@@ -17453,7 +17505,7 @@
         "district:Vaishali"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8cb0377acb8fa9e7",
@@ -17480,7 +17532,7 @@
         "district:Gaya"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6bc9b08df2b52f1d",
@@ -17508,7 +17560,7 @@
         "district:Sheikhpura"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3ad397f76f7af80c",
@@ -17536,7 +17588,7 @@
         "district:Darbhanga"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "34c9118ddbf5c31b",
@@ -17563,7 +17615,7 @@
         "district:Jehanabad"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "23bc86c263b79adf",
@@ -17591,7 +17643,7 @@
         "district:Aurangabad"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f134cfd1d477e085",
@@ -17619,7 +17671,7 @@
         "district:Araria"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ef2934fce24a003d",
@@ -17647,7 +17699,7 @@
         "district:Lakhisarai"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "edf2c4b8a19c4d5a",
@@ -17675,7 +17727,7 @@
         "district:Saran"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c91bd8f601407231",
@@ -17703,7 +17755,7 @@
         "district:Khagaria"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b3a280d5bf3623d1",
@@ -17731,7 +17783,7 @@
         "district:Samastipur"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a4f3ba546ac8a243",
@@ -17759,7 +17811,7 @@
         "district:Muzaffarpur"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a148429f71e085ad",
@@ -17787,7 +17839,7 @@
         "district:West Champaran"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "9e67e034c761ca7a",
@@ -17815,7 +17867,7 @@
         "district:Buxar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "7a9cf8b42c4ceccc",
@@ -17843,7 +17895,7 @@
         "district:Jamui"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5e17e86c783b9e73",
@@ -17871,7 +17923,7 @@
         "district:Supaul"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5a4fea28a716360e",
@@ -17899,7 +17951,7 @@
         "district:Katihar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "4ab1de9dc73bf512",
@@ -17927,7 +17979,7 @@
         "district:Siwan"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "36f5fb076a07c6d1",
@@ -17955,7 +18007,7 @@
         "district:Saharsa"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0c8f311614a2b606",
@@ -17983,7 +18035,7 @@
         "district:Sitamarhi"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ae382b054eb18ec9",
@@ -18011,7 +18063,7 @@
         "district:Nalanda"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8412b332939f1e36",
@@ -18039,7 +18091,7 @@
         "district:Sheohar"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8117938186c30c9f",
@@ -18067,7 +18119,7 @@
         "district:Nawada"
       ],
       "first_seen": "2026-12-28T20:24:31+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "603b68ec649ee64b",
@@ -18093,7 +18145,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "2e124d8b48d3f423",
@@ -18120,7 +18172,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "aabedaeb4b70aa00",
@@ -18146,7 +18198,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "121ec8530b32a6c1",
@@ -18172,7 +18224,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6241820d2491a3c6",
@@ -18198,7 +18250,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "376beb092d3da073",
@@ -18224,7 +18276,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "36ca4a6c9c7c5460",
@@ -18250,7 +18302,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ab672a43778d5f53",
@@ -18277,7 +18329,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "87327facb6ae1e55",
@@ -18303,7 +18355,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d4245606c3ce958d",
@@ -18329,7 +18381,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c501f806659f4e86",
@@ -18355,7 +18407,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5ac281f2fc83c303",
@@ -18381,7 +18433,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "956f28784a11c973",
@@ -18407,7 +18459,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f660da30d7b1d900",
@@ -18433,7 +18485,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:37+00:00",
-      "last_seen": "2027-01-01T20:47:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f187c3869a1cc642",
@@ -18564,7 +18616,7 @@
         "bpsc"
       ],
       "first_seen": "2026-12-28T20:26:26+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c236ced6c9cf0eb1",
@@ -18590,7 +18642,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "a9e68747603aff1a",
@@ -18617,7 +18669,7 @@
         "बिहार"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "d75325ac68f875d9",
@@ -18643,7 +18695,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:23:51+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "721ce74ae4624be5",
@@ -18669,7 +18721,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-31T20:29:15+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "6bb564716cc57c80",
@@ -18695,7 +18747,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "04b456dd4e402a43",
@@ -18722,7 +18774,7 @@
         "bihar police"
       ],
       "first_seen": "2027-01-01T20:47:16+00:00",
-      "last_seen": "2027-01-01T20:47:16+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "79b19ac0e06b79e6",
@@ -18856,7 +18908,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "5ea659503c57e004",
@@ -18882,7 +18934,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:47+00:00",
-      "last_seen": "2027-01-01T20:47:47+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c1166f710443bc9c",
@@ -19012,7 +19064,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:48+00:00",
-      "last_seen": "2027-01-01T20:47:48+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "32ab760dde9f3461",
@@ -19038,7 +19090,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:47+00:00",
-      "last_seen": "2027-01-01T20:47:47+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "c203bf318ed5a43c",
@@ -19272,7 +19324,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:17+00:00",
-      "last_seen": "2027-01-01T20:47:17+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "50c26367a3d4146d",
@@ -19350,7 +19402,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:24:13+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "0b21928bd0fbd99b",
@@ -19376,7 +19428,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:48+00:00",
-      "last_seen": "2027-01-01T20:47:48+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "dc478ce09d0e9bb7",
@@ -19532,7 +19584,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:37+00:00",
-      "last_seen": "2027-01-01T20:47:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3338e43333b2b194",
@@ -19636,7 +19688,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:37+00:00",
-      "last_seen": "2027-01-01T20:47:37+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e5382cc30009e73e",
@@ -19766,7 +19818,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:38+00:00",
-      "last_seen": "2027-01-01T20:47:38+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "f4c5184d8ca855d3",
@@ -19896,7 +19948,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:38+00:00",
-      "last_seen": "2027-01-01T20:47:38+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "982493ff9ca3d693",
@@ -20026,7 +20078,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "e65732d79cbe669f",
@@ -20052,7 +20104,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:16+00:00",
-      "last_seen": "2027-01-01T20:47:16+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "67ad6a65ee2238df",
@@ -20131,7 +20183,7 @@
         "बिहार"
       ],
       "first_seen": "2027-01-01T20:47:48+00:00",
-      "last_seen": "2027-01-01T20:47:48+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "b22fc9f5a6628ce0",
@@ -20265,7 +20317,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ca94bcc6ac9aa74f",
@@ -20292,7 +20344,7 @@
         "district:Muzaffarpur"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "946f75fb93bab6a1",
@@ -20318,7 +20370,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:24+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "ec98985a78ddbf7a",
@@ -20344,7 +20396,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:49+00:00",
-      "last_seen": "2027-01-01T20:47:49+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "8a014423da104635",
@@ -20474,7 +20526,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:38+00:00",
-      "last_seen": "2027-01-01T20:47:38+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "fdc3021a0bbb43d1",
@@ -20604,7 +20656,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:38+00:00",
-      "last_seen": "2027-01-01T20:47:38+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "026f23b1de0e24e3",
@@ -20734,7 +20786,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:49+00:00",
-      "last_seen": "2027-01-01T20:47:49+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "3d23e389f4199f62",
@@ -20864,7 +20916,7 @@
         "bihar"
       ],
       "first_seen": "2027-01-01T20:47:49+00:00",
-      "last_seen": "2027-01-01T20:47:49+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     },
     {
       "doc_id": "04581ef9c60da2b6",
@@ -20968,7 +21020,7 @@
         "bihar"
       ],
       "first_seen": "2026-12-28T20:25:05+00:00",
-      "last_seen": "2027-01-01T20:51:50+00:00"
+      "last_seen": "2027-01-02T07:44:14+00:00"
     }
   ]
 }
